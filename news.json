@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29T13:36:47.439756+00:00",
+  "checkedAt": "2026-11-29T21:51:08.684746+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -48,6 +48,76 @@
       "category": "official",
       "imageUrl": "https://www.vice.com/wp-content/uploads/sites/2/2026/08/Rockstar-Releases-New-GTA-6-Screenshots-of-Vice-City-Jason-and-Lucia.jpg?w=1280",
       "imageCaption": "Offizieller Screenshot: Lucia und Jason vor Vice City"
+    },
+    {
+      "id": "rss-9feb1eb7c20ff42d0e0c",
+      "title": "12 Dinge, die uns in GTA 6 (noch) fehlen",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-29T19:18:00+00:00",
+      "sourceName": "GameStar",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX0Zyb2pNOEtWX3VrY0JMaEF6X1hMUzJuVXM4M0tIU0NfTXRxZGpQbjFSOTRRVzhuT1BPMmJTa0RCaVhaSFZTbnhld3hiMXVBRHRkc0hiR3R6MjhsbnluNktkakRmNEpmamZMZmJCdHE0SVZTMy02clQ1Zk1NSElzT0QzTDIyQ0JvMHc?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-4ac80c2df9ad60722575",
+      "title": "GTA 6: Die Polizei hat keine Chance gegen mich – solange ich den Controller nicht anfasse",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-29T19:05:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPX3RpYTRLWjFGSy14TjloSHlnODJ0dkNEc2psNlhLb0N4Vm1zX0pJeHhQbmdWZkxmMHFkamFXbzFKaC1rUm9hXzdEb01YX1M2YUU5WGRGeVZQZ3VQdDZ4Wk53SlRFbU5xeGszeTI5c0pBQ0ZwUnh1bnFwZTRuX0U?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-7f8a59269e6c6efadd9f",
+      "title": "GTA 6 : Warum Rockstar bewusst auf die Kettensäge als Waffe verzichtet hat",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-29T18:30:00+00:00",
+      "sourceName": "PC Games Hardware",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTRnak9hWkJ0aU5hdlRvX3pKUmZZRS1kSlhBTkRPWGM2ZlhmNFZlZkUzcW5UNHlianI2dDlHejN3bVJBLTE4NVRMQjY3bzdwN0dtSXNXdWw4aUhXaWVFMThzdnMxQWpZZVlpS29nUURMN0t3QVBBSXhCYTl2UmZYMG5lejhuX0xqNm1TUEZZT3pWTzBqaWd5Wlg1azdwVTZ5eWhaSzkyQkh2ZEk?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-d2f15e5abf0dcbeb851f",
+      "title": "GTA 6: PS5 ab 900 Euro, alte Xbox One samt Spiel ab 205 Euro",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-29T16:15:00+00:00",
+      "sourceName": "PC Games Hardware",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa2NiaWZQb3RKaWlkOUljc0hyWkozZWtZT2pKOHloSlVIUnZBUkFOb19xR0NkY1hCRkRQVVEzcmZ6VWREX0ZYVXZFZnFsTHJIZlZwdmtWekNaYW5Ea3FIdXJJelE0YkpZZ0NvY1p1bk5ZT2tEaEpqbDU1eklvRmtmUzlGcGFMb0VuaW8yb0dvaENDQUxweTNHTENhU2RFNm9pVGc?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-334bc29a38b599cb5587",
+      "title": "GTA 6-Darsteller weiß nicht, welchen Charakter er spielt – jetzt sollen Fans ihn finden",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-29T15:45:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMS1HTUpFNHFiWm9ydWhuMHJWVjU4RXFxQ29Wb2MtY3ZtSFhWeFFKN3hQRUpMOGd0YmgzVDdTdVZFdlV6cmE3Z08zQkU1T180elpudWEwWTFTZ0JRbGd2YWhEc2J3YXd1YTBuZlB4UVdnQUJKWmZNaGR0MFM3ZDVGRjdrQmFWVXV5WXJOek4weEo?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-05358f9d3afc7c0e5f0d",
+      "title": "Grafik-Vergleich in GTA 6 : Wie stark hat sich die Optik seit dem ersten Trailer verändert?",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-29T15:30:00+00:00",
+      "sourceName": "PC Games Hardware",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVTBucDdZMzBMdTZSMDBnUm5Mc01POEE3WWRnS1kwTHZCUXdieUpuUjVMN3p3OFRTaExENWNrNWNtM3JBU3QyYVUzaWstSGpzUGdER1Z1N04yRkNhSkxVQ19VY3hSMXc3VmxCTzA4cXdyazlhU0pJVzQzUVN0N1NsRFVwbzBsXzgycURTc3JkTXVvLVh6ckY3ZXBRdEhYdW1EdWVXX05wYU02eWxLbWJnRnhPbXN5em4wQjJXMlNISkhrYlY0aEVndGlsRG41X2wxOXRSeXp2U3dHWXRxVjRRSUhlUWVoZlN4VndBeW9mRklOZkdwdjZTZ2ZRcw?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-77ac85003e1a2b3f0ded",
+      "title": "GTA 6: Selbst Sonys PS5 Pro ist weit von „Ultra“ entfernt",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-29T13:30:00+00:00",
+      "sourceName": "ComputerBase",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmtCdWJneGZYV3J1eEYzUnE3M1ZCYzJtMk5sX2h4SF9uNi10V0V4a0N4bzQyc3JCbDNVM0R4c2x5VkJSRUw2SHBYdjFpd2plZXpFSmIzbGROa2JUUElra3Q3SUtqYWI2SEhrQ3hBYXB2RnFGajZ1UlRWN1lVQ0M0SUhONVBwV0ZxOUdRal9jREt0Q3pyZmEwbk8zelpxcjI5c21DS0ZNOTQ2LUg3?oc=5",
+      "category": "feed"
     },
     {
       "id": "rss-386c12c33086f90e932f",
@@ -207,6 +277,26 @@
       "publishedAt": "2026-11-29T04:15:00+00:00",
       "sourceName": "Netzwelt",
       "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb3ZlMDVqU2IxM0V3YVRhdEJpOTB3bXN4U0hWalFseXZFeV9xNVdPZUl5aFktQTQ3c0RRbnlIXzRoRGVsUVd2MnlzQXJfUFc1TlR6ME1qQ3VFMUFqbFV3LVBwYWQzZWRETFdiUkktbWZYdHJFbmlocVgxcnVqTldrQzU4S1RlUlJ4RWRSdHlWQWRtZ2dScWRfTQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-d9c19251c56c5121ad5e",
+      "title": "Wie wir aus und mit Videospielen wie GTA 6 lernen",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-29T02:39:02+00:00",
+      "sourceName": "WELT",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMDJwdFJCcWlqd2FBLXJ0NEVtNEFpS2JtbUt5NFpSSy1Oc1I3bHU4cjl5eTFOeHlSYVRkS3FJZnRaX1drTDU1RWF4ajNxWW50OGh0bHhUbmVGOG82QU4wQkFVZjMxQmNoTUlzbkNUd01MSG81dEN0T0dsMEpBVHlHZ3lCVHJnQTRrWjBjZmlhcFlBVkpudzNkbjVmYWRfTlN4bDhQYjRabkFnOVpSVUZ5T1lTUVU0eHowS1lpT0NzdkJaUnNJenROaTNwNy0yRENJd040WUFFOTNNdlBkMkE?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-3bb5652d7c1f4084fd59",
+      "title": "„Grand Theft Auto“: Wie wir aus und mit Videospielen wie GTA 6 lernen",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-29T02:36:10+00:00",
+      "sourceName": "Tagesspiegel",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZm54aWZ6UDJudHVXZ3A1QVl3cXRKZTJVSkZtMXV6U0ZuRzlrWi0yYnVieW9ROWdxZmNZVHZhR1dwWkFZMGpJMUdXOW5HNjF3WHo1VHRfeEllT0VtUFNBbHFzS0pSWWs4d0lhX2YtS0pSVTdjQ1FOMlF6bklBTkFzZVJtY1BvWnFxcnh1TTJYS0lfN2dGSExDQWhlck1lX09lWTY3ZXdKNEREemJaZXpNUktEQW9jY2RQQWk4U2I4b1pHdFFRdm9MUzE1X2M?oc=5",
       "category": "feed"
     },
     {
@@ -697,6 +787,16 @@
       "publishedAt": "2026-11-27T16:00:00+00:00",
       "sourceName": "PC Games (DE)",
       "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOEM0MjVubUw3elVpNE8zZmVkVGpVOXpkNmFuREgwUEx3U25MdFBZbkgzOThUb0tEUjhROENxUTRwMmkxSm5fR3JxdzlTSkdySkVBUVE0aHZEMzdNR2RXRExIbjBJWU5RWWtXNEJqeUtjQjBLdEtlZWdmREtsX1FEd3BheGdmLWk4TVZoVGFTTQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-72469286dd1219963778",
+      "title": "Videospiel-Hit \"GTA 6\" erobert jetzt sogar die Musikcharts",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-27T15:51:35+00:00",
+      "sourceName": "RTL.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd2ltbENVaTl2cUh0bVBZdDFJamxfb3l4Zm4yZVFJVXVycEhGaHhNaU05dFlaQWlBTk1YUE9UQTA4QTl6VnJVWXRDcnRHUVpvcUlfZVNGOFFJc1NXN0tEUWFHNTM4NlBSUGUzYnNVMm5sWTVHTnNETTRwU29ianlZVUFIM1kySFBsdXlYNGs1RHlxMGVyaFZ3NVIxSXUwVlRRaGdmYVZzWE9nenpmVkJ3?oc=5",
       "category": "feed"
     },
     {
@@ -1447,106 +1547,6 @@
       "publishedAt": "2026-11-26T13:50:00+00:00",
       "sourceName": "GameStar",
       "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3UUlWNm80ZGVseVEtSlg3MnVITmlPN2hEWUY1QnRDNW5LZERUNHpHc2wwOFVUd1l3OUtTZmNCMVlSdVE1RWNyTEpoTC1pQklKaDlWcGk0eWtWTUQ2NzlkcDQ4SFZDVDVtb19IMzE5d0lvLUREaURKeg?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-cf876325b1a89e6036c3",
-      "title": "Ich habe in GTA 6 im Namen Satans gegen Dämonen gekämpft und die Belohnungen waren es definitiv wert",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T13:47:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9va25ael96ZGI4VV82VFhYQnhwU2dXeDJDTkVVREVqamI1VzhkWU5jV0lERnRER0FTU2xrNmxiUzYwazk1Rnl4SWdoTzhQb0FKcXU1cXQxSl91RGJ4bGZXcUlDeFRuemV1WHFRdnRWT0dZOHlHLVVXbFdLQQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-e59c868c75942c349f67",
-      "title": "Leak: GTA 6 wird zum Grand Theft an Rockstar Games",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T13:37:01+00:00",
-      "sourceName": "Golem",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT2dadnQwb2pJZm1Ob2dVZmJwMm1hS0tZYWkySjhvaDN1c1NEV1FUUmFwcEpXQlRxUXh5azZCLTBxUXhoMFBhTlc3X0RoRXNCVndJbW12WFFPeExVLXVnRVVvSGlJNnJGY3pnU0JJZGhTcWRBdVd5RW9mYXBnVEtlYWJ1ci1pQkVyZW43Si05YjY4UmJqTkVr?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-e846153573aab7ba859c",
-      "title": "GTA 6: Dieser deutsche Popstar taucht in Rockstars Mammutwerk auf",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T13:36:00+00:00",
-      "sourceName": "IGN Deutschland",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWnkzTHhJbElVR1UteUp4aXF1YXItM1F4LVc4SDV4Ti00Z19sdzhPc29tRG5LQk1qRWYzcGVjM2Q0U21JbFF4cXdtdlFlV2NBTHFuT3VoaWozenY2ZUlrVzZvVHRURzNESEw4ZWtYMVdyMmc1TENqcFBjeWtrczlfR3h2cnNPaDJ5eFVlU3lEYlQ3Y3B0UTdzWmhLTTI1Nm50aUY4UFhuRGQtME1qMXdv?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-e12c3078f9978e60933e",
-      "title": "GTA 6: Rockstar opfert ein 17 Jahre altes Feature, damit eure Taten Gewicht haben",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T13:30:00+00:00",
-      "sourceName": "PC Games (DE)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbE1xTEhwcFBNa1VzV1BWeTd1eEctbmNRMG1lc3d0NVNlbDBaeW1Fdk9FeW11RjRheTZ3aUE2RDI5MUluMkxteWVETVB3ZDQydnRHME9yTUFURGM2LW5kUUlFY2R0SkVVTmlkdEpaRjBMM2dBenljVFJVTTdad3luZk5xQlpiU1dkc0ItZVAyakFCVVJnTk9LWmZDeXQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-d428ac0297c4af998cf7",
-      "title": "Wer sich in GTA 6 an einem bestimmten Ort verhaften lässt, schaltet eine geheime Mission frei",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T13:30:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM19HVTlmZnZXb1VDNmd5UTYtYTBxYzRZek1LRFNyb1Zjc3lFTHB6MTI3S21vdkItQzA0ajBxV0hCaVZrUTNzMkNIMUFhblViRDZScnYwWWhzM1N4cktXTnZDd2hZazBfRU1oa1ZCSlJUSXpGNUxCUlA4Z2hYMmt2aUZfS1h0Zw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-58ebe119b335b9376293",
-      "title": "PlayStation 5 : Defekte PS5-Konsolen – Messung zeigt 274 Watt bei GTA 6",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T13:30:00+00:00",
-      "sourceName": "XboxDynasty",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU19DWVN1cGhvQWxBc3Zsa1htVnNiTHpkeHVFZDZBMjc4TTZiY1VYaTFhSVl2TzQ3RWJPdnNZN3l1aGRDZVJMWXlncTVMOHpFbTNPbks3SEFIVjRvQWEwQzBLdkhIQ1pSa1ZyeGRTODhEUGFSR2pkMERMcGRwRFNZdUJSQ0pEd3RPNjBVTlE0bGxnc001WjRBYWpXTzB3Wkh1d1E?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-590d52faba3f730d6420",
-      "title": "GTA 6 gestrichene Features: Rockstar erklärt warum Tennis, Kino und »Ikea« fehlen",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T13:22:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONzVMRi1faXBrak5qTVJydGpTbU81dDQtbDBGMXcxU0czaldmVVB5eGJtRkt1anpaSk1wMlhQank0UF9DZ0ZnOFEwNDFGdW16WmVJdHNFUTI3VjAyanFHOXRFa3l4dU5Zak1kYWVvT3RPZ1IwR2ZQX000THhjbjFiZEltLXRBekNBdjM1QWdPc1dhNWVncE5N?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-907daa37d24adf044e27",
-      "title": "GTA VI spielen ohne PS5 – mit diesem 240-Euro-Gerät bist du dabei",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T13:20:00+00:00",
-      "sourceName": "HIFI.DE",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeW9kWUhoZ3hSaXZuZ2NibXhpUU9kaFc5NzZiTUh0RE52V19lNTJteVBkV0E2d1lkempocVFkcWdIZzU3TmxuQk5yUTFHcUpKRkNvTkUzVlFIeWZlT2xwTHluNm0tUC1pdFBOcDFudndZZVpyVXNQdGphay1ydW5oenQwZTg4MU5RclN4TnFqR0NPalFHWDA5dHB5dw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-8bc7ae6b503a9ebd4d72",
-      "title": "GTA VI: Manni L. Perez sagt, sie habe die Rolle der Lucia vor fast 10 Jahren bekommen",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T12:15:00+00:00",
-      "sourceName": "Instant Gaming News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTVIzeEtZUG5ZaTBFM21kbnJYcHdSd2dYVTZtbC11NXRkbkxWRTVtN2ZsMERPN1EwWjBkVHQ1ZXlvY2x1SlIxNFBtVEJKbnpsd25xS3RpeHBIZks4N1ZfeHo1Q0wzYm43RFVoWmkycGt6dFl4T195NEdtUUdHY2VON3lnaWk1QVRlR2hOWGZQMkRyekVRUldsMmtvUU1OLWdvSnlRaDFEOUd0ZmxERGRhZzhzLWhjN1FQLUpJQmZGbmtJYXNHbTdhanRGaw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-92bf671da6c59e036b64",
-      "title": "GTA 6 hat 60 Vogelarten versteckt – ein begeisterter Ornithologe hat sie alle gefunden",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T12:02:40+00:00",
-      "sourceName": "Business Insider Deutschland",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeHZ0ZVJSdXJvMmJybXVZZTl0RndzSWVvMUxGYTJISXZ5NjRDN3VEYktZc21fUzZKQWN3bFh5bGEzNVp1ZFlvNHVhUmlGMzR6d1M4ZDA2M2s3UHZteWlzWWJDUWVEb0U3UktHcnl4a0dkd0VEbVhEYUl2ZHZIVHloRnhPOHMtOFotclFlNFFNdnczS09WSXBoMWNlZ2RMVFBDSkpnT1RZcnFCWGlYdXd2QXQzb1V6YnJwcUVGTlNNWTNwTnY3ZmphZ2ZqQQ?oc=5",
       "category": "feed"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29T03:49:49.608792+00:00",
+  "checkedAt": "2026-11-29T13:36:47.439756+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -48,6 +48,166 @@
       "category": "official",
       "imageUrl": "https://www.vice.com/wp-content/uploads/sites/2/2026/08/Rockstar-Releases-New-GTA-6-Screenshots-of-Vice-City-Jason-and-Lucia.jpg?w=1280",
       "imageCaption": "Offizieller Screenshot: Lucia und Jason vor Vice City"
+    },
+    {
+      "id": "rss-386c12c33086f90e932f",
+      "title": "Das Versäumnis von Rockstar Games, gegen GTA 6-Portierungen vorzugehen, könnte Sony dazu zwingen, God of War Laufey für den PC zu veröffentlichen.",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-29T13:21:44+00:00",
+      "sourceName": "GameGPU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOT0owRVJULWIwVWhxVFNLYnNyQU9QY3BrT0o4ZjBudXRZdUhkWjE2WnJWbl9Yd1ZaaWlTTXQzN3pESkxMQUkwcHlORHE0OGcybFRaT0FLbzJRSUxQLVlTVnBZR09pVWg4YXF3MlR6OVlxZW91cEp4YjAyVEhuMFdEQ3pEVFRxSkxoeGg1QWJoeUJhUWg0V0ZlaWhuQ0RiX292S3RBOXRVT3VrY0JkanhSM3ZjX216b1AwVmtBZFNJV0R6emhFWmhZV3ZwT19TZjRfRzlvTl9vcElldw?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-e871881ff00f1f93f8f7",
+      "title": "GTA 6-Fans kriegen Multiplayer am PC zum Laufen, bevor die PC-Version überhaupt angekündigt wurde",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-29T13:01:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUHhDaVVZSnlJSG5Ham10Ukw2NEl2NVQ3eGVQQnFPcEEtc0M4Q2RtSHN6QlNpUG5aNkhhTDVkWFNyblFUUWpZQ3NSaGVtRWI4VmNsOEJlenNjdjZfY3duYUFTN2lOaTRtTlJwVUlXNXJQcXdVQUVFLWR6THNSR3hENUJ5ZmZPdmI3aDNj?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-7ced96ca3766093c37b9",
+      "title": "PS5 dank GTA 6 fast überall vergriffen: Doch mit diesen Tarifen bekommt ihr die Konsole",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-29T11:45:00+00:00",
+      "sourceName": "Netzwelt",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdm5CVzNUS0hKcHJZR3Jhb2QzRDdIYW1LVm5hUXVsd0pvVzVDSElLNFBTak5QX2dJYUduM1FPNGpsRFByelpVNEw3Y0RPRkM0ZGtVWTIwTU5IbTZZbDJFR3AxSmlpWnlueVZCZF9RNDdNd3hIQklXVlFsN3N3UDdyV0U2d3Y2NElJUVhHYTZPdld4MnBWOFg2cVJxeFByRkhQM2xwUk5VVy12M1lQUWVveQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-0608855d33ef6c8bb32b",
+      "title": "Eine Version liegt vorn: Auf dieser Konsole läuft GTA 6 am besten",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-29T11:30:00+00:00",
+      "sourceName": "CHIP",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcEhhYVM1aUdBRUhESGZzT0NlQWpFTV82UHlKVXRTYUxsSlA0ZFUxeEtPVVBwdjBvVWpYYmljWkVUc2R1NVlFWmp6UmE4UzByQW9JSlplbW40Mk50clNqaThxWTg2b0xwYkVBT0Y0WkRZZEkxSFNjQS1sTWZqcnphRExDRDFzSU1zN2tmNnBSWmpzQ3NYRkVBR0NrLVVTRjR4TEJHaDdjVFhJMXlLS29GSkFVUmpMUzJtRjZqTmJXOVU4T1Bad3NmbEpLMC0ta2pqQkxLQS05T1M?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-e9ba68fd745ee21dc554",
+      "title": "Spielen wir in GTA 6 in Wahrheit nur Klone? Fans spinnen inzwischen schon größere Verschwörungstheorien als Cal",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-29T10:41:00+00:00",
+      "sourceName": "GameStar",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xNzA2YmN3UkpXTXdSOWtId2dHWVp1YS1zLVUyX01icGlRUFFEVFZWeHJ6M1pMeXdyTEFjTUV4SkJuVldDVTFzSWlFZV96SDdkX0d6Q3gxcGM3T1FJZ1dfTFQ4MzN5TEYwUUdOQ29aSU4?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-c474e6d2eaff0f411b4e",
+      "title": "GTA 6: Deshalb musste Rockstar monatelang neue Animationen für Jason und Lucia entwickeln",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-29T09:30:00+00:00",
+      "sourceName": "Eurogamer.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvZjdYRUh0TnlvWHVTbzRYUkdsemFjLXF0ZFl1OHB6TEdKdGM5YmRRcEd2cFBtMktyZjJSZHhWWUVxMkVfZ1V5b1dINXczSFJuSjVTUTJBNFhMVHZmZUZteWlGNXg2TVVsWGR0M0RR?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-28255bb705e7b5889a1b",
+      "title": "GTA 6 räumt in unserer Umfrage ab, doch ganz ohne Kritik lasst ihr Rockstars Meisterwerk nicht davon kommen",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-29T09:15:00+00:00",
+      "sourceName": "GameStar",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRXN3RUNaQmszeHMwbjh3MHE1VTJ4SU1BUF8xMzJtQm9aYWF6OEt6WVYwSHZHUWpiT1A5TEt5Y3dZd002SEU2bGxlT1o1R2ZQT0thcExjclFUNEFjYU85TncwTEdGdDlYcUZ6QjhVX3R0M3JXWm1KSnJOcXlTSlNfc0JOZnFlUQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-ca5dbd0b7f5359afb52a",
+      "title": "Die Idee hinter der Omnilizenz für GTA 6 und andere Spiele",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-29T09:15:00+00:00",
+      "sourceName": "PC Games Hardware",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOFVpSjVtWVVUeUlhZHJxYThXQUd2Vy10c2EzWHFJUzUtQ0hMN1EwXzJHQ256aU80ZFN5NVRZSmgtRjU3R2pNWEpqbjc1YWtLdTZjMk9xNmpId002b0dKRXpqWk5sT1VKczhNaU5scWFucW13bW5EeVdicWYxUU4yUkRNazVXVjdYdU1BWC1WUFRjTUFPcmxhMXpFX015V3NPUkFrbl9UZi10eG1vbEhQajJtb2tZM0lTQ0g5NUczZ1RESGtINlJIS2x6ekw4NWhMbE1oVkRYSQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-d2d14bbd398be8c61a7a",
+      "title": "GTA 6 frisst ein Drittel der gesamten Gaming-Aufmerksamkeit – Live-Service-Titel brechen massiv ein",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-29T08:00:00+00:00",
+      "sourceName": "PlayFront",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTWROWF9JcWUzUEoyWFczVlhXYmtQUTRydmlFS1VzMmwwWGRmMmhxVy0zazNhdHdEQkFGYWVQUFZVdmZtcU9wcTQ3NnE1ZW5lRlVFQ2lQa1NkWmRCZl9vaFIxdFFHamdLQVo5V1hCcDdjbG1oT2hNTER6ZXRhODZDeGNoTm5Mb05pbG96Rkp1UzBIdXl2OWdiblhPOUNZMlE0cXNObVpWYTk3d0ZNVDQtdkNCeW45eUk0UjZz?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-e646d2f4ed1cdb7881cb",
+      "title": "Wochenrück- und Ausblick: RX 9070 XT oder RTX 5070 Ti für GTA VI zum Fest?",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-29T07:00:00+00:00",
+      "sourceName": "ComputerBase",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMFB1WjVmV29IZjRTMlZGemJSQlRnZnUtbmZDUEdmNmw4aUk5MHNfQ1NzS2lIQ1BKMUR6dUstRVR5dUZMckhqRzRXbl9OZHR3ODNIQ21kY2VLVmQwMm9SZWFNYldZalZRelVnNlRmMzhGaXRoZlJXNE5odTRWc2g0Y0huOF9STnE3RnFKUmNRTWlmU3Z0cTRF?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-c9ba83c46f4095a76c44",
+      "title": "Ich spiele GTA 6 gerade im »Koop« und erlebe es so auf eine sehr besondere Art",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-29T06:51:00+00:00",
+      "sourceName": "GameStar",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPckdSbUNyN3lLWmZVTE5PcXZHbm4zUWgtNFp4RjlkaEtTTFBsN1BoYnotbDBuamVoUE9Jb1NYeW00eVU4cTloWFhPckIzbE9pNXRoRE9keWZIY1BDR3BkUWt2ZjhjVThtQWk0ZW9pWm8tdVZrMm1OZGltclRkZG1OUjdR?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-7af325785a30d77e3b5d",
+      "title": "GTA 6 läuft auf modifizierter PS5 Pro wohl mit über 50 FPS",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-29T06:24:00+00:00",
+      "sourceName": "Allround-PC",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZjNzcGIyek02Z1FtN1pPN3lPS1lrOU50eXFsM1hZQjFvUEZpbFpGVHg1QWFKSmxxWll0UVVOeEt3ajNzVUZMLVdwM04zdEliZUNzdVRQVmpUb1dqQXdkR21OU25SZXJfdm1MRG9Kc05fRVFrdk04T1dELU9VM3hmWERpLTd4VkVHVFY3OGladnZGODJlOE5MaThPR25YQQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-61377bcdb52c57a38e86",
+      "title": "In GTA 6 solltet ihr auf gar keinen Fall einen Tesla klauen – Er sperrt euch ein und bringt euch direkt zur Polizei",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-29T06:09:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94UVJLSlpPUDhVMjV5YkhXNk5lM0RSTUxHb2FhQmFJX29PcVNBVVFDZ0dqaEZkXzZOd25LOFlEVXdZYm5EX015UUV0N1Z6YTJ5NjlobmFhNVFHbTF6Um1hckxlVlItTHdkc1d2NU52Y0gzQjVWbjN3ZTBR?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-4e53e79b5d8669653b8f",
+      "title": "GTA 6: Vor dem Release hatte ich Angst um Lucia, doch die war völlig unbegründet",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-29T06:00:00+00:00",
+      "sourceName": "GameStar",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb2U3TmN2S3pib0NnY0lhQkRSRENDYV90SWpnMXJoU2ZxVEFIeEF6V25sa21hSk9hRnA0S2dZU1VHa1hjcDg2SWF3TlJKTHp0elNuZUtUT3VmT25sZHY5cVFwRUlKV09fY0xsYnlielc3STUtWmVmLXlJM3REWnBoSFlyalFDSU0?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-dc12d6f2b9f40f326fb8",
+      "title": "GTA 6: Steckt das Setting von GTA 7 schon im Spiel? Fans diskutieren",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-29T05:49:00+00:00",
+      "sourceName": "GameStar",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVjlSRGFXMjF1eGFVUGJOMEE5V3d0NlhlV2RJM1R0ZW80UHdtWExDcExVeWFxdnFPdmlEOG5NX1JSczNZUmRuLTRVdFB5clNyNm9QcXRWRmg1VGhaaEtJOG5RSENVRTBuVmliUUdjX05ZNmFxb1BfT3o3Z0ZKdVJITDV5alhWbnU1cktv?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-5cbcdc3e526ac8a8f39d",
+      "title": "GTA 6: Dieser Podcast liefert Spuren zu Michael, Franklin und Trevor",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-29T04:15:00+00:00",
+      "sourceName": "Netzwelt",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb3ZlMDVqU2IxM0V3YVRhdEJpOTB3bXN4U0hWalFseXZFeV9xNVdPZUl5aFktQTQ3c0RRbnlIXzRoRGVsUVd2MnlzQXJfUFc1TlR6ME1qQ3VFMUFqbFV3LVBwYWQzZWRETFdiUkktbWZYdHJFbmlocVgxcnVqTldrQzU4S1RlUlJ4RWRSdHlWQWRtZ2dScWRfTQ?oc=5",
+      "category": "feed"
     },
     {
       "id": "rss-4c5b738b9f82f6142129",
@@ -120,6 +280,26 @@
       "category": "feed"
     },
     {
+      "id": "rss-26619befd601a3275c14",
+      "title": "GTA 6: Diese eine Einstellung solltet ihr unbedingt noch vor Spielstart ändern",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-28T18:23:39+00:00",
+      "sourceName": "4P.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQWphZjRYcExvNkRDM2VWbFh2TGZ1VGJuZXZ1RGMxamJLTnRxT3BCR3pUZFdwZUdYUnR2WmVmMlN3UXJMeDdzd3h6bFAzUFpRYng5SmNpQUFBeXJBVWEwR1NCOGxoYXQyeU11RXBWaUtIRmxlaVpTRmZRSHd2V0dhV1Y1aldOdm5YUkZzN0xKQQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-30eb8842ab52907ef6a2",
+      "title": "GTA 6 am Black Friday 2026: Die besten Deals zum Loszocken",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-28T17:03:00+00:00",
+      "sourceName": "CHIP",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUHFlSnpZZHNRV0VXcXBmV2l1S3l2Ym5fM1otbkl1YkZPanhuTGZIcG44QlE2MkNDZ0lYMmxJb09FckhWVzVITHRUOWtCdGk3MG1EeTh5Nmh2MFVHTGJpYWZoX2d3dDRBT0xQM245bDRwZEloUnR2ZHcxa0ZrWVFNUXlvbDI2ZGkyLTR1bl9WTm1pUGdkdFlMZC1iX0poOUQ2c2ZaaW9LTzQ2VjEwS0VXcVJ5UkF0cnJPNER2UzdOSzBrakpXbHhHeTdQTzFsdVJibzJtYTlmOFB0UQ?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-1d4a1f87a7c2c922b646",
       "title": "GTA 6: Mining-Platine ab 120 Dollar hebelt das 30-Fps-Limit aus",
       "summary": "",
@@ -147,6 +327,16 @@
       "publishedAt": "2026-11-28T14:24:53+00:00",
       "sourceName": "GameGPU",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdDNZbEp6MGp5eTFadlpZV01pU08xWmJPeVdyM2FvNFpCcjcwUGtTMUdicGtORUF2dkUzc3VwaFp3U2c5UDBrM3lZam5CVFBjeC1rRENuTmd5bE8zdlZYYWZXeVUxYmphdEpiWFlFTzFMYXR0MGNxN1RuSGdHSkJmYTNLbk1FVHdaV25ZU0s5TzQtd0pFVElJS0JIN0VZRTA4ZTBaWFloZkV3X3c0Q1R1b1dFaE1HWnpkd3lqNHhYQW9YakJIXzNxc1JR?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-620ef78a0933f6ce8603",
+      "title": "GTA 6 ohne teure PS5 oder PS5 Pro zocken: Mit diesem Sony-Gerät geht's - mit Einschränkungen",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-28T14:00:00+00:00",
+      "sourceName": "Netzwelt",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaEF5NkVuLVh1blpqdG85SkItOVhlclNpbUpwQVFXcmw0TmJRM3pjNnhrVmt6dDRyVWNKN2dRUkk0YVY0clMwSVBfUHZmRW4xVUlKRFNIZkZWeGl5MllOakhOMTd1UHdsaDZFTWNrMzJkWWxWVXJmdUxmUzRTbE1aakJzdGprVDZqdTlyTFlReWJCZnpRVEtJdm1tR3Z5OVNwdE5DYmZQaFJkbS1fcnRwaGZoWlVuMjNOUklaMmx0TlpVaHZX?oc=5",
       "category": "feed"
     },
     {
@@ -190,6 +380,16 @@
       "category": "feed"
     },
     {
+      "id": "rss-fa12903f2fa456359638",
+      "title": "MediaMarkt: Galaxy S26 und GTA 6 zusammen kaufen und sparen",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-28T12:28:00+00:00",
+      "sourceName": "inside digital",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVmVselFvWlUtcVFJb3pBNUFzcExZdzBOakk3cWtDdWJqVDFtbVpJRzZ4WGFaM2R0NURna2tfdmZaM1RQYS1wQkpCZlBRVk10MHNxczl6Ym1EOW9iZDh4TV8takxUUm1zLW1SekVrMXZTNnRfUDg1SXRld2F5eFNrLXdiN0JNTk9JSzJvUjBQTHV0bWPSAZgBQVVfeXFMTVZqMmFMQTl2dUhaaVJHdXF5TXJOSndUVFc1R083ZnBfcFdGVlVXOHc2WEFoUmtEcHJxOFh5ZkpwOV9ad0VtUnZ0YVpnSEFVelowZnR2SlhMWk9rMmhIbm9OSGtSR2w5blBiUGlyTGUyMHZaNjdXWUhEMElGdFF0VjV2djlxZkxPS2tLNW9zVW03UmxkUDhiU2M?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-b16e6d6089e8259e4add",
       "title": "GTA 6: Was ihr auf den Leonida Keys nicht verpassen solltet",
       "summary": "",
@@ -197,6 +397,16 @@
       "publishedAt": "2026-11-28T12:00:00+00:00",
       "sourceName": "PC Games (DE)",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPME9vNmRTY1lvRmNaV2ExTmxtMVF3MFlRWjhGd1FZRHRxcUZzM1VRbHBLV1dzWjBTLWNLWEs2a203WnRkR3lhdDR5T3M1NXJ0RTRwSzRhRV81V0hfR3FidUdqZkhsRWwxOW9yQVQ0Mm9XUU1laHlkQVlKLTVORHVxa1pEa3liM3ZuNlNkWGxzcTJKWE9Oc3ZHOTE2R1dkaTVvYnNmV2Z0b05ZUDQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-8f64d29774b3dd3683ec",
+      "title": "GTA 6 auf PS5 - Messung zeigt bis zu 274,2 Watt",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-28T11:49:05+00:00",
+      "sourceName": "PlayCentral",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mYk11SlIxMEg5QnlCMk9tYm1sMXMwUDJ3MzQzVzJxaXN4ZzRUUnN2bXJJeWwxTjN6Z0loZFZ0QmxpRUYxUDd4YjRkZUxvYTFyQU5iTXdweGtVRGF2bFFPWkttcE4?oc=5",
       "category": "feed"
     },
     {
@@ -210,6 +420,16 @@
       "category": "feed"
     },
     {
+      "id": "rss-17d5876fc3775da75524",
+      "title": "GTA 6: Wetter-Bug beheben - Mit diesem Trick lassen sich Regen, Hurricanes und Co. auslösen, sagen Fans",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-28T11:19:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03dnJ0Y2tQZ2FxN0xxY282SDBpS3BFdDZ1b1RhLVctY0lycE5vaElOcjd1YlN2aXJXZkMwYXlqT3ZUekFPUTJhSkJqNl81d0hXbWlxTEoxOXlaU2dIcWx5MkN4T1ZDZy1aNEJvSGpMNmM4NmswTmpN?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-6680e134f22ee29d8fee",
       "title": "GTA 6 auf dem Mac: Inoffizieller Port läuft mit knapp 5 FPS auf Apple Silicon",
       "summary": "",
@@ -217,6 +437,26 @@
       "publishedAt": "2026-11-28T11:00:00+00:00",
       "sourceName": "ComputerBase",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbFF2NGRkYXlHTEExZFg4XzdDOERjd2gyNlRIUzJEaUI2RHpoYjZCc2N4VHhtbTRzT2dmNUdPZmFaX1otYmlvQWppRFdoWHRwVHJDN2wyT1hNRnpscEl2bzQ5SElEb29oU1Q1V2ROcDBpeEhDM2FyTVBnOElkOG5EcWhWZlFVOElWQWdOXzNSdXpOVVJJY2xoanViek1sZzV1TGxtRzY4ZVI2MWpsN1V2Z1VOZmotc2dDM1VhTy15SGJncjA?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-9306771f3852990d04d2",
+      "title": "GTA 6: Neuer Geld-Glitch macht Spieler in wenigen Minuten zu Millionären",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-28T10:45:00+00:00",
+      "sourceName": "PC Games Hardware",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd1hiZXZVekIwTWc4XzBVZnJqZmRYZFV0c3dONmtFeGZocWZqaHRTWmVFRkhYZ04tYUtFVzdlNHFkWVVpTW1GRzFUenZzSUFDam9FNDNsQkNvVF9UOTRvSk5wS2hxS1ZPYk5zZElLUnNFbDNFXzZOb0FpbEJ3NWJEeF9yT00yeXhYOGJmbjRaODhBdVNKbm1WNjQ4TEZzYkpLTjlv?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-4cb7c2c4f71bba28e6a9",
+      "title": "GTA 6 auf dem PC: Bastler träumen vom eigenen Port – und laufen direkt vor Take-Twos Wand",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-28T10:00:00+00:00",
+      "sourceName": "PlayFront",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTGZURXZENGpiUWVRMDhwNi1TaW9HU3JqajlXVFhpTkgxaE8zQTlXRzFyamtzc3JoaklRUzAtSUZtWjJxeE1FUTViRVI2UTE2dm81TW9jcXc2WVJvNnloYkpCY1dEcGNid3RZcjl6U1dkZ21hRTBRdTVrT05DUmQ3NUVHemh1OHRVR29ZN0Z1bGhNYlBGbFIzRHJyUGdmSlFldU9aeWM2OEVFWHlHdmc?oc=5",
       "category": "feed"
     },
     {
@@ -257,6 +497,16 @@
       "publishedAt": "2026-11-28T08:19:41+00:00",
       "sourceName": "4P.de",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE84QjhvX3k1QUlueGQ2RFhKNjZYaHBDVkN0c1dSZjY0MmFUNlY3S2cyakdOREJOX3NYNUhnLXlwdWRONGxJam8xWEVlcURXYTUxdkloY3pucmFkQW1kN0RZYktiRVpYZXZpeDFJM1A2WWZoOFFidjlMU1VR?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-189071b7d7a3f2f03a67",
+      "title": "GTA 6: PS5-Spieler macht einen großen Fehler, den ihr unbedingt vermeiden müsst",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-28T07:39:44+00:00",
+      "sourceName": "Giga",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVnc5Z1VBRWJIMTg0aEpLQXg4SF84S1NFWHUyUlN5Qzdaa3JWTzB2MmhlWFNYd2NRc2lKaTNnRkQ1OU1XTl9Tck1uVmpKQk1UeGhTR0JxdzRmNElmUEpkaEJId0lRd3R5Z25QYW9sNGlnZlNHOVlwclFiUjRWWTY4eG0xUEZpUEZvUjRYdTJHSUV6S210RjY5LWFoLTd3RTJJaHVscGQ5UE5rUXlEcjktTGFJei1RT09EZmFod0RrdE81N1ZvTGlOejZSSUhOZw?oc=5",
       "category": "feed"
     },
     {
@@ -670,6 +920,16 @@
       "category": "feed"
     },
     {
+      "id": "rss-12e8fd771edec9194927",
+      "title": "GTA 6: Warum selbst ein Screenshot rechtliche Folgen haben kann",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-27T11:45:00+00:00",
+      "sourceName": "PC Games Hardware",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRmpWa1VVMlhxTHFtWDBTaWJ6RjdXTmFYVGdiREpBZzYtcjBHc1FKTUp6RjJTV0tSTkd6UHZXd3M2bjVfZk5EWE00dkVHNTc4VzVFMzhPN0ZyN2NwQVFmSXVpUW1MYTBfcDF5N1lTYXZURV80dTZ2eDQxV251c25BNVFkZ0F6NzFPaWphWUExcW5OSm16VkNaWjB0ZWE2cUpJMDRsUDhRdV9UMWlNWFpnY1FqLTVmVk03RlhJMA?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-4bab4919acd82b91f6b8",
       "title": "GTA 6: 5.000 Dollar auf die Kralle – Ich habe in einem speziellen Kerker ordentlich abgeräumt",
       "summary": "",
@@ -757,6 +1017,16 @@
       "publishedAt": "2026-11-27T10:14:36+00:00",
       "sourceName": "nd-aktuell.de",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdGVXUTJiUUFYTXFkSUFjbm5SVXhRM2diTVNvSnZpcEdsRFE4SEZfRXkzMUtZN285QURLaDRuMWIwb0g3X25ENUhYeU5rNjloakhfQmNfMXNRRE50cVNsOUViNDJlZTBPRTFMSUc0Ml9vMktfWGctaG5NQVhJZ3pQRW14ZERQVEVfeloybVRMbUU5M3pON2xsLWN3dnBqVWtxR1MxeVBtNGFrdm5qTkxfQWF6RG5JNmNwRnMxVU45YXluRjQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-fb8e12934473ae02e1bf",
+      "title": "GTA 6: Inoffizielle PC-Ports erreichen bis zu 29 FPS mit Mod-Menü und Launcher",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-27T10:11:56+00:00",
+      "sourceName": "Hardwareluxx",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNY254YzFIbzVpRmZmamQ1YlR6QVlERDBSZ0xIbXpGMHZPUDFtRVRTWk1UVU16TTUyaTlOUUlBbDRMaGFLUmtXLXJkdDBzdGdMYXVVbXFfMWcwU21VWGdlQ3dlWmFzcTlPaThrUXFuQnlqdDc0bzZEcUpsNFdvT0l6WkJJb3Ruc3Nzb3lGX0JHd0REam1zbW1KRnNzZk9mcHpZN1FHQXhab25GZ0VmbW9OcGlxUTNMZE5sTS1fdXlZNFp1RzIwZEtWeUgzN1U0WEtVZTBXYzJnRGNMbGs1czJmZDln?oc=5",
       "category": "feed"
     },
     {
@@ -1277,276 +1547,6 @@
       "publishedAt": "2026-11-26T12:02:40+00:00",
       "sourceName": "Business Insider Deutschland",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeHZ0ZVJSdXJvMmJybXVZZTl0RndzSWVvMUxGYTJISXZ5NjRDN3VEYktZc21fUzZKQWN3bFh5bGEzNVp1ZFlvNHVhUmlGMzR6d1M4ZDA2M2s3UHZteWlzWWJDUWVEb0U3UktHcnl4a0dkd0VEbVhEYUl2ZHZIVHloRnhPOHMtOFotclFlNFFNdnczS09WSXBoMWNlZ2RMVFBDSkpnT1RZcnFCWGlYdXd2QXQzb1V6YnJwcUVGTlNNWTNwTnY3ZmphZ2ZqQQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-eacf966995dc46617f7f",
-      "title": "In GTA 6 kann man Missionen nicht wiederholen und das hat laut Rockstar einen guten Grund",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T12:00:00+00:00",
-      "sourceName": "IGN Deutschland",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBoV2F0VVFjcHdWVktJNDRUSDlhZmlhX29kaTZnSWZLUUk3eC1kRFE2S1JKOXdnaFZ1ZlU0NzNPQ3JuS29rTjNreUxsd1JGWmlXTzRoampRRTlWTno5QWlUV0JRUWV2ZWs3VVJuVGd3RkNaeFp1Z2hoYUk5alRnWTVUTU1yUVhsNGxqOFltVzQ1N3ZCd3BOcVRXTnVlQUhjdE1PN25NN0syaFByb2t3by01NGc1c3BNRnNoSmQtSFdrV1ZqWlhxeEIteWREc1Y2?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-cbc17f12ce179ca4ffe6",
-      "title": "GTA 6: Diese unscheinbare Toilette macht euren Charakter permanent stärker",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T12:00:00+00:00",
-      "sourceName": "PC Games (DE)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSGJwTm8tcC1Bd2RQYzZrRm0tcFZzSFhleGU5S3BPeE1tMjh1cTBvcmJFWDBjYU1jWTdjdXNNQXExV0JMX2thT0FNUk1mOEJlMU9fU05MWFVaS3ZNY0hzRjZWWjlmd1BQdFBjTk9EYWZQTDBOSXJQWGRUbzUwMFZHSW1VcWh1UW1XYVJfU1JyZDBLZFVObW41WGl0SnlKdw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-1dee186d869f59bdc402",
-      "title": "Angespielt: Nichts ist je vergessen: „GTA 6“ sprengt alle Maßstäbe",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T11:43:23+00:00",
-      "sourceName": "Handelsblatt",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNazlRNEoxdm41bHpVODN0RjJRc3RSckxmekV3WllPNTYxTlFienlZUWxhd21hTmFoY3FpeGMtVG05YUlpX0k2YWtHU0ppZkVTVGRyb1lfNlRSZGh4cVhHT2p1ajZLeFFudHNHSkpmLUhaWjFuNG1uSDg3MkZ2ZXkzWnRJaHNSNHZ3RzN4ZkJId3A5amliRENwZnpYSXpGYnFxb090dWhGSDZEanVzOVMtRGc3OXdkRE12bFJ1RWEyalppS2ZFOXZV?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-46ac72597d63403cf710",
-      "title": "Trotz Rekordpreisen: Wie GTA 6 die Hardware-Verkäufe von PS5 und Xbox in den USA ankurbelt",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T11:18:10+00:00",
-      "sourceName": "Eurogamer.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBmUG1SYi1MaGVOTFJMSEJPTkd2QWxiblVCMXNFYzZ4a2pIQ25oNDBoSWxramZhckJHQmd1c25za1dRMXlKX1pYTHIxS25WYmJVUzEyQ0tQcVUtUkhjZWZUd29Vdw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-f9791375e41e88732414",
-      "title": "GTA 6 auf der RX 580: Warum auch eine RTX 4090 nur Einzelbilder zeigt",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T11:15:00+00:00",
-      "sourceName": "PCGH",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjluTF9mTTN2NmpCZmFSeDRVby16bHExMVpLMk1FNmNSaTFFa1FpSVY0NXIyTTR3NzFlM2RELW1IV05fd01KTUlKYkFFZzl6Q0tYaWVQcUZJYjc5ZklkRzNqQzJHN1d1cDVmelZDUWJNT2hvWDRDNWZWQWpEVlA1MDg1bkhsQzBvNFFOSkt3R1pHVzJZRzlySzJMMm1XTlgyb1laMFJnSQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-9bb1db23169c0ab6f035",
-      "title": "GTA VI befeuert Gaming-Reisen: Hotels mit Gaming-Zimmern im Trend",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T11:14:02+00:00",
-      "sourceName": "Euronews.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeFVhMFViTzhqeDJUenQ0ZTBKbnRIR1BBTkpUNWU5Sm1xR3NaT2c0Q0I5ZnhXdWxJRmhzQWJwZXNjcG5xTlJtUkhGNDBZeTRNbmdhVEVwbDJuM2Q4cGo0d0txSk9QU0p1SDF4Mnp4WEpfVGpuZ1hjZVVRNk50NXpPTEphcEg5SEIySDFkYUhENjYxd3ZDVlJkT3ZhY1RlSGxf?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-8deb78e08a76a5602f37",
-      "title": "GTA 6 bringt erste PS5-Konsolen laut Berichten wortwörtlich zum Qualmen",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T11:00:20+00:00",
-      "sourceName": "Eurogamer.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBtVm0taUw5bFlKanVnZjk2NmFfS1Y3VVc0WHBPSkxfUFBXSFJObTZUWV9iWXBGYWszdEc5Uno0alBqNGdSWTlRaHZPQ2FmWWdpZE5hMnd6dlAzZ01fRnd0V0NXRDdUZFIwSzBXZTlPa0d5OFphVVpB?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-2b80e4d3e3c0c0d67d21",
-      "title": "GTA 6: MontanaBlack verdient mit Livestream auf Twitch 38.000 Euro an einem Abend",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T10:57:46+00:00",
-      "sourceName": "BILD",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVFllemY1V1ZmczI3a2JEWjF5bnZlSE5KMktSZF9TNjJSVG4wVUxFNl9nN0hMRFM4S3RvbzNobU95U1JYSmo5TTB1QVhIU0dMMDZGQk54NzM5RXp3YVc5QVBvVEY0WV9seWQ0WFltczhkUVRFTnI3T0ZfUVNVTUhnMmxMQWluOEZiSy1ObkE1MFVsU2tyRmRUU0FEY3lzWmdjNS16VWdHNFBLMjdnd3VZZXFMNV9hNHF1MjZwWnN1ZjNtYU9XTm1hRmNoSjVGMWFqaVB2aEhRN1VwMlg2NkE?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-60792c8cf925c8d69961",
-      "title": "Rockstar Games: Inoffizielle PC-Versionen von GTA 6 erreichen 5 fps",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T10:50:02+00:00",
-      "sourceName": "Golem.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjZ3NTFMY0EzT3FxNkttcFBYVng5TTVrY1BCc2wzMHM3NHZObDhqMVdfSHpXcHpXVGFJY2RqMWthU0swT2gwM1pHLUFUQXJkbjVSaFdvckVtbW95OGVpdkxDTHowRmZTYmNxbnZDYzYwOTVmR3Ezc21PNlRXTVNJQ3hKVlpwTjBRbk5xQjJPTXN1bXYyVXBzSHFDd1NDT0ZNRjBFTElxR2VZNHBKSkE?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-0bf3fdbad12da0e5a591",
-      "title": "„GTA 6“ & der Spotify-Effekt: Carly Rae Jepsen und Justice mit Streaming-Plus",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T10:41:10+00:00",
-      "sourceName": "Musikexpress",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWDJMUFV2Z3k4UnhQMDltVklSSzdzMEdNbmdIMTRkQ09STkozWFZlejV6bzNjM2JzMGlfemNneTF3R1JGNndaX09qZXZMbzZ3VEdSSHhxbDM4djNHZ0VPTGJnV090SkdDNFNGdDEza2QzdmdBd0JhRTZJMGtHdzFldkpBSG1NLUZNbFpZeHNLbkNnekg2dkE?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-4bc4244e53bab5854072",
-      "title": "Es gibt tatsächlich ein „GTA 6“ für Kinder - und das schon seit Jahren",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T10:40:00+00:00",
-      "sourceName": "PCGH",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcjN4V1R1cmx1YmtVajFkQlJ0VS1FQS03YXZoNUtmTzdCWHhINzVPM1B0TGNMcm1yMlB3U2RlM2lWeDV6M2ZjbXFrVW1pNTJNaTZGSmdhZlRFUFNfNG5DenFJNU9mRlVSWklPZEJmWW1TRVBPT1BDWUl6ZnA2MkNib3FTQ0Z3dzlGdzRhQ3NlWjY3VG9sSl9v?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-ba1a3edb287a1b58bbfc",
-      "title": "Nicht EU-konform – GTA VI in Europa verboten",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T10:32:50+00:00",
-      "sourceName": "WELT",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQWdZLWdsUHlLVmd6bW9DUHdwaWUtS3F6LUZLMkc1Q1J2d2oxVS1yREVCR1lMYWxWc01WemNOekJTTUg4RTRNMTB6Q0lNcU1iY19yNEppV2NDSlVjU3pyYmgtT2RaV3lNbVBWaU9YazJRa0VNYWUwZVh4YTNjd19YN1pybVBkSWFXZGRiMG1BVERqUllYOGNWOHBSeHNCZ2NBV1ZrSGszQkI?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-9520c7d23d458499a599",
-      "title": "Eines der besten Features von GTA 6 war eigentlich schon für GTA: Vice City geplant, verrät ein Ex-Rockstar-Entwickler",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T10:31:10+00:00",
-      "sourceName": "IGN Deutschland",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaDBDaUNtMHc0UDBvUllvLXFGaGFEMjBqcVRoT2trY3NzVmNxTnpaYmQ1Ti1TdDF5ZnQyVWJyWVdmV2VxU3FGS1gzUHJZVTh6b0VVTlU5bVFzS2N1X0lSeEp5T3hGZ05DY1RMQ185TXpJZWtCUGVXRTdDR29lQU1XZ0wwSjJzdGVtNnczalZ6UlFNMjhaaEJxM2F5aUxCRXdrSFk0QjZuSHFQX3U4NXJYVnVuTE1maDJLV001dDlXbzdKT29EZnZudUdwNVNoMUE2eUlIZHpabHRmU0F6SGE4?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-cea8eb968240249c1e98",
-      "title": "\"GTA 6\": Hält das Spiel die hohen Erwartungen?",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T10:09:00+00:00",
-      "sourceName": "NDR.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV0NCSEExWEpmaVhkeExRdkhDSGY4WFJzeS1jNkZ6aHFjakwxTTBLTWRYV05NM3hfdWFXRzN3ZG1lSERKeEFfVHBWVkhWVTdLaUdUQTRGUy1ScEdHT1lBUlpVamFvbkticXpPT1lhQWFDTEwwc2NEa2hBQ29IZ1ZVUmNOcEdPWUV4cFZXTjd4Yl9pQ3ZFUlE?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-8b1f5e0e165f09c63617",
-      "title": "GTA 6: Rockstar hat die Backrooms im Spiel versteckt – und ein Besuch lohnt sich richtig",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T10:00:00+00:00",
-      "sourceName": "PC Games (DE)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdFkxaVRkazVERzdqR3R0aFlxWjhZLTdCU0RBdXBjVGF1cFlLeFoxMW5uY0ZIWmVBMEE1aHZUZEk3VHJBNVNxZmE2XzdXNFRlWlNTTjI1em96SjRtWFl0cVQzNjh2QUJJZVRvdlpSRkp0am9rMzVWeng0SjRHMXVRSzhPU2RXbWhmOTZnSDc5SE5jTzBlbkV3RGZDUFZrWDRI?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-b1273d4664a84125ae03",
-      "title": "GTA 6: Das ist vielleicht der cleanste Banküberfall, den wir je gesehen haben",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T10:00:00+00:00",
-      "sourceName": "IGN Deutschland",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOejFMNDIyVzZLY2g0Q2p1NFduQ3o5N3pJdm15RmJxdXRnSHl2YlBRdnp2UDJPNEpmVGp2dll3dURJMnktOThPZm5FUTdsVEhEMzduMVNGQzJ1a2d6S2VqY200ZEExNEk2UXUwUGFlZGg1N1hLNkkzZVQwT0JkSHlTc3N2V2VlZkRWaFM0dFdxNm1vQTdTbE9IZFJMU1owal84aGhWSzJFRDRQTTZHR29EZW5iVEI0aHQ5LUtCaGx3?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-d5b896a3e29aa652383e",
-      "title": "GTA 6: Jetzt kommt die Hommage von South Park - dann seht ihr die Folge",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T10:00:00+00:00",
-      "sourceName": "Netzwelt",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMldxS0RWSXhfRWY0WlRiMEhhRUR0ZWlXSko0R3FiZkNwRF95VlpqS3IzQVhxU2tvRTR1Y1M2YUtLVWNoRWt5NExPdTFjcFBUTl9zMzc3SW1GMUMxbEpFRzNZV1JuX2hlbG12M1JBbzRqY0NudW11ZzJkaVlQSWl4VG82Y1pHMzR3aDFxQ29VQQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-50dff78ae037d125f21b",
-      "title": "Spotify verzeichnet einen massiven Anstieg der Streams für Musik aus GTA 6",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T09:45:46+00:00",
-      "sourceName": "IGN Deutschland",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeHowWTJoUHVnd3NjenZoa3VacXI2ODg4M3JJV1FkTGtmNHRyTXpYNlhROXZ6SVk1NWdVY1hnQVVsdkpfMkt6NW9xTkEtdEFOR0NiWDdSZjdsbU0yeTNId3B5Z3ZTQ3RwbGJldTJUZmdqelNXN1RTWlJ1ejhUY1pGTmdMY1NubUF6ZURHbzItSmxSZjBSa3BFenRhOUFHMEhVbm1nQmN0RGJBMzFDVVNLcVR3YkxHdVJFektjdQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-c44c2e3c634dbef3aaf1",
-      "title": "Was GTA 6 gelungen ist, soll auch The Witcher 4 schaffen",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T09:45:00+00:00",
-      "sourceName": "PC Games (DE)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWXp1aFplbXZQd2JrWE9MLWduMG15NUlreTlxNzhPdEtPbDc4aWtaQ2JaMHJVMVlINmxIbGVRMklXQThoWjl3eE5OYVZyeWNoTEFGUE9sLUdFc3dZUVdYdWVsS2lqdFVUNkZVZUpqYmRNZWgtb25kTEVYMWFBUURFR1g5dkRVVUh4RXA0MlU1d1Bxb3FBdGFPWGk4WXRjSkFOTlFWb1FpQm1VSkpSWmduYXJzNm0?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-73f6c83f0f779c2b52db",
-      "title": "GTA 6 läuft bereits auf dem PC mit bis zu 5 FPS",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T09:42:56+00:00",
-      "sourceName": "Allround-PC",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNzFhenlPRUFjN1lGX0pMYkpKVjMyMER2YkZVWFFkdHpNMUkyTm1lMUZGNEJLNnM5YmR4bFhGOF9VVnJWT2hlWC10WUZQOXRtRnBSX2Rya2pfemU5MV8wdzJNYVd3UXRRWXdyVzA1cDZhblpka3p3eFpYNmlVbXJBU2lR?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-4c5718dfdc9524960179",
-      "title": "GTA 6: So überlistet ihr den nervigen Tracker beim Granforma Zorrusso ohne Kratzer",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T09:33:00+00:00",
-      "sourceName": "Eurogamer.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NSnZxSXd2Rm90TFJ2YlY5bGh4cjZvelhqX19wd0JRVzlPcTNWTG1Vd3ZKV2puWEJFTHpWbTktbmZ6OVVYb3dieUlVbW9uT0M2NmVWSFROMkdEMzZZYjJlTThOQkt3NWxYclNZY1Q3Y0RnaFpVd1B1aDhWempmamM?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-e2b1d990c4c7b8a57849",
-      "title": "Wie viel GTA 6 steckt in der günstigen Xbox Series S?",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T09:00:00+00:00",
-      "sourceName": "PCGH",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOWVBc2VQeXk2Z2N5dzNqLXpac05SczdBVGlFUk1pMjFKQmRmWHVaaTlqMS1wOV9MM0lZUkQtejBFVWZVNkFZNzJYM3dDRVBZYW5GZXo5bUZLWTdwYVEzejZXSWQ4MWtJcmFjeFpEcXp5RUJWaVd4dkFwWnJxOVhzZF9HS05ZQWVsVVlLVXBwcTNMZHYtc2g5UUxsdUl5dVd4?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-3a42aa3c714980dbff7e",
-      "title": "GTA 6: Rockstar erklärt das Kriminalprofilsystem – NPCs sind nicht mehr nur Kanonenfutter",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T08:56:00+00:00",
-      "sourceName": "Eurogamer.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sWXFveVRZTzVMTDhpR25CQjNFaDRpUENZb0EtdEk4OHJtUDhVdEYyYzdJZTkxaGRWRTlCM3NiRnpUUnVvb0liNjUtVjZOUWNMZVZlcVhhREZ5TUljbWowaEZhZ0JadGt3M0V6NnpSeWg4RlVQTXNwNA?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-c01627933d93d2ba6fd3",
-      "title": "GTA 6 pulverisiert einen Rekord nach dem anderen – “historischer Launch”",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T08:15:39+00:00",
-      "sourceName": "4P.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2xKaXVnTnBfWkNpaDF2cjYyV2JSaEprdGJGbWJwWmpDcVZhR2U1cXd5VDA3TTRIbEJCVWtjUjc4YTVKeFdMdzQtN0dISE11aEloZDJ3VlBLMEQ2eFR5ZW9xZEJBaE5qYmluRk12LUM1eU8xN3FEVW52QUhES2NlU29oa0lSMFk4ZWJLTjFjcjltcEV0U3JWYXZzUkFONFJldWM0UHFB?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-bc82ba120e8197f0bd70",
-      "title": "GTA 6 ist noch größer als gedacht: Spieler entdecken riesige unterirdische Höhle voller Schätze",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T08:00:00+00:00",
-      "sourceName": "PC Games (DE)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNak4tUVJlR2dnZ3NXaG1nWW84Mlg0Vk9TWjBKbDNtX3o0UDRFbGstUTJsMmFUUXd4b3hSWndTTmpsaV9hV2MxYl9QVkVYUS00aERwRnNKaDZTS3o0cnZuMG1RbnAxMlJoM1dsY3JrcEwzVmhESDkxeWhzZlJ5T1lEQWFmSE12ZG5Mc01VVWE2bmJqSjVCeHhhcm95U3ByaFdUd1RMc3o3SWpkbUNqUzZnbA?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-1e7b14216b99351584a4",
-      "title": "GTA VI: Die Cloud-Gaming-Version auf der XBOX One läuft extrem stabil",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T08:00:00+00:00",
-      "sourceName": "Instant Gaming News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbDQxczhra1dSV1dCUGtBQnpxaWhzcm81R096XzBiLXUxaUVRWTF4bmJvR3FhN1FyVGphdVZnN2F0S2ZjNFdpeE9qRktMVzZEWjNZN1FlaXBtM2wydG5uRU1IN19CTkdTWjlRb1FqMENBWFM3aWhuRkYxdmsyamVGQmpmdV9LUmtGd2otMHRYbF9RdTBmYVlQR0hsWmFRYzM3T1I2cFNzZkZUYVRJRS1Lc0pSamNmZ1RS?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-e55104a7f38d8faed2c5",
-      "title": "PlayStation 5 : Weitere Spielerin meldet PS5-Totalausfall bei GTA 6",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T07:45:00+00:00",
-      "sourceName": "XboxDynasty",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ0JCTVJKaWFSd3FUbVJEa0JtZFJFdlJUTV9SYWRnYXBDMVRhTC03SThKV3h2TWZOWW9CSzh5ZWQ0LURPcmFIT3kxQnpLV09VNGpCbkpBZk81cVFKVGtEX29EWTB5UFkwbTNkQUZ0bHFTMlRLMWFOQWh0TWhZTUFUZFlJR2pTaEgxUGpqS3RvVnJRMmwzcjZUUjJDRnRvQ1E?oc=5",
       "category": "feed"
     }
   ]

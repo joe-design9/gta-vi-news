@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29T21:51:08.684746+00:00",
+  "checkedAt": "2026-11-30T03:34:24.906490+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -48,6 +48,16 @@
       "category": "official",
       "imageUrl": "https://www.vice.com/wp-content/uploads/sites/2/2026/08/Rockstar-Releases-New-GTA-6-Screenshots-of-Vice-City-Jason-and-Lucia.jpg?w=1280",
       "imageCaption": "Offizieller Screenshot: Lucia und Jason vor Vice City"
+    },
+    {
+      "id": "rss-91e0d0c8aa99492a8bbf",
+      "title": "Liberty City könnte im Rahmen einer größeren Erweiterung in GTA 6 auftauchen.",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-30T00:39:00+00:00",
+      "sourceName": "GameGPU",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMnl1UHpUeUJjYkp6aDIydTBpUkhmZ1R0c0F2T09BZ0xBRzRTc250NHRlRHdsV0tWMVhSdnpsc29oOHpDb0E2VkRvb18xelFkVmRNSGdXMVdQUG8xc05WT1lGQ2tqRExCUjA1MmFUSVFZb2l3ZENiVUw4SW9TVENSblZBRTNBdjZYdXowLUdabHBtUFFJNTdBaldJTXlFUnAzc24wUw?oc=5",
+      "category": "feed"
     },
     {
       "id": "rss-9feb1eb7c20ff42d0e0c",
@@ -110,6 +120,16 @@
       "category": "feed"
     },
     {
+      "id": "rss-e39aa05005a768dc5528",
+      "title": "Mehr als Unterhaltung: Was wir aus Spielen wie GTA 6 lernen",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-29T13:45:00+00:00",
+      "sourceName": "Teltarif",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jWkVwZ0VZNEwzNk0tcnk3Tjlkd1NrSHFZVmxGcXAzaXlJMl9mUU1Lc3dNUTNLSFpfeS1xQnZTNU9QNThpbF9Mb0w5Vm1wSUdEVnZLZ0lPNlNaZ3hfOWhQeGhHVW4wejZKSW9ET1pac2Q5QQ?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-77ac85003e1a2b3f0ded",
       "title": "GTA 6: Selbst Sonys PS5 Pro ist weit von „Ultra“ entfernt",
       "summary": "",
@@ -137,6 +157,16 @@
       "publishedAt": "2026-11-29T13:01:00+00:00",
       "sourceName": "GamePro",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUHhDaVVZSnlJSG5Ham10Ukw2NEl2NVQ3eGVQQnFPcEEtc0M4Q2RtSHN6QlNpUG5aNkhhTDVkWFNyblFUUWpZQ3NSaGVtRWI4VmNsOEJlenNjdjZfY3duYUFTN2lOaTRtTlJwVUlXNXJQcXdVQUVFLWR6THNSR3hENUJ5ZmZPdmI3aDNj?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-dd570c9330382e458765",
+      "title": "Queen’s Domain verkauft sich trotz GTA 6 hunderttausendfach",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-29T13:00:00+00:00",
+      "sourceName": "PC Games (DE)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ0ZsSFZ5eEZxWV9ud29kWjlXczhwelpHY0dOclpFa1JEWWV0ZWZpYUk1RUdBQlkyUmhFdmdVV2RFRXQzSnIxNU1xTVZSVDgyUjNNMEg2R0lwanR1c2FTZnlJZy0yOUs5RExabml6VHRKSG5mX1Z5Q2VjX2ozZktzaG1STHFRRmNxeldXMmNfc3pRQVNsR3dBRDQ3Q0tQUkFfeFk4Vg?oc=5",
       "category": "feed"
     },
     {
@@ -617,6 +647,16 @@
       "publishedAt": "2026-11-28T03:34:21+00:00",
       "sourceName": "Börse Global",
       "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLTZHSjh6OF9yMlNvSlUzQXpGanhxQjhmLUlrb01mZmZGRnU5OEtPNHh1MlVuOThOU05KSXU4VGtrSkstY215ZzEwaUZjWDdzeUN0cXJUQXJRbXg1SndLYlFybklhTV9MNXdWRURKR2F6YVYzMVR6aE1NVE80Um9BUkRPR2JiWWNQTy03UGo2MU1VbjQ5blIxcGMxbw?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-5df141aec2f33baf2216",
+      "title": "Wie wir aus und mit Videospielen wie GTA 6 lernen",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-11-28T02:39:00+00:00",
+      "sourceName": "Vodafone live",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU0JsYzRfMk5ZaDFOMlRaS0UzUmc2MHJlcGU4QWZMdVVLdWI0clpHd09QZnBkSkhRMjdZcjlPYVMtTVo4cnFraWNhVE1pSDJPVjNjNFpoZFc1RWFmM1IxTjhTTHR5WFJnUHVTZ21BZlF1U29XeGpoWWVLbnF4bTh0Y0dSVkdIRUQ5OHNpOEZhMnIwN3lyZzBRd2REV2hTX2dNYWpR?oc=5",
       "category": "feed"
     },
     {
@@ -1507,46 +1547,6 @@
       "publishedAt": "2026-11-26T14:38:19+00:00",
       "sourceName": "GameGPU",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdHJJQVkwa2tPWE1CRC1SRXA3UjRiTWdQQjJScWs1Y3VnX2Rzb3BQQzhmSUk2dHBNTWE1TmpoSmZJOUh2ZkxwTTlqdjB0VkpTNDlCblk4Ykp1LXhpWm81LTRWY2t0VklhUEZKRlJ1amxud2dtTXN2emVDTU53R0FQU0pDQ1NtdjUtcTY5Wl9mdG5RQ0oyMFpmYzVQQWREMllXc1FzOXlhdGg?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-0ad192a60096c87f0e19",
-      "title": "Alle Safes in GTA 6 knacken: Liste aller Codes und Kombinationen",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T14:30:00+00:00",
-      "sourceName": "PC Games (DE)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVGVLbUt5Tnpxd01rQ1hrUUZXZlJmX3F0QTFmeTJCX0ZieVdJZ3JuYm54NkNkSGZkUGRmUmVERnpTX2lHME1EaC1kSVJBem80NFBtVTRJbGlCSi1VY1NydGZQcXhaTHJ2SEVIZU85TUdYTGEteWZoakYtbXQyLUdrWmpsZUVFTk5ZOFBuZTdBNmxiZXdpRU1qTjByLU9xMkJidkRN?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-5e26a08f99778de58a64",
-      "title": "Richter lässt Hacker hinter dem massiven GTA 6-Leak von 2022 mit einer Verwarnung frei: „Lass das nicht noch mal passieren“",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T14:26:00+00:00",
-      "sourceName": "IGN Deutschland",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdTJYVFdYOG1sNG4tVmVQWUFwZzYzMG1hZGJ0S1Mzc3VtcENvLXMtUS1SazNoU2owd29CMExjaGc3Rjg1T29WV0FOSnFEVjVmakdPeGx5X041d3ljSWQxZHZYVTdMaTJ0V1FJSjFxejdQVTRNYS0tVEJoODQ3dUozYUwtdFJFUmRPc0hvb3JOblZnLW45WlJWQ3dwSWlrUEowWnZBc3p1Mjl4eU40YnVJVHBxd3lmQ0NEaXlFSWpqUHhfVlE5eXRXbWg1OVF1R1JMWFZWWXYtaDVUeXRsTmkw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-90cc2b9ef7731d7b41ef",
-      "title": "Sind Gebraucht-Konsolen eine Alternative für GTA 6?",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T14:12:10+00:00",
-      "sourceName": "GamesWirtschaft.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ3pCUno4YXE5X1ZTODNKeThxczA4YlYyNmtRemVOeDgzLUQybDE2MHc4dTVMMFEyWnFRVUtJZXVMdi1HMzZPeWp6X1Z1T3hMTzlxR1VpZVJzRHlhV191RFJZSGZ5SWx4X0lfVVc5NWRZOERhdXBCRDJVN0tnQ19aYkF5dVhac2xuT2c?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-676b3f5d19942effa7d7",
-      "title": "GTA 6: Ich habe 2 Stunden lang nach Reklameschildern gesucht – und das war der größte Scam!",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-11-26T13:50:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3UUlWNm80ZGVseVEtSlg3MnVITmlPN2hEWUY1QnRDNW5LZERUNHpHc2wwOFVUd1l3OUtTZmNCMVlSdVE1RWNyTEpoTC1pQklKaDlWcGk0eWtWTUQ2NzlkcDQ4SFZDVDVtb19IMzE5d0lvLUREaURKeg?oc=5",
       "category": "feed"
     }
   ]

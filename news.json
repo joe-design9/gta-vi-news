@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T16:56:16.983977+00:00",
+  "checkedAt": "2026-12-09T02:48:04.197142+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -50,6 +50,56 @@
       "imageCaption": "Offizieller Screenshot: Lucia und Jason vor Vice City"
     },
     {
+      "id": "rss-6b352af9c09a641b2488",
+      "title": "GTA 6 Samsung TV: Welcher Fernseher zu Weihnachten reicht",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-08T21:17:21+00:00",
+      "sourceName": "esports.ch",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tLWtYZ2pKV3poRVdqaHZ5aVdLMHc5eGg3a1JFRkpsQzVGZXp1NTZfYlBqMGJ2Qm9lQjF0M2dVSjhUd3p4a2JRcEh3OVBUa2tzSEFmeG00SWZCd1N1eUE4?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-6c8106abacb3dc5bde1b",
+      "title": "So klaut ihr den Cargobob in GTA 6: Fundort und Fluchtroute vor den Kampfjets",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-08T19:26:20+00:00",
+      "sourceName": "Eurogamer.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZDhYcUZtcEtzM19LcmtxZndFaW1FZTF0MGtsMFAxZ2hTV1VnRFNPdjZqVzF1bklLcWRsWGplYl9SOS1RSnhrZmdDcjlHdmVRZERNd2xucUVtOWwtMm51YzlSck9rak1QSWpfdklMbFNWWmRVeVVNYlNJaHhLbDZ2ajlR?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-f4e02cff0360d035b970",
+      "title": "Seit dem Release von GTA 6 habe ich meinen Fernseher nicht einmal angemacht! Stattdessen habe ich auf was Besserem gezockt",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-08T17:45:00+00:00",
+      "sourceName": "Filmstarts",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NcjNpTm11bXpOVExEdk4tMHZ0TEhpOTMtazZmTklmV0dOMmJKWTcySU1qS1pnZVd5djhwVzlBY0pzdDNIQ2JvZThrQ2hOd2RmUFY0bGhvTm1uc19Mbk9OVnpoVQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-18a8cf1bea2eabf90d42",
+      "title": "GTA 6: Eine Begegnung in Kapitel 3 hat mich völlig überrascht - weil sie mit einer 'Goldenen GTA-Regel' bricht",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-08T17:31:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVHdfd0hIYTJlbzRNNm9TTkk3MzM1R2tSR0dpWnlaMzBrd0g4dXFfTzV2WjBCZ0lWOUtOY0NjZmRSOGVDZjU4SG5MbEswR2pzUGprbmVRS21VVktSWlFOMkU0X0IwN3FSLS15Q2dOU3FEZll1ZWNEb2w1M0kxdTZOZHlhWQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-988a04f8057207b9cb28",
+      "title": "GTA 6 Update behebt Fehler in drei Story-Missionen auf Konsolen",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-08T16:46:00+00:00",
+      "sourceName": "Netz Trends",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBibWdiMHhxY1ZCMVk5ZjJIbDJHMWVVdldhRFl6RnZVTEY2X2xUa25RbGZJYldoNGllUGdENkl2YUlRSXJGV1VqU1RLcjl2Q2ZuOHhKYTZwLXpsajlhWnNVR0dMRjdCZWlEd254bVVtaGhrdw?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-ba96a6b7c238ab2841e0",
       "title": "GTA 6: Aunties Place in La Perle - Laptop-Passwort/Garagen-Code finden und pinken Porsche erhalten (Vanessas Growler)",
       "summary": "",
@@ -57,6 +107,16 @@
       "publishedAt": "2026-12-08T16:30:00+00:00",
       "sourceName": "GamePro",
       "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUnBYeE9JUC0tTERHcjFTR2lLbVh1T3g0Xy1IR1RUZEtDbXZCYU5YdkVyeGNiaHp2ZkZocnVkWWxUMkY3TDdRN1E3WTEzVUI4TzJ3WE9sWVBpRWQ5OFB1UnlqVDc3NXU0YVVGcEdDc2VYeUJIcFBtZm13YzZLckZxcVJBQnROM0owWHpGWEppM1I3ZXVNSk5kRlBUTQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-50620554b6020e13c28c",
+      "title": "GTA 6 im Schnee: Leonida hüllt sich dank eines versteckten Wettersystems im Spiel in Weiß",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-08T16:08:10+00:00",
+      "sourceName": "Sortir à Paris",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNeEhGLWFSNFhEbkFkQ0Q0N0hBczhIdjQ0ekQ3SkhneXppZTBUUmFpUk94REpNRFc2cTB4LVJ1Q3Z2OGNQZ0VOeW10RmtyMDZQc2xYV2FKSlFVWlM3N290N1laNUhLOTlJcTZaQzZ1Sk9feENWcDR3NGdnSlpOQzBuY05OY0drc3pyOHFiTU41V1lTMVJZU0NHaHA1R0RINWlvZHM2ekd1dC1QYjJBaHN2dHVDb1dkM29QaWw0MG85VWNWZnU0dmthTlFYNktiZ0daMF9hZTdVcWhrUF9HeXBwS2R4R3BXU3JIc2VSZnJIa1hmZG1XVFR3?oc=5",
       "category": "feed"
     },
     {
@@ -80,6 +140,16 @@
       "category": "feed"
     },
     {
+      "id": "rss-b0583580cc1011693a2a",
+      "title": "GTA 6-Spieler entdeckt in der Luft eingefrorenen Vogel, schießt ihn ab und sein ganzes Spiel stürzt ab",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-08T15:11:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVnRoZ2pSRlhNMjhndzh0VFBCaVl5TVFuakVsTElkUUdUTnY5VE5NT1l5VEt1blhKX29WTzh1R1JLN25RTDQ1Y016bHVPNE1VN1ltSkxLRjBRaHROdGU5SzlBZDRtaFI0MWNQd0xXcEpTNm9yRWN3ZC0yV3ZpUnA0Z0tXQzRjWUtGWHFKdFRCYlVuZUxTUHY1YjNfdkF1bTV0WGlPRVFB?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-934b7d5b56756e25a60a",
       "title": "GTA 6 läuft auf dem Handheld-PC, aber noch viel zu langsam",
       "summary": "",
@@ -100,6 +170,16 @@
       "category": "feed"
     },
     {
+      "id": "rss-c51808a24447c257b4ae",
+      "title": "Was lernen wir von „GTA 6“?",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-08T13:52:17+00:00",
+      "sourceName": "idea.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yTVhfMWJCenRUMGE1ZU5pZWdjLXVDOWpaYmVmM0JRVWVHeGFfWmVPb0lpVjZBR3hpTXJ6T3g0NWpYd2xpbFV1VEc4LWhLbWw5dUNrcTR3UUU?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-4e2de22a4d5bebb9a932",
       "title": "Neues Update für GTA 6 dezimiert Missions-Bugs auf PS5 und Xbox Series – alle Patch-Notizen",
       "summary": "",
@@ -107,6 +187,16 @@
       "publishedAt": "2026-12-08T12:48:20+00:00",
       "sourceName": "Eurogamer.de",
       "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lOTZVYktUckhaWnpvN2h5a0hSV3NuZ2ZsN2MtblhRWUUyajlyWmhUZFM2ZU5yd096czZwM2dTczVxLUN6TjFvLWlnbGI2SUZyNmw2ejFBYl95MWRrM1draENOdG9sOVRBRkNlUg?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-991a54880213a8b7b119",
+      "title": "GTA 6: Alle 27 Bücher, Magazine und Comics – sämtliche Fundorte",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-08T12:21:50+00:00",
+      "sourceName": "Eurogamer.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xbDdybVAyVDRLY1RRTm1qNDZHWVNjblQ1OTlxckJ6UlhNc0xKSkZYQzlrUXpvV29KaHNnNWpmNnZ1V3pFZ0txSTk2M2VvYTRnanBiOVg5VURvSWgyRWFGUVlmZTFqMXl0d0dxSl9WMmI?oc=5",
       "category": "feed"
     },
     {
@@ -127,6 +217,16 @@
       "publishedAt": "2026-12-08T11:44:00+00:00",
       "sourceName": "Neue Westfälische",
       "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdnB2NnNQVDVDMEwwMnN2NHRpNnJHOUVObkVtZlNYYWNuNlRscU45WlVrQktZUkViYXpWalhSNzg4MWljNTZSbEVWem5FV1h1dDZOYnRDa0JKQnlhcXVhM1hSQkwxYU1QbDFUejUxdzJuTEk1U3NFdHliUnV0SF9kYWo2ZTVYMG9TS0FKZjQwUU80azZ0X2JUV0lGbER4QjlYM2h0cjZB?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-9b591ae4a5f29e6ca5d5",
+      "title": "GTA 6: Neues erweitertes Update 930.087.001 behebt unschöne Grafik- und Missionsfehler",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-08T11:22:00+00:00",
+      "sourceName": "PC Games Hardware",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNVVUbkw2RXdRVjRnM3ZPZHRiNFRaVGtWYnlzRVVjenhkWDFjZ3VsSjE4UHg3bXZBczN2OVdhUHRFLXZtNXg4V1VNRGF4eXhtVDhrMGwzYXpySnhQYVRfeGJ1ZThWM0JWUlVEcmZTZFEtUDBiZnM4dTUzRlpTaDNCd0tNR3ljQ0pfZ1I1T2JLY2xldHlFVkpNcjcxeXh0LVlwMkxMak56Q3VjdThTMzdmWDBR?oc=5",
       "category": "feed"
     },
     {
@@ -230,6 +330,16 @@
       "category": "feed"
     },
     {
+      "id": "rss-4315a8a6b8b45efda377",
+      "title": "GTA 6: Die Werbebranche bettelt um Einlass – Rockstar bleibt lieber witzig",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-08T09:00:48+00:00",
+      "sourceName": "PlayFront",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdjU5b1lyQnU3c0prSWpyNDJUWnd1YWdEeWgyOHJHSkxIODNGMmxVWnVWM1pleVN0NHBFM3VLNHNaVU5HdmFYc1pCYWJxVzFrQi16UnlPTXNsbjYtWHlRaUpOZ0cwdDUtQ0czWTRjajhrcFBxOGxsNktXTW8tX2NzLWp3TFZSWGRldFhXVTl3QVZhMnFnWHVQVQ?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-11f09d4c3f78add0033a",
       "title": "GTA 6 ist euch zu teuer? Diese erstzunehmende Alternative ist kostenlos – und sieht unfassbar gut aus",
       "summary": "",
@@ -267,6 +377,16 @@
       "publishedAt": "2026-12-08T06:00:00+00:00",
       "sourceName": "Landtiere.de",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcWR3Y28wNzZOVjJYd3QwR1BFUTRqTG9mb0M1RTJsa2xUYWhzQ3AtQ2MyOW40U2RfUTg0Qk1HUUc5czgxMEduMlNvVmlGTVFTNFMtUmk4b1BYeWl1R1k3UjZPTlVGbi1DQUxtVzJuRDFJb19QMGxVRUZRV3d2N3hLN2dubFpCYnIzeWUteW9rN1FWVVBiZjFLeG9OQkpNNEN2cDBQaG1ZTzc1QQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-4b023611b9627ee1a081",
+      "title": "GTA 6: Ich habe jetzt erst gelernt, warum ich manchmal aus Läden mit deutlich weniger Beute rausgehe, als angegeben ist",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-08T05:00:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMXYta3RmSklsWFFhc1dlSnVRRlY2bm1hVmlNSnBhWVBBam40ZVJSaFVsRENJbGZVbE1zRDZWaV96Vjl6NElTdUhLZnpPWVBEU1Jnek41cUtaelBCSmJjMF9hWFhpWVZWczZSTm1Wc01icVFocVFSUmpZNS1STHpwUWVvYXdsUHVRRGFoZjRrajQ4M0FRdzdGNXRzM2Z3U2ZCUnpj?oc=5",
       "category": "feed"
     },
     {
@@ -690,6 +810,16 @@
       "category": "feed"
     },
     {
+      "id": "rss-0f6fafd8ec3839dc5b9f",
+      "title": "GTA 6: Alle Muscle Cars mit Fundorten und Fahrzeugwerten",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-06T14:19:46+00:00",
+      "sourceName": "techkrams.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1CZm40SkRCT0FzaDhNdmFTS1pZUkF5aGJvaGxST3pJT0I5eWY3Rk9CM2dCaThoVnVFY3FQOHFBUkFRci10Y05qY0t3NWVtS3VtNDNWY2UzS20zbTAtQURJY2lKMFpuaXhmR1FxcDFxb0FxTy1XQW9Hdjl6UQ?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-86b7306c70972c54bf81",
       "title": "Ich habe in GTA 6 fast 40 Spielstunden lang »falsch« gekämpft – jetzt fasse ich mir an den Kopf",
       "summary": "",
@@ -837,6 +967,16 @@
       "publishedAt": "2026-12-05T19:34:00+00:00",
       "sourceName": "GameStar",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcmw1cHhleWhDQjh2b3hlTVhOOFlsUS01SGdnTnF5dUR4aF9fNEE5eEtHUndDUVJ3cXBwSFFCd2VpdGthM01QMGVZZ3hnMDJPVWdfRERmUUVOVjNLcG44Y2VsM1pMeXpENHlBT1ZPVW5pLXB6aVBoVVBTb1R2RDd3U3hqb2RwcU5TMFVZLThGbFAtVDJLbVNHWFM1aFBFWjhYTkR6cUprT3pxNTc4OEtXblpyOTU?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-a84811dcaa183f470220",
+      "title": "GTA 6: Lucias Schauspielerin meldet sich erstmals zu Wort – “sie ist ein wichtiger Teil meines Lebens geworden”",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-05T17:11:25+00:00",
+      "sourceName": "4P.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcmpOOW9CTzV6YnRGNUpBRWxROG5MRDdSV1Jod1d4T1o4bVVqcjN3ZW1rLVhGRXRIMjBDaTBRVjg5MTFRYUcwTzZUblMtOUFsOG1LMnBmZDJkVUp6UnQ5S3otS1M3eS1WS1hPR1N4N1QyU2VlaE9MbEtWXzhreTBjSVF1UXFqNXUyelRUeHVJS1pYUTgzZHhnUW1KcS1kNEZOV2pmNXpvTTNWOHg4c09yUlNyYTJHRHBZTUwxUXR4YVJETC1fRVljQWY2MWE0WW9adFJ2Q2cxSEVlM0U?oc=5",
       "category": "feed"
     },
     {
@@ -1407,146 +1547,6 @@
       "publishedAt": "2026-12-04T05:15:00+00:00",
       "sourceName": "Netzwelt",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQODVtR3huT0N5TXd0V3VMYjE2STc1NkFpYzg5ZTRIRmhsa1pldS1qMUNtTVk4bHpFY0V4U1N0blg5RlJqY3VoQ0poWXZfSFVEU1BMb1NXSDV0UlhNdk1QWjhXbWdTUXlfOHI4Yk93TXNlZ1JvQVlDQTB1QTlJNS1nNWkxRnhKQ0NLRnpibmNuTUNxbHhfRkRYRDdNZElDTHlJeE1YbllRcC15alBZdTNJd2tCU0s4MXc?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-52daa6bf3b2a8fa81f7f",
-      "title": "GTA VI: Rockstar gibt an, über 33.000 einzigartige NSCs zu haben",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-04T01:43:00+00:00",
-      "sourceName": "Instant Gaming News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR1h1UWRqMjFfM1J5NUNZcmVmU0t0TWExUFB4WXRDMVR0NGhPeUloeEpmZ3BjeHFFN2VzWEQxaWtXSmFSaThSQnZNUmtaQWJteFMyTWRXSzQ4WTluN1hia0NiYjRrRU5ndFBDeVRTMVRRTE5Ra2ltbUVxeXVFemFoSHJPWjR5SWQxTnRGbXpNTDRUY1VuVW5xeDRkSFA4RXIyVVgtTzhBcVkxSUoyc25LeQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-9f4fa165bd420f3b9fec",
-      "title": "GTA VI: Take-Two hat rund 14.000 GitHub-Repos für die PC-Version löschen lassen",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-04T00:39:00+00:00",
-      "sourceName": "Instant Gaming News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaFFlVk9zSVYtWEFkWVIzckk1dU5oejFsVWt2QXNpck9KVGR2c3VFQmljMlpEbHdnbzNLaU5pVzF2YnVFN2N3NG5HVE9nMktnVEhZOWhyNkZITkRQOU9ycjdNVW1NZ1VmYks3c2NpYlNSNk5jT3VKV0sxbjg2aUVZZkpoSlBjVExRczFFZjEzRlBST1RXM1BoaVlxN3psanZFMGs4aDRHTmxOc3FkeTA2ZzQzZDNsakRmMUp3VjIyYjRBaHhTcXc?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-4fb5cb0e6472ac3d5fe2",
-      "title": "„GTA 6“: Den Eisbären befreien – das passiert, wenn ihr den Tiertransporter öffnet",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-03T20:22:00+00:00",
-      "sourceName": "Neue Westfälische",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQjRvcWkwT3RGWVI1b2pNbXNPQmhwaVlBbkhtdTVpRGp6dzhHUU9hbm1zYkRwX1lUaFZJQm4ycUtOQTVhd1BYYWZfNktzZFhjTFE1YmpFV0VpdDNVOGoxOWVpTG5YM1NUUmxhUzBzQjJIc2pVZnpZWDVnT0xGeUNzbTh2LWdIMlQtZE05SVBBeFFRNzlKREJ3VFo3R3UxT3N4eFRoVGpDNTRRS0RoaFhUN3ZEV0VlNDZkOUQ4MDFoeE1iMzM5N0NzVA?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-9a03eb66bd1e9727f7db",
-      "title": "In GTA 6 könnt ihr Furries vor der Polizei retten",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-03T19:04:57+00:00",
-      "sourceName": "IGN Deutschland",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa3M1YTk3dGxTUk9ZZVoyNzlURHhuUWtVZVZCVC01VEExd2NGMUR1LTBDTFVnWEFvQ19Ccll3bElSSlk2dzJzdG5JdU5udkxwWkxqWjJxVWhnRG1IQUZLdjVqZnAxNTA2N3NIZEh6d2RxMmVVUFkteDQ3RWVuSmp1Y0ZEVWphcXFfamlsYkhZa2lSb1lZdVJWOC10OA?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-3b12f5f5137691851d1a",
-      "title": "Steam: Einnahmen purzeln – wohl wegen „GTA VI“",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-03T18:03:00+00:00",
-      "sourceName": "Hartware.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVTFTN19oYlBWcHZNRTdZdjVLaWNDRWxVb3lwUzdoal9KWmdTbHRjNk1tc3BYbU1CNW04WXdfN0FwLXFUSFJZVVJfUVVvLU1ZZFpqMS01UFp2eWp0cUh5bXE5ekU1NDlQWjkzRXZ5MkhVSThsT3Bia0NwZEpPRUE2cHNDNA?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-ec1e2ddaeb8754d47efa",
-      "title": "GTA 6: Alle Fremde & Freaks-Missionen, verpassbare Quests und welche ihr für die Trophäe braucht",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-03T17:31:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdGhKbVE1T3Frckt0YXVKSXc0aF9QX1RGbno1VW5IUVM0c0wtM3doWGw3emRDN1ItbXFVYjB4SWFtZ1dsLVZ0NnZpcGZZMjB3MXJtY295cWtWcVdKVmNDc2hnclN0eFBjdmprVjJ6OVQtRFk3Qk1qMnhfUlZ1T1pQa0J5MA?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-71e8753d6cde08c21d42",
-      "title": "GTA 6 ohne Rockstar-Legende: Jetzt macht er sein eigenes Ding",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-03T17:30:00+00:00",
-      "sourceName": "PC Games (DE)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT2xwdFM2dG5SVzlNX2s2YVR2VEZFVjJ6OXVUd1d4cVBOb19WaExPQjNWWWU0emNYX21wWjZlZWlTTWpiSzZqdjNuNmVueUVGTWJxM0J6dlAzRDhzNzRtM1lfNGRzSzI5d19lYVJMamt3dGdkS0I2dEh3SDRtNWtua3QxOHctOVNzcElBTUJsVmZmMVhjM3RaR3JvenNiamFKOEFlX3VjNlJNYllRR1ZaOTE1aw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-670d165489810069f19d",
-      "title": "GTA 6: Diese 11 einzigartigen Fahrzeuge müsst ihr unbedingt ausprobieren - Alle Fundorte auf der Map",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-03T17:05:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdTM5TWJ5YXgteGlHdktzZXp2QVppcXJNOUN4Njl1Qng4Q2VIdWVlRTlsMGRmYkV0aE9KbTVhcXJWa1R1TDBmVzgzR2VlVGhWc3JxajJfNFFabUJUMVVBakdwVkJiNWs1a2VXRmFsNkNZeWxYYXhmOGpMVEJlVjdWWA?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-5403f2f3c90188ff9268",
-      "title": "GTA 6-Spieler rennt durch Zufall Jason und Lucia aus den Leaks vor 4 Jahren über den Weg und wird von ihnen überfallen",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-03T17:01:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcjVBYzRSOHI4Y3pPT0VQOWl1OEY3N1NYSXU0R1lRemNiWHVULWNDY1VMT3NZRnlkM2hVa1c4R0QtVEotdGpWQU93azQ3Q2xHaE9iWHdMZEpidEVmQ3B2R1J3eFdqazBERkF2OGVxQlJ2R0dtODRzdVRYN0JOSHhTZ1ZtZS1PVlFoV2VDeU9COHhpcFNJSnp0TA?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-74ac81d48baef84173ec",
-      "title": "GTA 6: Rockstar erklärt, warum man nicht einfach GTA 5 wiederholen wollte",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-03T16:00:00+00:00",
-      "sourceName": "PC Games (DE)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU2wzcHFLTVJlb1E4SXJsV3c2OTZVa1pxYTNMNUc5MU5pNy1LWTB2N253akdDSUNpSEZVS1lNV3BfelJXWnZCZDRULVpkdW9XdkhEQUJ3Q1Nmbmd0NndNRHNENldmMWpMQUZyWjdrUUNHTjhhSjV5ZWxhSUZkeVk1cGtTMA?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-4d43fb1dc14c27d690b6",
-      "title": "„GTA 6 ist woke?“ – Die 6 größten Hot Takes im Realitätscheck | mit Heideltraut",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-03T16:00:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOXzhJS0tIaV9WazdnbWVkZGMzRFNSUnJtb3dUd2hkVFlYYU1WUURmVTBpNjk2YmIyd051Q1NkRW84U1g2RXRrdk1OTHg4MzMyMENSRk9NeTFaZlA3SDJnREdKNTJ5dnRjcGlSZTU3a0pKY3hkdTV5QmtPSFNlQW05OEktYkZEWjdPc3RyUUxJTmpuZFN3dFlVdHQyZlRMLXNQNS1KWDdJdEhZVTVVa3pybnhKUUZFbV9qRGc?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-9b06f35ea3b9a9e79ef9",
-      "title": "Riata restaurieren in GTA 6: Das sind die 3 Wrack-Fundorte für Wyman",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-03T16:00:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZWwwdUlCNkQyVW9aYm4zMlB0LTR1bTIxSVJMdmtoU0NQUWxXRkVScnF5NVA0SVhYZkdWRWFVOG11bmFzb1hLSWpOUGVqSkR2aEktRTJVQ25md21IS21CUTZQRllMZ1puTXBwYzQ4d0ViMTdfbmlPaGNNRXRRUldVQXd3?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-aaf59868bef471481192",
-      "title": "Dieses versteckte Feature in GTA 6 geht Spielern gerade mächtig auf die Nerven",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-03T15:38:02+00:00",
-      "sourceName": "Giga",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbnAyVDgwWW1CSDBrMlg0M3NhRmdzRWRUZVNzcl9KWEJvUnJOa0JwYXBkcFdBZFVQLXpIekRLbHZPd1VaZ3VlQnBUY1dDRmFmX0FJa2Q4ZGhTVHhGd1NweWZJZjNjbU4xTnoyem9DTngwYUNtX2dOVWxNSzRYM2Uwa3lrUVhxcGR3bk5RTGcyaG5LbktCTUFFUEk2Tk5sa3NJaFRxaEEzU0lBN2Y3Q2pwVUJ2YS0yNnVYM08xZEFJZDZzeW5uRDJtNDR1S2lLZw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-4a69aef36bd88370b9e1",
-      "title": "Spielverkäufe: GTA 6 lässt Steam-Umsätze erstmals sinken",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-03T15:37:00+00:00",
-      "sourceName": "ComputerBase",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMm82c08tQTAySGZLc3hCQnlrZVNxZFVjelItTFhfd1k3dUJuUG8wX2lBU3gtVlpOU3R3by1nejdnSm5SNzVGSm10amJmeTJtRDlfQ09CYjBFeUNzaHhyVmtQWkNrc3FnUjdfZGZ4bmRIaU9YazBIMUx4LTFVZktXQS1NZ3BTejNxWjc3MTNmdGdQVF9ienZQazBFNGVqTGtSbV9ua1p6am5mdw?oc=5",
       "category": "feed"
     }
   ]

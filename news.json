@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T07:00:01.732331+00:00",
+  "checkedAt": "2026-12-11T00:24:44.600674+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -48,6 +48,326 @@
       "category": "official",
       "imageUrl": "https://www.vice.com/wp-content/uploads/sites/2/2026/08/Rockstar-Releases-New-GTA-6-Screenshots-of-Vice-City-Jason-and-Lucia.jpg?w=1280",
       "imageCaption": "Offizieller Screenshot: Lucia und Jason vor Vice City"
+    },
+    {
+      "id": "rss-971cf6514eee82ab6c4e",
+      "title": "»GTA 6«-Score: Ist das noch Justice oder kann das weg?",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T23:01:00+00:00",
+      "sourceName": "Spiegel",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaHktd0s3clZrNk1uX3duSDJYckVaeUxpNG45TlhIUjZUa3VsU3N5STdKcFlUUFU2MmpkaWQ0QU9mZ2hKcDg3T01OTzhEWDFyYV9kdHpkOXhmdS1aSl85Zy13akNHcFdOQjdQQS1XakplY3ZkS1RiNHF0eUJtUDZnWEgzLXJGbWY0MW5GdjFMMVFwY19iekdKX0s1YTRTbmVVanpVaU11Sl9XRkhFX2FUektYSURhZnFVQUtZ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-6cfc911c522e193aa2e6",
+      "title": "Muss jede gute Open World »lebendig« sein wie GTA 6 oder KCD2? Ausgerechnet der Chef-Entwickler von Warhorse sagt »Nein«",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T17:39:00+00:00",
+      "sourceName": "GameStar",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdXZPcFhTV3ZWeHpzUFNWOVByTkNFdTFiX3dxcjNQYmNhRnlIYndJT2poNnJVcC1oMHUtaUVHeVo1ZEhoUTNEeW1RVUpYU3ZrN1RtSFQwVS16WEhCakVwRldKZlJ6UUY4bFREQnRsWExTQVZrZGg4ajZYZzFCaVU0X1NXYkw1M0tqYnJSQlBOSk94THRCZVB6Vm1fb0RReVZZV3lsVEdyOFlzamdrdWNtS0w3eTVDZnJxQ0J6aXpaMmxUYVVTWTJXZEVORXdoZw?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-7c17dbb202166afa4dfc",
+      "title": "GTA 6: Cool Dog finden – so entdeckt ihr ein Geheimnis und bekommt Gratis-Kohle",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T17:11:30+00:00",
+      "sourceName": "4P.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HSDllVWxWbG82NGZkcnRxdW5CbHhNZE4wZm1YZ3NHYXJ4UDR1R1JBVzVxekZPSmhNWXc1WFU4Nng4bGR6NUFod0hoY3BrWjVfbV9uZkVRUk9NNW1Jd2RlQ015LWJEZVg5ZEgxTE5kUzNudk82RDZUSGRsRG13QQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-6ffc2104c932971f2a8e",
+      "title": "Wegen GTA 6: Reparatur-Shop wird mit kaputten PS5- und Xbox-Konsolen überrannt: \"Sowas hab ich noch nie gesehen\"",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T17:00:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNFh2YzJoLWlSdk82OEVUQkc3Ti1zSVA0TkpOeUEtdmVya0M1N3JZNlJ0RWtjVlZhMXM0Q3lybGVrdWprZEZObXFqeUI3V0pzLVViazdSRmxCcE1DaGFBdjE5c3l3UTltSzhzMGNqWVUxdnkwRG9FTllscjJkSVBjZ3NJLUVfcHlXa2lyZGtRWFZnQQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-d3420f691331b3d7aa0f",
+      "title": "„GTA 6“: Warum ihr Jasons altes Haus aus Kapitel 1 noch einmal besuchen solltet",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T16:30:00+00:00",
+      "sourceName": "Neue Westfälische",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOWdxZy1tU0x4Q0pyODAwdmt5THZOa2tKdHhkTjg4RXo1LUc3eXdWdVJXTEE2cU9MZDEwa2RRd20wUUFHT24ydTdVdEpIbDlwTVVGbm1uVlhjZjI2UUhJa1g1VEhYdHhiRjRkRE44NXJfRGZGTWdRbjM2U3hRLTdJRnZWRmlnekxwcklydDkzRnR4YmhIQi1WWUlTSjg1Um9GWXVZdDljcHo1SDFvWmprN0JrcTF2ZG5sazBsSm9XaG1EVTM4UEE?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-7c0c72636bdfca59737f",
+      "title": "Ich schaue seit Jahren kein Fernsehen mehr – in GTA 6 klebe ich jetzt aber am TV",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T15:55:00+00:00",
+      "sourceName": "GameStar",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5leTFwYXQ5cG9veTY0M3dUckVOT2ViVHV2T2VCU21ySmJuR3ZTSllBNEMyYzhWVWgxb19pY19FQUFBT3ZkV2pkNXQxMVpuZmRwWXJURzMtYXpZcVpCUGVtcVI2ZUZILWN5cGFVcQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-d1dca6df06ab0140d670",
+      "title": "Wohnheim in Paris: Senioren zocken GTA 6 statt Mau-Mau",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T15:25:00+00:00",
+      "sourceName": "ZDFheute",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUVRUUVk0aGppenlUU2lGUGIzbVR2V1NfVzVZQzE4M2ViUzhXWnphVXpxRTBoUWRXUHZCbVpHbFZ2UzJmOVhQNFkxNFhubWg3bk4xQS1sWU9WcVBUd2Y4OWVkSFJoYkVubnM2X3g0S0FTVmdEdlowcWZDamZZY2FqY0MwaDM?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-8966a9b4f8440d2466db",
+      "title": "GTA 6: Online-Modus lässt wohl lange auf sich warten",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T15:20:00+00:00",
+      "sourceName": "Teltarif",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSVBjNWRlMTNsQVJib3BVaVc4bzg2aUhuWm5jNjZpRVJBZEQ5dkN5SzlDbE9fbmd2TUpfc19VNTY3Q1FUSC14UmpJOHlrY21PRnRSYU01MDRWZG9lWnZTcXN4Yml2ZHV1TEZhd2FrUUV4amRkWWZaVm9zVTVRMml1NXZkZzNsUUtIeV9fRXBn?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-f1bfd24fb6a784826815",
+      "title": "Preise von Playstation und Xbox: GTA 6 macht Spielekonsolen für viele unbezahlbar",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T14:59:02+00:00",
+      "sourceName": "Golem.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLS02Y051QU5iZUh2V19UWTYwWUhseUtnbGdBYXhaMEhhblRJY3RVWWdZVzRya0ZKSGNxWHFxSUE0dXBaYmp6aDhTa3BqUkVDdmxXUnVfODJaRmdOWjd5aWRHWmZKZ0dDdlJQX0pwSEtmeTRGN3JwaVB0dW10bERzTlNucEVZSHZ3YXZDRUVEZXlVVmg3VVZSdmRMWE91VTBiWndPaXdZVldGYlZPYnY4enZyN3hLLW1WR0pjNVFYckg4dw?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-395a0587c4c94c9568a6",
+      "title": "GTA 6 ohne Konsole spielen: So klappt es auf Samsung-TVs",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T14:56:25+00:00",
+      "sourceName": "BILD",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQek9xdDBtUHFKSHY4X2EwOHJQVENkTlI3Ri16VnFQUUpEb0d6ZXUzb1Z4Vk9rQlV2ZUJwNThDVlBJbHl0MVM1MEh2aFBVQmpIekVMbHhDWi1XNVVGREtFdi1qRzBsa2lVeDk4Ujh3ak1JQUxILWlOUDJQTERVRmpHQ1NFS0ZUUmhVcTlMTzJtcm5iYzNzQ0p0WGludTE3cGtZZlZiaGUyalNEYXMzYnBvbGNIc2xQLVdjZXBLTmhB?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-bdcf3b83600764886875",
+      "title": "GTA 6 für PC: Auf Steam bewegt sich etwas, doch was genau?",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T14:00:00+00:00",
+      "sourceName": "PC Games Hardware",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSHhTYUhlWU5LWmVzUWtuZDVHUE5mTHQ2dEpkWmF5UXRnNnBYcERDZDk0QzY2SWRDdTlhdmNGQUR6aFliNG9ZSVNtcVI5a3c1Z3BNdndMYzllMXo3ZHdQclQweTFoWllpclVsdDc1WGZqWG9sU3RnOF9BM1lhaFZwV1BvRGpBOHJOZVU5V1JocFZwdWZBZFRKa2tHR3ExZw?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-b2754d5daec752f7d375",
+      "title": "Sony × Moza: Erste Racing-Bundles für PlayStation, aber nicht für GTA 6",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T13:00:00+00:00",
+      "sourceName": "ComputerBase",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQelhkVFVpZGpjY1lyMDhlSXZ1QlBKNFRpMl9vS0JldG1rdmdYX01pWlhoRnpSWFNZQXk5bXVzMzlBS2M2OXJhbWw1UEs5ME5jdkRjSGFwekJybGt0VG1zckJpOE5HUzFRNWFPQnlaNWRRZV9YMFZwMzJwMndfTHFxVF8tSVliUndCN3lITVpTb3hIV3hOTEFDY0huSE1sZFZIckd1QUM0Zjl3alEzLTFuVmhUSlVsMDd5MkM4?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-d94291b1e43ee4e2e301",
+      "title": "GTA 6: Fans haben die Nase voll – Rockstar soll bei einem zentralen Feature nachbessern",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T12:00:00+00:00",
+      "sourceName": "PC Games DE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT05hQUJmdFM1TUZ1cjVOWEFCd2hVOFNBVW5HX1g2Ync1SkJtZFQxQ3V4OUdqOUFkTm9xc1dFZzRhQUx6VWtqbXhISGJqNVA1bFNZSk1oQ1h4S3Npc1FVUGp4bWdsa0Vwb3pXTGhFZ3lobG9Nb2lOT3J3TnM2SllqbV9OYmpVdlQzY2NJOWVwSDgxdDQ3RHJoOHZzZEpHeEtreDNUdzhnVlNHNldUaW93?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-a736db261b4342e61fb8",
+      "title": "GTA 6: Das ist das schnellste Motorrad im Spiel und ich zeige euch, wo ihr es bekommt",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T11:57:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SLXVvdDdKTWRGSURrX2lYSW1QME5BNlZ1QU4zRl9TV0x2cC0yNW52dThFalJOTmNnaTlURjQ1dndLcURfV0dVY1c5Wkg0SWJkUUR5ZXNfODNwMXBuYjhYNVR4T3hGb3pBazZ6VWpweUs3blRDelFqTmhn?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-d253acbce9b47aacd8ff",
+      "title": "GTA 6: So verpasst ihr in „Ein Anwalt muss her“ den geheimen Dialog mit Lucia nicht",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T11:49:50+00:00",
+      "sourceName": "Eurogamer.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pOHNJVjVJa2JYT0twUXpLbjVIV05Ta3MtMjBfMHdsUmk1SDF0N3RYT21ZQVdSSnpSVEtxLTZkbFFnWTNWUXdzNExfcVRGZ01OMXZNR1Joa0RRRVVfdlp3YXVWTUV3TEJ2SGc?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-180e3e6061c6fa1752ca",
+      "title": "So meistert ihr „Ein anderes Leben“ in GTA 6: Tomás beruhigen und neue Missionen im Y Hotel starten",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T11:47:40+00:00",
+      "sourceName": "Eurogamer.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tVEZkYmRNQzVJLWpVR2NreDZaVnVEeHJaczV2U2xWRDVGN2dwajVsek9abm1nY01aQlJmRXh6MlJ4VjZhUTdqYXZBNFc3aEpTX0wzc1VFY0tCMGZwY3dmX180cjJzN0U?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-879b4ba2cf7745c95a99",
+      "title": "So meistert ihr in GTA 6 die Mission Ocean Beach, ohne einen Beziehungs-Boost zu verpassen",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T11:36:30+00:00",
+      "sourceName": "Eurogamer.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9McnZDU1A4UnB2eEJsWXp2NWVHMmVKRVVlYUhITzVKXzRrTTNaT09aTkRLbjAzSWRVZ0J2RW02Ynh5bm44eW9uSFgzNy16TUM3S0JiY2c2VnBoUXVjNWdv?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-b5892b4baf6c56511d7b",
+      "title": "GTA 6 hat in einem französischen Seniorenheim eine unerwartete Fangemeinde gefunden, und alle haben sich in Jason verliebt",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T11:23:00+00:00",
+      "sourceName": "IGN Deutschland",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOEtwOFNFNWdnUjdFTW5NSkp6anI1R3REc01ha19BcmNsUmE2NlhTYTFwY2xScXRyZThsNXJCMG13cHpYRlFZUHFqRE00Ml8tVExWaXlUdE9ieUhXd3R1NE5XVXVTaHFadjdTcFhycHhoM3lpdTNucURXQmpuRGtJWWNTSFJGLU4xSk1fbmN3TTBsQkdFTDRyaU9Vd3pUNVp5d1ExU3g3UzhBOHlFbUZCNTdvX01FSmw2NGk4LTZKS3NXWmdab3oyLU5ZNm14X2Z1dmNDb3pwZmpSMGxQNnBN?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-d93a3c3b3c6e48f3adbf",
+      "title": "GTA 6: Neuer Bericht zum Online-Modus dürfte Millionen Spielern die Laune verderben",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T11:15:00+00:00",
+      "sourceName": "Netzwelt",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUGZQMGF4RVJHM0V0QlBWLWV0MEloajZ6NHFWbDg5eXBkX3hkTmVzd2U3UmN0cWNOYUpJY1NtMUp1WU9BSFVGTm1hNUMyQUtSaWx5MmpQTmdfYjRzWVIzUlo3c1h4dXgxUGlBNTAteUJ2M25hZ2dGVjlVaVkyTmU3MTRkMTl3QWpZSmhPaUo4UVpuMWhpaWhoX0UwT0lQZm92OFVlXzFiSGhzT3hyeE05bEZ2WndOdGM?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-cb08be1c43dbd24c7604",
+      "title": "GTA 6: Anzeichen verdichten sich, dass GTA Online im Sommer 2027 erscheint",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T10:45:00+00:00",
+      "sourceName": "PC Games DE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMEVyNlVtdHVsaVFIcjBBYlVnd0NDNjVpbmxwRFo2amJxZjVKa19xR0JpXzlzME9Tb0pOMThSTFpldHZ5VnRBNWtPNzhHdDhWRXJqZWp6NmY4WW82d3EyZmZvU1lLYnplNmNiWFV1ekt2aWE0RW50ajJaNFdHTkJLT2ZtZTJ4TDB4VTJya2hGUmZtOXFCMHFjdFgzTQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-16dfe58472327c153253",
+      "title": "Tötet ihr DIESE Taube – ist GTA 6 für immer vorbei!",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T10:37:46+00:00",
+      "sourceName": "Express",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcG92WGtCTDhOYXdST2tTNmxnbm94YVBTM0JQbWs0M1poVjV5SkNKMVpsX0V4QzJkeVRXNXVud3pBbGpXZlBhLWR4VDZiZ21kcXBBRENWOFI5blpTNjg2bGJ6b3VEMEVNcGRwamJ5NHU1YWhwVTh6VnJNa2t5OHR3cHcwNm9pV3VzM1d5bHQxWXFCUQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-2c6994047fecf7a12b36",
+      "title": "Grand Theft Auto VI : GTA 6 auf Platz 1 – Forza Horizon 6 überrascht",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T10:30:00+00:00",
+      "sourceName": "XboxDynasty",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORzVvdHpFVXlqNkdvSkJZTHlma3phdUNPOWctcXJtSmRCY1lMSXczZVpkV3dPU25vc1A2WFBtOURvQmVaQVlWcHJ5WGlmb0dLbUkyWFp0Z2czbXlQRDJMZUc0cjZyazRrcTlSTHBTVTlUeW5sNkZGejU1QW5LQW9nYm1naERLVG9ub0NFRDBySURxSG9RTEozdmdQVWp2YlU?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-e326fd57d9f3dc7ee768",
+      "title": "GTA 6 PC-Release vorgezogen: Steam-Update von Rockstar North deuten auf bevorstehende Veröffentlichung",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T10:24:00+00:00",
+      "sourceName": "PCMasters.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTnVmTEpVQXJYSkpuT3hJMVhDNVlqVmcwV0FmVmVvWFBmQjhzb2VPUjR0UFlvcDRKUnJndHFqbUtpTVZIMU96cDNQcTBmTkJLdTlrV2xuRVQ4ZXotOC1Pb0pGbTlySTcxZEdXOEJadHBpdGdMaXR0MVZZeG9tR1lXZE9HWmtvMWctQzRQZmN0Rmpia0FiRVJXMzRpUV9fdS1EQlNULXNLUDNLd0phaDdnQUMzcDZqSzRTTUd5S0NQdk5fVEYzSlV5R2FCeHNiNUNzQUtqdEVWZmV3YjJERjN1Vg?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-b6900f29e4a283c9259f",
+      "title": "GTA 6 Online Berichten zufolge noch Monate entfernt, da Rockstar keinen Anlass zur Eile sieht",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T10:01:29+00:00",
+      "sourceName": "Gamereactor Deutschland",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcnhFa1dncE1zLW5MczJHRzRSeHF2YW1CNnJ1T09FUC1WZXo5RVZDS3lEZzY3YUxNUzVoTlVac3VDaHR2YUlJWkV6QVFzNUVBYnYxVmxaYWNvcU5RcFYwa283eTVraUlNWHZuREdMZGEwNnFpUmFNSENfQWRwTm8ydndiVTRpbThqR1ZNb2pkUWJWdjZSYW9hNGN6RjZTMlk?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-e07a99595cf34a18ebd9",
+      "title": "Grand Theft Auto VI : GTA-6-Song wird zum Taktgeber für CPR",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T09:30:00+00:00",
+      "sourceName": "XboxDynasty",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMHFPTFRyNXpGN0J6NFBfalM3bHNRbG1ibFRYRlFuZ0dIYjlpcUFUc185ZVQwRjR3cHp6NHJaYm5VUUlNTG1rVDZYYnlBdUJLLWJMRjBmUERMRklkU2tZeGFCSFlqVW1ndVQ0bXEwcmxvVXVCeDVuSzZfWFFicDd1NGxPWVM1N2ZuOHZGUzVoVFAyMDZDWFE?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-20cd88f59e4ab58dfd34",
+      "title": "GTA 6 Online: Release womöglich erst im Sommer 2027",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T09:27:40+00:00",
+      "sourceName": "PlayCentral",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hVG5zOGRqMVJJSEV3bnhpbFJNTHFiR0pYNzh4cW1HVVV0cUpib0xseWxiOVd5el9WaE0tSmFrUGdvcjJndFJjZDNMeGx1Z3FBb1dKdWYyQ3pyVzlYelRhcEhzS05NSkFDakNmR3UxMHJYSS1MS0E?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-6ca5b7609c3a850e6ced",
+      "title": "Vice-City-Portal in GTA 6: So kehrst du ins Jahr 2002 zurück und bekommst Tommy Vercettis Hemd",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T09:22:17+00:00",
+      "sourceName": "Sortir à Paris",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQ1FSdUtsNEJfQnloLUYtbk9nVENRWVViWldOTjlKamRzWE5XYi1qRzgzMTZfcWdoMjJtMTIwbVlESVI2V19MWmltZWZRWHJzME5JVjZPeGFxdV9TbDFfdk5yVTZUYzhoYkRIUjZpdVd4YkpJQWtzTXJsNlEyWHJCR0k1aTEzaXNaWDJBaEtkUml2TnB2aURTRzJzNU5iYlcyM2xSRWN3cElpX0tWVFg5Sjl2bUtSeV9pa3l6dkdsTmdEby1jWV9hdllzVkhXdDlJdzVsZmxiRFNwWVo3Ui04Qk1oUVNYeEJ6d05aOVRCeHdKdWxDbHZFWA?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-4db5f2d8cf578bb86cba",
+      "title": "GTA 6: Der Online-Modus kommt wohl erst im Sommer 2027 oder später",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T09:22:00+00:00",
+      "sourceName": "GameStar",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQWJKbjJVaE9YUmR3VzJtamJYWmcwZFVWMHA3Sm56UjRsSy1DZF9CY1g1bGhIVU5Odjl2UWw2TVViMVF1WkUxQnB3VTdDZDdiXzI2dkkyYmwzZVJrWERHUVQ2MmplVHdHbDBLWmZBS1VmUlk0YjBFbmNxdkt1eW1EVWU5S1hMeUM1bWlRRm1xdXFBRDZINlJlZzBDS3c1OUZPRC1aMWh0M0dIc09iNFdFTg?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-01140908269ab6fe16eb",
+      "title": "GTA 6 Online - Release: Wer auf einen baldigen Launch gehofft hatte, bekommt jetzt einen Dämpfer",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T07:09:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbFB2cmQzODZILVAxQzJJSjk5c29RT2VhUXhvRlZMeEkxVHpYYTczaHJTSWg4NFdhOFhjd0VxdjQ1c1JZTXBEc3RRYXZIaENwQTN4ZThGTjF5ZE5PdUMtd2o3S1NWR09yY1BLd3lQOUF6bFFkWTBfNlFpaWxhck42ckVDdTVIeHMt?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-d045bf23e99e2001dc20",
+      "title": "GTA 6 Online lässt auf sich warten: Multiplayer erst im Sommer 2027",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T07:03:00+00:00",
+      "sourceName": "WinFuture",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BeDQzWWdhSkNUNEwwYmRUT293dUdlRUpIT0J6X0dtdmgxUHRMNE9Oald3dXFCR2pmVDdkNl9tZ1ZpQVFyLW9HOEdqNXJ4UQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-79c8a2237921d7535b10",
+      "title": "GTA 6: Online-Modus soll erst im Sommer 2027 erscheinen – Fans müssen sich länger gedulden",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T07:00:00+00:00",
+      "sourceName": "Eurogamer.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGVkFpcW1neVAzTFpYbVIzOEw1SnpuZ09mOTdmNUpMQmtmNGxkRHEwenJtaU5UQnQ3UnEwNW1rOUxMT3NYYmdDd2x0OXdabWMxdUs1R054bm00aFlpOVE?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-ec89cc2df24dab328dd4",
+      "title": "GTA VI: Alinea Analytics meldet nun 60 Millionen verkaufte Exemplare",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-10T05:28:00+00:00",
+      "sourceName": "Instant Gaming News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSFZTekFkakxael9IcV9iSjJwMVVORS1oWFhVN3lGVGwwbG5GQ2VWVTNiS2VqdEFHYW1ZOTJfYUF2Ry14OGxGbVVSTUF6dEJqZy1Heml0N2tQVVpIUkQ0Sjc5VEdiaGNWQklrUGFmekt6bWlzWmI4MC00bFB3Ry1UbG1VWTBXTjFVQ1E2TjI3SjdmRkJhNTFCNmJTV1BnMUZGRUNnUmh5bExtdjMyMUo3WlNDMGhQdEU?oc=5",
+      "category": "feed"
     },
     {
       "id": "rss-9038489da244328f7663",
@@ -290,6 +610,26 @@
       "category": "feed"
     },
     {
+      "id": "rss-6e7a35e7945a9c585174",
+      "title": "Wir haben GTA 6 auf dem PC gespielt und unser Fazit ist eindeutig",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-09T11:00:00+00:00",
+      "sourceName": "GameStar",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONlZaQzZGZ2h2eWIyZko2RU03Nm1VaGpqSEtNaHljT1RfN0wyV2p2Z2VNQWpQZnpTZGVIbjRGQkMyUXhxRENJckhlc1A1Sm1LamgwRkVYaHhhN05YbVpuLVR3WlpZS2lMM1ZPYVZvWkVncnU1TWtSejh2U0VVbmZzZzRZMWI1MG9ick1SbGtEak0?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-04d6515662046ef7007a",
+      "title": "GTA VI: Der Online-Modus könnte erst im Sommer 2027 oder noch später erscheinen",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-09T10:49:00+00:00",
+      "sourceName": "Instant Gaming News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZW9henhPT1o0NlZtZS12WExSVmNPME5lOWpPNnRiNEE4VlJ1bnV4VkJDX3o1QW0zbFpkanNxbDlvRnZlUVdrdEN6czduRmUtNzBnVU51VHp5bDBsd1BFbENmNHBZQlQ5bWJ5ZUp6R3NFZzFuREFMQjROSld4eVlJNnVhVzdYelZnR1Z4MV9qZF9aUTBKYVlnTXhNbEJwNlpTdHhuSkZxZlpVVE9HTndFbldFX3FCR2ZGNHVqQUxLd1Uxc1RRTVE?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-81eee26484dbd833b1f4",
       "title": "GTA 6: Ruiniert ihr die Beziehung von Jason und Lucia, bekommt ihr ein ganz anderes Spielerlebnis",
       "summary": "",
@@ -397,6 +737,16 @@
       "publishedAt": "2026-12-09T08:45:00+00:00",
       "sourceName": "donau 3 fm",
       "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMGZyUFFmOGNSZ2ZETktfaTBvUmhMQWwxcl9JUUs0bFFIYms0MXFLaEtWRThzRW5RaTJ6eFFDYnIwV2Vvb09xb2FMV1hkMVNIRi1LdklvTWtQbzlzSHZScENzM3p0b3BtZktUX21zZTk2RHBXT3hDRTBMLUMyc0xpT1lXY0NweWliams1T1hHb2hPWkNxbnc?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-d81c1a9e0c6378ba697f",
+      "title": "GTA 6: Update 1.003.001 behebt blockierte Story-Missionen",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-09T08:40:20+00:00",
+      "sourceName": "techkrams.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nNkczX3d1Y2U4RWJRYUpYaFFEeElPdExHUXMzZHBFRlJlRm1mdHYtcnBYdzVIWDNkaGtHbDhSTTNzakJ2TkIwN0xzZkJ5SjJxTkgwOEJPdUFEbDFCWE52dG1zN0pySzJ1X3c4?oc=5",
       "category": "feed"
     },
     {
@@ -677,6 +1027,16 @@
       "publishedAt": "2026-12-08T11:03:13+00:00",
       "sourceName": "NplusX",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zMHBLVFIyZUx4ZDhFamU4VDZsUTdod3ZSdEVDeGlnSWpVdDQzcXBYN1I2REVQeDRad0ZkTjYyNkdCT2sxQTJhSUN5YjRMNHM?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-d38d9599ed691d246200",
+      "title": "GTA 6: Neues Update auf Version 1.003.001 ist da, hier die Patch Notes",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-08T10:38:00+00:00",
+      "sourceName": "GameStar",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMEd1dFFNZHN0anlnby1QUDFtQ3M3dFpSUUJBckdhNVBJaC1NUXpBZEFkdDc1VU9ZeFhGbno1dGI5UGFlVzlJWlFRTHctWGNyaDFKZmw4cHZKUk1pOHR0LUlDREFxYktuTGY3SzlPd2w4dWplei1kSE96LUpnaFREZlZlVXd3dThlSFB4YTNQRk1qNnRj?oc=5",
       "category": "feed"
     },
     {
@@ -1187,366 +1547,6 @@
       "publishedAt": "2026-12-06T19:00:00+00:00",
       "sourceName": "Netz Trends",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rYkZqNXpnMHp5SHpjTTNFNTUteG9wRmNXcHlIeG9OV1NRemZUdGUxZUVlc1NoYUpfQ3ZBdmxZcno5a1oxM21ZTEpsekdxX0NOYndsYnQ3SVZlaVZMa3JLY3Z1RzcxUjQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-4b9d38e599b4f7a81f7a",
-      "title": "Alles außer GTA 6 - Folge 3: Neue Spiele, verbesserte Spiele, gerettete Spiele",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-06T17:50:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNEZ1eXpiZUtfSTMtaVgwakYxRld4NlRLWVhSaVpNQ3VvY201TXI5RzlJeHhjbFQ0ZnNBMHRzak9LX1BFQjRtRTJrY01VWWFmRnZzQTlhY1NBY09jbTA4eVpHVmZDYW1DUTc1bVU5STBjS3REMC0wcnZweHZpZWgtQWJBRmNaQ1FoWnBOTVhoQmtpcjhWUWZVbHVEeHNyejFlaC15QVZlTHNfUktMeDkxYlV6cTI5cWN0?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-8bdc0bb2d350767362f1",
-      "title": "Steckt schon Schnee in GTA 6? Modder zeigen Vice City im Winter und wecken Hoffnungen auf 2027",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-06T17:08:00+00:00",
-      "sourceName": "Eurogamer.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EVDBDdXFNcjhXNXNzNWs4am9GV0t6RUp0YVNzQ0Vib3ZDOF84cjYwc0lRcW1xbUJxeUpMcUxxRHQ1cVplU1ktV1dKLUlKRVBnMnRsMnpDNHpfT0c5STBRaQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-f61bb8e7a7e0c8de7116",
-      "title": "Die Rennen in GTA 6 sind so broken, dass ich mit Absicht die ganze Zeit Letzter bleibe, um eine Chance zu haben",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-06T16:57:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRHQxdDR3OFNWdDJwY2doaUs0NG5UT0lOaDFteUxUaFV1QTI3bU43U0VDMGdUQnk1V0lzNTY4NkptQnVDUkVoeTNOQUZCak8wb1V2amZqYlE4Qnc4TzRKQnV6MFZnUTR1N2I4OU9JdmgzZ2ZZZDVSeHRrbFVXd0FheVAwbWdBZEFZd0xwQXF2cHd2UlBK?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-e7f1af681f2c7f02f3d5",
-      "title": "Alternative Zwischensequenzen, die ihr in GTA 6 finden könnt (Kapitel 1 und 2)",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-06T16:00:00+00:00",
-      "sourceName": "IGN Deutschland",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTUZ1ZVJma0EzaFhzRUVQNHhSbVNKNnE5azFpekFZM3ZaLUR0OWh2d0tGUVhyNkxrSDhFTWlYUWVHSnUxTGo3TVNGSlNBX1dET3BVeUtYLXc0ZldITGdvTl96ak5ORDhjWEJxWURDazlfRXQ2VDYyZDFldEhnY1MxXzRtV2M2NnZOeHVHelNSeDRXTUpRc0dQbTJJRWk1dUlwZGVqZjVfbXNrQW9XZGJuRTlZVUw1UmJrZW5ka0VR?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-5b80e3a2b0bb61d1bde4",
-      "title": "Wetter in GTA 6: Kann es in Leonida schneien? Was hinter den Schnee-Clips aus dem Netz steckt",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-06T15:45:00+00:00",
-      "sourceName": "PC Games (DE)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSk0yanZlWWJVSWVXdjFiVFhuNmxsVDFEQzZpb28tQTlUd1hCT1AzYVcwXzNvYW0xblhEX05PdV9LTVlLV2ltVjQzNWxwSFJNZnZaVUlzU0tuMWFIT2tKdzRRVmQ3UWFOU0VEZFRQaFZpRTJwVGdUQnBjcGdLZklsTGVSM2NvMFl1amhXVmVBYk1jRFlNem1nNkZn?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-0f6fafd8ec3839dc5b9f",
-      "title": "GTA 6: Alle Muscle Cars mit Fundorten und Fahrzeugwerten",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-06T14:19:46+00:00",
-      "sourceName": "techkrams.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1CZm40SkRCT0FzaDhNdmFTS1pZUkF5aGJvaGxST3pJT0I5eWY3Rk9CM2dCaThoVnVFY3FQOHFBUkFRci10Y05qY0t3NWVtS3VtNDNWY2UzS20zbTAtQURJY2lKMFpuaXhmR1FxcDFxb0FxTy1XQW9Hdjl6UQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-86b7306c70972c54bf81",
-      "title": "Ich habe in GTA 6 fast 40 Spielstunden lang »falsch« gekämpft – jetzt fasse ich mir an den Kopf",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-06T13:39:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdjd4VlBHVXBHcWZWQUxzdENYQUljeFFoOVFDVDBoTUNnaTVaUzlqcmdyeWtsOE1lRkJPejluQnJCUUJSMk1VNHFZQU1JUHBocDdoVVloTTFmcGZSYl80amhWQW9zOVdXVWtlMC1fdEoyLVNqM1pQOE5uMk81SXNSOER3OFpDQWloeEtLTFRCNmRnMFB6XzVMWjNzS0paRXdkQ0tqTU9NbWtCaVB6VnZlN050bXJ3LWZEQ2c5dU5EM3RFYzczd19ma2tPM25zQjRXUnRz?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-bac05c8a96344170e77e",
-      "title": "Während die ganze Welt GTA 6 spielt, hole ich ein Meisterwerk aus dem Jahr 2023 nach - und ich liebe bislang alles daran",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-06T12:05:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNclR4ZENtWXZ0a1Q4cXVxaUYxaXVDR1JDSlZIRnM4S1VwRkJINS1UeHd2OTkydVlKaWRLRk5SS0EzM0cwaTh5djdwUU1NbVlzUkl4ZW1yR2Z2Wkdqb1J4T2JycVhhQzVRcnNqSk5XN3ZWSG1GQUJSTzRlSUFJWS1UTA?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-723eab7db4718398373f",
-      "title": "Schnee in GTA 6! Neues Wetter entdeckt und es sieht unglaublich stimmungsvoll aus",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-06T11:07:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOU2l4UVhEdmFFdjNySzFXQTA3ci1Wb3k2LVUzYVFmTWxHSzJLVzJ4X1JoLXg5QXdlbVBjRjlvRldtOEl0ejZBaEJXbWdpQ21oQjFqSWV4aVg1ZTlNWVQ5TWN1UTd3UnNXLWRoaG5DaXA3MnM2dFk0ZHlrMTJsV19fVFAxS1dncXdnU0h6WWpOaDVMYThrZ2pYcHYzaWdkdXJFWE5qNVRfWHYycXMwR1N6NGtmMWE3SmotVDYwMTRXNWcyVzA?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-fb5f61d289ba8fd0a214",
-      "title": "GTA 6: Der große Aufwand hinter Bars, Shops und Restaurants",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-06T10:30:00+00:00",
-      "sourceName": "PC Games Hardware",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ1RmNFh4VVQtN3E5eXI3YS1oMG1GalpEWjVlSFhGQ1NPa3k2aWlmWl9GMnBpU0tWZTNySDBaMEdWTWJET2l4cHh3MVFhYWRzVVd6TUpORGFJcDNGMDJWSTNocXJqcVY2c1FyZHFXZU1OSEtObC1DMlQzYlpTdmN4UHh2UlZRd2VMV1RtWnFFVHhJOG9MYnhzRE04aVFPLVBGRlJDRkhXSWpWRjVzdHFqWmpjTHNtOG55RUtjMVZ6S3RPcGxLV0hVRTNJVUlKbEU?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-e79a1bee4c6ad085dcf5",
-      "title": "Belpoint in GTA 6: Die Lösung für das blutige Geheimnis und Code für den Yacht-Safe",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-06T10:09:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLXZ0dFd4NjhUeVlsWm1zRkE0QVdFVlBjZ2gxdEtDVWdBVHFHT2s2NFhRd0NhcjF3cS13VFg0QVktSmFPazBWVlFDY3dscjhiYWJEeUVVa09MTS03SEIyQW13eW9zRWxXcU81dGxwS09uRjFLa25lWUY5dDRtM0F5VE13Ty1UejhuR1BnLWxuTXZqckd6LWdiMTR4ZUV6RHlZQTAxbWlXaFZWdHNzeXE4WS1XYy1EemtINFlBUk5fV0U3MGc0elMxc0dB?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-b3d7fec9a3605157663a",
-      "title": "GTA 6: Gangverstecke rauben mir den letzten Nerv, deshalb rufe ich jetzt die Polizei zu Hilfe",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-06T09:23:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ3JnYXpyMGoyVFVOZWgwTHYwWmJlTi1GdzVvWXZfZENLOTk3VVRwZUNsT2xkMzgwYVVsd1lEM2h2aXJWRFF2LVI4TXp5OTRLNGRqLUtuUDdJLWRsNHJBX3Q3QUNpR3ZrcXJtNmZ3NTZMU1hWM0UwamY2WllEbUlEYQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-345540e5ff760049a708",
-      "title": "GTA 6 Meteoriten: Das könnt ihr mit den Gesteinsbrocken anfangen und hier findet ihr sie",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-06T09:20:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zUjNRSEJ2SlJFR3FZTDRHZnJIcE5EeU5Gb2JuZkF6ZHQ1M2NOMVhtU3ZlaUFLclBreDlVT2gwVjctMmFnZUJubnV6cEJDbEljNG5BaUZsZnh4RnVCMjRsQjZaTTd0akxjZnItNQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-552189522c4eeee0bd67",
-      "title": "Verstecktes Feature in GTA 6 löst viel Frust bei Spielern aus",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-06T09:07:00+00:00",
-      "sourceName": "Giga",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQenhjMW9JOVpDMkQ3aUl0bWhFeWpIZ3dvZnYyQ3poWDJMZkV3NmpOSmhBRmwzUUg2V3ZYR1NDT0JoWGgtZzJOU2VHaU1ua2xtWmFhRVhSbG9SUnFJSzNBbVhJUVd1dE04UFgxbVplS0p3Rjd3M09fVUpfZTctRzVzZm8wekctNFJHYU56NENTUHdwOHJBRTRQWnlObklFVkVNSzI0X3dVOVRkLUZYUzNrYm9hU3pqX0E?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-6ea97b834f1023d95695",
-      "title": "DLC oder GTA 7: Fans entdecken in GTA 6 einen neuen Hinweis auf das nächste Setting",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-06T09:00:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQWFwdkdQME9lZkwwTTR6bXV6UTZ4WVlYNEtFMTF3NHZESXZVUTNHb3JVVU5pQlNUa2pZcWpCS3Y3em5hWkNMZl9RQk9RZE95SGxWNzE0dC1vZGpwYVpQcDlOUXFwOWVKWnpZemNwOU1YblhBSWZMNkNrZzIyaG5xR1JjRlNfQQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-1589a9472cbd7e1f5883",
-      "title": "In GTA 6 habt ihr 14 Apps auf dem Handy – manche mit versteckten Funktionen",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-06T07:00:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb1cyODgwVUJnRkpSbU94S2tPUG5GNHgtRVZLUUd6NXNMUWVGUUVvY1pkV2NyMV9jN0ZzQjRNSl9QWllNNlVKQWxVb2loZlItOHpJVzVkMWRVYlBCbk55M2xFeEY2OE5hUTU5aXpmZ2pTZU51ZE0ySnktU0JvcVlpRTJ1dy1yOFc4U09FUkNiQQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-a0ee2f63bb26ebb5270d",
-      "title": "Take-Two Aktie: Online-Modus für GTA VI nicht angekündigt",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-06T05:59:07+00:00",
-      "sourceName": "Finanztrends",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb2gxVVJsc2tQcjlzc2pPLVNvMzdGWU9OaTdKMGo4UmYwVURPaUpKSnRGbXp2VVRoRkQ0YjN4aUU1ZmZ4bUVSelc1NGhNNER1ZHpKNDg5a1JNRVI0OFB4NnZzakRMVS1sY1d5X2NUMlNQM0JpVU9HQnkxSEVJLW9fdnVCdUl3bXN2Q0dsQTFaV01YR0Ziejdz?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-3f19ba58b1e967543ed7",
-      "title": "«GTA VI»-Hype: Vom Spiel zum Kulturkampf der Gegenwart",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-06T04:30:00+00:00",
-      "sourceName": "NZZ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12dzUyOGkwdENKV2NseDRzemo1SDk2SkkxSTcwdjdMSS1wRVNnS3c2VlA3N1hoZHJxb20yVzZBV3g5bjFvWjRtOEtnQjY4aHR6RkEwVWluXzk0MUNJRVlpVWhzSUxGUnBZNWdsd2ljOXg5V0tu?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-7e81fd863bfdfb461946",
-      "title": "GTA 6-Spieler entdeckt genialen Trick gegen Wachhunde, damit ihr sie nicht mehr erschießen müsst",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-06T04:00:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQczliYXBpSllCTmhlZXoyY1dDb3hqbFdiejRtZGN5M2l4WjNodERGX3hTd3RyR0Fac3k0NUNPaDJHVVBHejA2X1d1SmQyZjlMZ1R6RnQ2NlYwZE81MmNjRjNmeHdaYjZPbk5CdGt0aW5qLU13RWpZUGItazhvQ0RrMTVCNzB2bVJ0RHZyT0cweGhyVkJyNUtIQg?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-f0cb913ffe1f038f99c0",
-      "title": "Lucias weggeworfene Waffe aus dem GTA 6-Prolog könnt ihr tatsächlich noch in der Spielwelt finden",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-05T19:45:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOU5KQThpbkdIekZJV3FkQmVkUUh0R1I1c2ZxakdvTGtUQ3dUdVVVTUJaaW5RdVRWaTQwVm56RmtHSUFfb1lBOEFCNll5NlcwSFNQYWV2N3dnbGlqb1BucWhDekxKTkJZRm1ySkpEN1BhRjFudVFBdlc1NldpVkFHZUNoUQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-82c8dd136d7bf8448a57",
-      "title": "GTA 6: Wir lassen uns von der Polizei bei einem Gang-Überfall aushelfen",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-05T19:34:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcmw1cHhleWhDQjh2b3hlTVhOOFlsUS01SGdnTnF5dUR4aF9fNEE5eEtHUndDUVJ3cXBwSFFCd2VpdGthM01QMGVZZ3hnMDJPVWdfRERmUUVOVjNLcG44Y2VsM1pMeXpENHlBT1ZPVW5pLXB6aVBoVVBTb1R2RDd3U3hqb2RwcU5TMFVZLThGbFAtVDJLbVNHWFM1aFBFWjhYTkR6cUprT3pxNTc4OEtXblpyOTU?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-a84811dcaa183f470220",
-      "title": "GTA 6: Lucias Schauspielerin meldet sich erstmals zu Wort – “sie ist ein wichtiger Teil meines Lebens geworden”",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-05T17:11:25+00:00",
-      "sourceName": "4P.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcmpOOW9CTzV6YnRGNUpBRWxROG5MRDdSV1Jod1d4T1o4bVVqcjN3ZW1rLVhGRXRIMjBDaTBRVjg5MTFRYUcwTzZUblMtOUFsOG1LMnBmZDJkVUp6UnQ5S3otS1M3eS1WS1hPR1N4N1QyU2VlaE9MbEtWXzhreTBjSVF1UXFqNXUyelRUeHVJS1pYUTgzZHhnUW1KcS1kNEZOV2pmNXpvTTNWOHg4c09yUlNyYTJHRHBZTUwxUXR4YVJETC1fRVljQWY2MWE0WW9adFJ2Q2cxSEVlM0U?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-ed4453cf1f336933b53b",
-      "title": "GTA 6: Video zeigt inoffiziellen PC-Port auf Geforce RTX 5080 mit DLSS 4.5",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-05T16:00:00+00:00",
-      "sourceName": "PC Games Hardware",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPanFjemhySDBlQjhMSGNCdHpjT3hhdTFiVXR3cG82R2xFZVFvYTZ5N2t6dmZPVDRpa2RnVFVYeTZSQ3RZR3VsZ09sNnd4Q2JTUnVCZkhQX0lXbWRadFhJTTRvWWJEZDBiWDMxdFIwdi1MTW9na0Jnal8xVDdfWWkwU0R2bEN3WEI0VGoyU2M3T1A3Uk8wdUJtTkZHS3p1U1V3UG1R?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-5bd301973d1b7c19701f",
-      "title": "GTA 6 für PC: Release, Systemanforderungen und der aktuelle Stand",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-05T15:12:26+00:00",
-      "sourceName": "4P.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOamFyMUU2TXBFNlRITEJrMDU5SWw3MFZDQkVrWndmb1dZc0ZpWUEwZDdZZ2tralBXTTBtaDhLYlNPMC1BemZFTkpBcmR4Rmk1MVBnelhvRjNKaHRpNzl5YnNRRXR6c0NjeUE1NmRrMW0wa3V6YTlESEVwa2E2dV90dkhQUng3a1QtWjVCQWlVMzNrcDc3WnowQWZYeXRtNDluUDd3?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-e0c1b0c9b433c637bad2",
-      "title": "GTA 6 geht mir bei jedem Spielstart auf die Nerven",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-05T15:00:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOEt0aVBEVmNpM3hpVUNFVVZhQXM2TDllVHVYeEU5OVFHbzhWaXF0NkxFdHNxODIwamFJX1psY0t6cXpDN1VlX2M0bzdzcHJsMFBlX3FwRDFBZUFOb1ZJa05DcEcxOWNfTUtmRmtjWlpqN003aVpsM3ZJUmZSel96ZW9B?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-4c6b8386294f625cec74",
-      "title": "GTA 6 auf dem PC: Take-Two geht gegen illegale Versionen vor",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-05T14:58:04+00:00",
-      "sourceName": "ZDFheute",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10bVg1R1NidHc0aUV0d2hmUWJ0SVM1TDhVV3A4dmd6a0JHanFYREd0WFYtRjNKdTBKeF9sT09zNFZ2LVY0OXFpa19NNmY3MmJndjNyVFBMSVBmSS1DZFB1cFVMLWt5Wnk4ZWNnaVBNVHFiQ2VYcktCc2kyOA?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-3e11a4045ae0d5d4b1b8",
-      "title": "GTA 6: Live-Show mit Musik aus dem Spiel auf den Game Awards 2026",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-05T13:33:00+00:00",
-      "sourceName": "PC Games (DE)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQU1yVVNUcUZKVEl0b3FOeGJFeTBXMXVrVXdvNFJMMm90VTA1SG5GSENnRVJoQnRGcFEtQU82NWNFMm56S3BydXE2MUFybEkzNzJDakRDNTRTeHpDR01wY0FVSHFXWnNnbmV3ZldRV0RNUU5tdS0zWE40V1l2S21RcTh2SWk5ZjJ6N0lyT1laX2FwYi0yVTdGZUlsX1l4TUl1ck9R?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-9db160f65ba029f574eb",
-      "title": "»GTA VI«: Toll, jetzt kann ich auch in »GTA« im Stau stehen",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-05T11:52:54+00:00",
-      "sourceName": "DIE ZEIT",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcjBzMmpsNjB1cWticzRhZU0tOEF1TEM5b2VfWW5QRV9CMERpX2JXSFJ0VUF3RUZZRFVZZVdubUJQVENRY0RQaWI3MGhSMFZoNmJ3YVBhSHRXbk84RV9xb19FQjBXRFRNVm01aGUxQXhtaWhsVWpzNU5jY2RjYmVrTzBOMlBzdkFFUVV6Yw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-c2b86ab611c9b796e964",
-      "title": "GTA 6: Ich habe das perfekte Fluchtauto gefunden und es ist zum Totlachen",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-05T11:50:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOGNHNTYxSjZJREtmMmNoRXpFSi1Id29xbHhxbDVvaXpON0gyQWdlRjFfcFJZTmpzU3hNMWMwUlBudGxtdk5TZEdzUWRpZkJWM3JhSmN1bjZMTWlfVldsS1o2aTFkcm5wVVI3V0FCYU9BazkyWjBrc2Z0LV9lV0JUSGNTNUVaTkd1Rk04Qi1XV25OU1FvYjJNUTYzNjhMUVlpWWN0ZTNZVHhaVE82ZmhaRzBZQlZHZDNI?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-25550bbd8db3b74fe55e",
-      "title": "»GTA VI«: »Wann fang ich denn an, jemanden umzubringen?«",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-05T11:49:37+00:00",
-      "sourceName": "DIE ZEIT",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOckYwLUtSVDVLbnh6UWd5X25iRmhLd2hIQ2R2cEJQcXFTcUNyVlZlcmJnd01VTC1tVDZ1VnlnN2o1a1FBNzQ0VGhVNUpEemg0TUhCRmQ4dlNSN1J0cExDYTEtVEx5andFUmVWWFI5ZmlUZVVhQjk5OERHeVlsekppOXlaVW8zaFU?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-212dc60f691e29f76b26",
-      "title": "Rockstar: Nationalbibliothek archiviert geheime Entwicklerunterlagen von GTA 6",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-05T11:26:01+00:00",
-      "sourceName": "Golem.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWkdrRWNfaVY4YU9EaGVwbUpnUHAtQmNIbTNnQ1hjUFl6TWpQYWtDbmx2X01qdDlWWW50WThDR244eXJYeFJjMEtrV05TTmFQa0I0d0xiV1J1a0pPMmo5dHkyRDQ4dVBIYVFITTNSY042dDNBRnlJUTVpOXhmY3AxNEU4bEd4b3NGdXRvTy1WZV92TlFIVTUwbU1DcldTdU9RYzRWMmZYSllyamVSTWh5VHQxdGVTRHlEWGZ0aA?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-4db7a4c80efe3c528ecf",
-      "title": "GTA 6: Das \"beste\" Fluchtauto sieht überhaupt nicht danach aus",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-05T11:21:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOWl1ZUJiR2FtMl9uNDA1ZEdhdHI1ZlktUU1WTmFnZlNHT1BQaUk3RGM0cEhNcXpaS2NfWFp6ZDluRmFuUWxQT1ZLWXZod05qcF9paEo1a2ZwN1hqZ3d5LWlQcDMyTnMxMlg2dnpzMUJTcEt4bTE5UFltNnZFeTladnVWSFJuX1ZxX0xxZGhnWS02cmRmRWVzeVA4dTJYSFNYZEJVbTdn?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-cbce85fbd2e86f11fde4",
-      "title": "Take-Two-DMCA-Hinweis deutet an, dass die PC-Veröffentlichung von GTA 6 bevorsteht",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-05T11:01:46+00:00",
-      "sourceName": "Gamereactor Deutschland",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLVN5VndGaHNMTkpoRUdUWDRaaEZzbW1vNzBzQWhCaGRwbVQtenhfOF9XYzM3VXRyS3d3andDekJfTU56NTV0UXd3ZllCSDgtcV9HeXluTmVtZFUtVG1EYXZRSkluMHQ3YXBPZFdobDkzSVl3ZFBoUk8tX3BhdUxqUjJtaEliVTBFWUdRMWVLcUQyaWFFU0UwdVBKbkZFNERj?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-d4390cd5230cff93efb0",
-      "title": "GTA 6: Ihr habt eure Lieblings-Radiosender gewählt und wir würden direkt einen Roadtrip mit euch machen",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-05T09:50:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUFQ2dmFENXZwdkFtaGxFam9vaE02WDd0VGlUQXhTNklCdmd3RjBhSXhUZ1d5UVRLeGdZYmJKSUZZSlF2RE5LNkh6Zm1tTmxDNnpzNUpaV0xmSThTUkxNNWpCeVBoRWhsMU10bXptOUl2VFVmcnYtRWZicEFITERNb2JRMA?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-2ddaf359e8488e0b3d0a",
-      "title": "GTA 6: Geheimnisse und Besonderheiten von Downtown Vice City",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-05T09:00:00+00:00",
-      "sourceName": "PC Games (DE)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQXdLMmlEWkFXcmt2RWlEbEllcmxTRjh6RlpwYzZqU2FCYmpxQkxPdWVaTUNucWZsc2o5dFB1M3VoZnZXc2VXSDllTHJyNWJlaVRGek5SS2xjUFBHYjMtelFneU13dGNaVXItTlZsSE9RMERVckpTNTJaVzZjUU91WEMyTjdZZ2w4VzV4OXNTYnRxdVRmOU1tU09rZ1pWWHZSVGNES0R1VHhaMUlyVDY3eQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-9a23341816d40ab89f29",
-      "title": "Einer der krassesten Analysten für Waffen in Shootern nimmt sich GTA 6 vor und findet heraus: Die Ingame-Statistiken lügen euch an",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-05T08:13:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CaDFhRzNUbzRvQUwwVEFENUp1dk9OV1RFWG5ISjJSRGpYMEU1VzhqVlJNSlhIdzZxZFp3NTlEYkJOcWpuUnBXRk4wVWJKNUZQOGJzdEE3bVRKYUFPdnlVamg2bndrVnpzbVg3Rk5VUzRLcWxaaHl5VVhNOA?oc=5",
       "category": "feed"
     }
   ]

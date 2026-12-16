@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T21:53:11.893670+00:00",
+  "checkedAt": "2026-12-16T09:54:08.883892+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -48,6 +48,46 @@
       "category": "official",
       "imageUrl": "https://www.vice.com/wp-content/uploads/sites/2/2026/08/Rockstar-Releases-New-GTA-6-Screenshots-of-Vice-City-Jason-and-Lucia.jpg?w=1280",
       "imageCaption": "Offizieller Screenshot: Lucia und Jason vor Vice City"
+    },
+    {
+      "id": "rss-c2bd5acb8f8d1379a478",
+      "title": "GTA 6, Unreal Engine oder ein Nike-Sneaker: Was Marken von Spielewelten wirklich lernen können",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-16T09:00:53+00:00",
+      "sourceName": "t3n",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5VV2pVaTdrMUhJMFJhajVMcEQwVjViNlI3SGE2ODNCamVqZmMtNi1fOEt6SUY4bVR3ZDNiYVZicncxTE1v?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-887cfed3e4bfaeed68cc",
+      "title": "GTA 6: Mit Gülle raubt ihr Juweliere am einfachsten aus. Kein Mist.",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-16T07:09:00+00:00",
+      "sourceName": "GameStar",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZWRLMDhfekN4MWVGWUNBbG50OXpSd0w4RFJZcWFKaWhaZlkxTDJJZmt0Z3ZIenN1WHpxX0lrUTE0c0hNek5TVXhmV2M1eDkwWldXQVNZUlc1VHNPT1JXTXR1alNQOHVXYTBzeDdSV3RDM2RCLXVKRHFsejFreW1wZTA5SnR3UHFx?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-cdcef48e9ef8442ed28d",
+      "title": "GTA 6: Züge ausrauben wie in Red Dead Redemption? Ich habe es ausprobiert, aber gleich auf mehrere Arten bereut",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-16T05:16:00+00:00",
+      "sourceName": "GameStar",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BTjhKWWg3WlkxOFlBcnc2UnQtZE5KN2paSGN1RkxwTXJMalR1T2xvRG1pRUVUdkE1RV9PbnlzeG10dEFZd0tkVzNUczE4a3RCUmtQOW5EQVVVTXpXM3NmN1c4R1paelVBTWs0RTBoWWhObTVJ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-104ac32c79eb2d1fa8ee",
+      "title": "GTA 6: 100 Prozent Guide – Alle Aufgaben für die „A Long Road“-Trophäe",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-15T20:48:10+00:00",
+      "sourceName": "Eurogamer.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53WEhLckJya0hmTkhaZ0F6ZE5sU2VLZ2twRF90OGNOWDY3X29wanhOSXhsWU9mOGNyVmpuZWJ0ODV4bE9FYmF4and2Mm1zcTV5T1hNUDZzVEp2ME9m?oc=5",
+      "category": "feed"
     },
     {
       "id": "rss-d650c0aae37fd14d3ae6",
@@ -110,6 +150,36 @@
       "category": "feed"
     },
     {
+      "id": "rss-754f9344319181fd44ac",
+      "title": "Doppelt so groß wie GTA 6: Dieses Switch-Rollenspiel ist der Gigant unter den Open-World-RPGs – und gerade günstig!",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-15T17:02:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPM1ZiRFZrX09ib1FnNl9haFEybTVORjZQcUU3VGFUY3NhZHZYVV8xalhLMzk3eXpBMGpKTGVid2c2bi1LNm5kUGVpVXlfdDYzWFlGbldBemVMVEdrSmw1d05kMmE3WkE0SXp4UFlQVlhNRGhNckY1RFh3VmpUUmhvRjZfMGdqUENaNkJ2YXJXckt5aldVXzlSZE5pV2ZwdkVMYkljZ3lYWk5zT0RGMEF4a2hJd2E3andWQ1BvVGtER29qbURsOFEtSWo5TQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-65bc43f196209f0274f0",
+      "title": "GTA 6: AOK meldet 30 Prozent mehr Krankschreibungen bei jungen Männern",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-15T16:29:21+00:00",
+      "sourceName": "TECHBOOK.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOV0Jlc2ZCNTUwWVlSX3U2UEFsNmpQNzhZRF9kNFlUaVdMdGlNZHBVNEZxQWdQQkt1bUJ6b3BrdGtkeFRDcHBYNkVxLWUxaGFLa1ZwVDNubzdkc2h6V2U5ZnlSZ1NEV2lyY1ROd0l6Z3VJUXllTk5KMGlnMHF6RTlLVDlod1N5QUZzMWpoU1dKTVQ4c29ic0RLb3pfTDQ4UTlfTWdwLUF5a192V0RDdl82NkNHbGJuRDM5UjJhbzlydDJnNEtUSVRPQ2hsYkFLakpWaWRFbEhJNUxxWDg2d3RsdThoNGk4eldlTnc?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-f45c06f479ebe4ea9d49",
+      "title": "GTA 6: App ergänzt deutsche & weitere Sprachausgaben",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-15T15:40:00+00:00",
+      "sourceName": "Teltarif",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRXlVUG1vbExfVldIWlU2Q2wxeGNaRnlvS3lUZDhSVU1xd0N0ZklvU3RmRVE4dmVOS05ja1h3WDdnZzJScnNmUEt1RWlMWW43REdtOUtxelJRcVBucnFWYVZEWFYxTGxreWxWZ0hKUnhHZmZOLThVdjkzZnBqTkE1OGtGd2RwdDBJWV9OMEJZY1I?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-d898bec732e6c0ac6b69",
       "title": "GTA 6: Seltene Sammelkarten schneller sammeln mit diesem Trick",
       "summary": "",
@@ -147,6 +217,16 @@
       "publishedAt": "2026-12-15T13:57:54+00:00",
       "sourceName": "WEB.DE",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3NxbGFZU2xGYUZMZ3VQOFhxckdud0FUWVRCelJrYVl3azNJSU4wbENiUlJhQ0kxeHZFUDlEOW5ZNmNvWnJhZTZpMUdkYVhxRjdQOWxrX1hKRGtDQzlteUZvemZLYlEwSTJSOElqLU5sdjRMTGYtQks5Qm1yQXVEenV6X3ByYlZzb1E?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-7312123592538d511479",
+      "title": "Blaumachen für GTA 6? Kasse meldet 30 Prozent mehr Krankschreibungen zum Release",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-15T13:45:00+00:00",
+      "sourceName": "Netzwelt",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbVZ4cngtb0drNUVPM1UxNl9rUmRRbkhiYmJ4bUtCQzJENTgwQVRUMmZEMFBtdmVBZFJTV2Z6WHpsWVA1ejBPSkp5VEdaaVRwWDVIbGkyMjYwMzZ3OXFhOG9pbEZPZVRMYWVqMWEwM0RteVRndTJYVk9BbDVqdE84UXo2VjQzbVJDcUhJal9sdzA5S25kT3JBOFBBOVdGWUttaGp4aGRYdG40b21xRFBXdXhn?oc=5",
       "category": "feed"
     },
     {
@@ -200,6 +280,16 @@
       "category": "feed"
     },
     {
+      "id": "rss-6b53b4223dae9ec6e49f",
+      "title": "GTA VI: Fast die Hälfte der PS5-Besitzer hat das Spiel gekauft",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-15T10:45:00+00:00",
+      "sourceName": "Instant Gaming News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUUcwanFTRmVxQnZvbl9PcHFtUGhjQ2JKbmt1azdxck5NTVV6T1A2WGhwcEJkdXBTUGxGT3haWGVoNnhHdm9ua0R1SHlvR3IxZTVub2k4TGN1YTVFUFFsZ0pKM2ZEWnE4X2lNSkJBcW9TdTB0bzZMMmNhWldPSFROb2JnZnk5NS1IQ09DYUduOTZYVWJkYUhieGFqQmpRV2RHbTBfMlJwU0hiRC1XZWQ4?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-f5594fef5e59d34aba11",
       "title": "GTA 6 ist ein überraschender Hit in einem Altersheim - und das liegt vor allem an Jason",
       "summary": "",
@@ -250,6 +340,36 @@
       "category": "feed"
     },
     {
+      "id": "rss-40de3390f8dc0660aec0",
+      "title": "Krankmeldung wegen GTA 6: AOK schaut bei jungen Männern genau hin",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-15T07:53:15+00:00",
+      "sourceName": "Giga",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUlVvUGUtempacE5FZUZ3X081VnNWZHQwUU55bnJOY0taZmt2NXkyV2cyZVFDU0xFanIxbXUzbklEZ0tSMFpVZmFYTmFLQXZZQUZ0Zmd6VEtFX3RuSFRVTG1CRjhsNmZLNExWMlFwZDZQS2RxS2xJckd4MVF4bzhiWDl1dl9BUzY3aHRTRi12Sk92SkJIX3VMOERucEpXanNpMzBLdWtIaEFlTzFSRlg5REEtU3ZyZlBNY2VJ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-bf02ecaf820a7ea63ffe",
+      "title": "GTA 6: Lexie Shoaibi über den Hype um Mandy",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-15T07:18:11+00:00",
+      "sourceName": "destroy all fanboys!",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdkhmQ29nUXBjbDIzbDNaWDdiZEpvN1JORjBTYk53U0JDWHBTQm9OaGpIUGJpZE9Va010Z181Ul9TV3dZb0ZqV09oNWpkcXQyN1dLWU9kaU53MDV0VFE0Z3FyZGdNbWZHRWxhbFkwTnprRk5pUEhFcFhuMnNOcndtR2tfR0tHdTVo?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-741f359809227362c327",
+      "title": "GTA 6: Cool Dog finden – so entdeckt ihr ein Geheimnis und bekommt Gratis-Kohle",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-15T06:35:35+00:00",
+      "sourceName": "4P.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtZWh5dmVFZ1JHZzNPVExfaW1OR0NNQnYwRFduN1k0d2d6X2xqekVjMDFnUU9OZjNFUHhaMEZIT2dSTEtsRGhxZGoyRWhHaHFyNUotQmFCSmZrNlZVWHVmcDA1VVBmRkg4emw3dzJZX2pzNV93SG04bXpRbFVLQQ?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-047c4c4d12304d922ab0",
       "title": "GTA VI: 31 Prozent mehr Krankschreibungen bei Berliner Männern",
       "summary": "",
@@ -260,6 +380,16 @@
       "category": "feed"
     },
     {
+      "id": "rss-032b9b8b9cf165c83e14",
+      "title": "GTA 6: Alle Tracks von Worldwide FM – die komplette Radioplaylist",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-15T01:18:43+00:00",
+      "sourceName": "Sortir à Paris",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPazR0OTZsdVgxWlk2UGF2ZHBwU1N5cHBidURyRzRvYTVZQWk0QVpDVnhXcGkzSk5rcnVxdGstMWFvRkxHOU9SQnFmbWowZFJYNXQxdmpYNzRyUV80cnRqcGxxUzRzLVc5M2JBWFBEc1N4bDZSSlVtM0J1Ri1iT0lXX0htRDVmTHdSOXhIUjlGVHpjZjZhaDJYQnpnOUdNajBETUlIUkpOdnJnRERhWmpYcWQ4SUZ3UHB6cFVGeE5Oa2JtX0MzX1h1ZmxTSnF2RUlyb216aFRPTjFMcHQ4OFFOYlRR?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-fc7f532a72f99f32ee9b",
       "title": "Für Daniel Vogel von Epic Games ist GTA VI ein Meisterwerk, das auch von einer KI hätte entwickelt werden können",
       "summary": "",
@@ -267,6 +397,16 @@
       "publishedAt": "2026-12-15T00:36:00+00:00",
       "sourceName": "Instant Gaming News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUjZiM3RPTTBOc3E1MHdOSk5pbWJWQ1RMV0FoaVh5OWJvNzhqeXpya180cjB3aWxxVGxJTkZ6Nm9TVkc5RWROekJ2RHFEdk9JZ2w2RktxdUZ0azJfWDVsLW9XU2ZXU29iamw5a0g5Z3FHdGxuMGVydnVORUtaTG1DU0U4R1I3ZkJaMXJKWFNsSnBSUExVSWtVYVNFQl9BenJ0STRYQmFYVS1hX1lZS3RRam5mQTdNdEk0SGQzZWt6dDlDZjkxbDFtb1p4YkdBX2FKNGJiUDZwTWRMUFhLWXlSLWtXczcwYy1KbWNISC1mOV9qQQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-e9a8dc2c342356c68ae2",
+      "title": "GTA 6: Alle Songs von Kaleidoscope FM – die vollständige Radioplaylist",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-15T00:14:30+00:00",
+      "sourceName": "Sortir à Paris",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdmtkUWxwSWduX1BEYUh1cDBPUmF6YmJPOFJsRHB6WEJoSldPQUlfYl9ycWJ6TE03NGdvYVc3cUZUSXhBTFZSdUJRSTN3QVBvUHJUUE5FaC1qRkxpQVJFWlZ3ZUNxcE03QV83cGkwUm9fNmxlV1UtTnNFSlVjWnRteXBVRjhaMDVhNDRBUHY1TC1Vam5wS2VRRTRMS2pPNWZMdDU1YkxuZnViaXU4Q28tcWc0QXdsRUJfM29qREhrVTFLWlZuNGxvLWVfM0hQR3NZcVlBcklMUjRjOEtLRVg4Z0xtS29EQQ?oc=5",
       "category": "feed"
     },
     {
@@ -657,6 +797,26 @@
       "publishedAt": "2026-12-14T08:04:52+00:00",
       "sourceName": "DIE ZEIT",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRTZaN2J1eGUzTzl0S04zbzFaTHJGaDlWYUJVRWFENHpqbThwR0V0TTBGRnExdEs0a2c3b2EtTzJCXzRVbEgxUkJCc1N0dlBOUlg4eTlSMElPeWxUdG9QMEp3ckRoNGlYOFp5amtIalFSN0FEenhoZnBwSjNLODJicmRidXB1bEla?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-3b76165fbb0a585354d1",
+      "title": "Microsofts chaotische Zensurmaschine sperrt erfolgreiche GTA VI-Spieler",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-14T08:00:59+00:00",
+      "sourceName": "Dr. Windows",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWnZhcFBjaUJMNFE0MGxRNUxQM2VwR2JZcnl4bk5xTTJVWlBUVjhVcll6bGxCNDhCWm8xMHl6LWFjWmZVYncwcmtkRkdLenpMUGY4ZENqcEFxMUxfZEpFbklUZUZ6TWxoNGF4MVJHblV3cGhBUDdxQUVOWkZZbjhITUpScVI1SzJvU2trT3ltWFRhNXNCRWV2RElJUHhGWEljbXM0?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-d6ce866f46c9d529b6a9",
+      "title": "Game Awards: The Weeknd performt Songs aus GTA VI",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "sourceName": "uDiscover Germany",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSmpXTjE3Q0wwU2hTbk1MM1dQek5RbUxsdElUQ1l5TTBfckxjS2xaVVZsM1U1bzVDNFBSdVJ2Vk5IYzg3bDRqN3h5eGhmM0FUQ0lza2l1OXZIUk1jSHlKemZYOTJqeTJsQUdZVkM4X0VwSF9VV202NEFlUTNVYXBlbnYyX0pJd1U?oc=5",
       "category": "feed"
     },
     {
@@ -1387,166 +1547,6 @@
       "publishedAt": "2026-12-11T12:08:25+00:00",
       "sourceName": "Deutschlandfunk",
       "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mcGlmVlFFZFQyRzYwdThLUzdONDZRNnM3SU1CMkdkY1JCNks0dHlZSldpUXU5VTFhZ2lBNV9ZWlV5TzEwRVFsVUtqYmVpTTF5VnUyb29ReFBVZjhSalJTTU93eDEzQXVOR2psMlh1U0tLSW5NaFJEcUZOMA?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-a15404a0e6e2c1eb0180",
-      "title": "GTA 6: Wer ein Ei von einem Turm wirft, wird mit einem einzigartigen Sportwagen belohnt",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T12:00:00+00:00",
-      "sourceName": "PC Games DE",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM0huODNwN0xuRXIxb282QnAtSFZFOXhKS292eHZtNDBjNldkeUV5SUpLLURnak9QZ3lkeFZMb2JLc1ZmMUZHek9EQkFaNlEwbkJWbnRUZWt1VDRNNlM1VTBhdVpTbnlJclE2ME8wWGJWNndMd09WcnlsVXI4M3prcmVqdFdJQnUtckRSZ284dklqb3ltNkxjc19kNVliRUplTGRfVGJweFBGdk1ybFZCbXdYNA?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-6b8b030867c0b8f2e6b2",
-      "title": "GTA 6: Die fehlende deutsche Synchro stört mich nicht",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T12:00:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13N2dOdjdQRzBXVGgwWTlCSVVUYTgzZGxRUzdlbFhsaVQzdmtjWEVTMnQtNTNaZlQ3bU1zZG1acEdjMkh3YWREWHRMVnI5NFRKbndqdTBZR3M1ZU1HU1EzVEh5ZkI0akZPT1JpeVJPTTlYMzZ1djRXcUxVYm0?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-07126f1008098491ca05",
-      "title": "GTA 6 räumt bei den Game Awards ab – auch Lucia-Darstellerin ausgezeichnet",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T11:38:30+00:00",
-      "sourceName": "RND.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVGZVY3dCaFlFb3k5ejU4NThKay0wM1I2NHBRWnl6M3lwRTh5X2QyZllzZmVXWkUtX2doanFQNEVWcWlyYjEyaUFwTTdjcWQzZjZNOVBvWTJwS2w5SEJiVlRrR3A4SjVlbTd2UFpVMmJraVg4eVE2NExkVEZWcl9xNGpxLWdHMVJfbEt3NHBKazhCS1puamdVOTVwbkhOYk5felZoejNnLTloZ2RhUFMteEIza3YyVXc?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-1b2d724c981562f024ea",
-      "title": "Acht Preise für GTA 6, nur eine Kategorie geht an Nintendo",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T11:30:00+00:00",
-      "sourceName": "PC Games Hardware",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ2k4QzQxaUdZZ2ZId1k5eVVKNEtJVHVrTUxDa0VYRlBFQno0ZHlRQ3VsMk9uUzJhazJjcnBNUWZIT29jUjZCRlFUWFQ3eG1jaEdERVJjblR4NXZhVG4yNDhiX3NOYTlHWlhlRURIa0xKbFlqLXZSTDFHeXJzRHJUM0t6MWJoeXNOYXBHQ05lVXZjc25kNEtZQ1VCbmZ0N2lZLVljazdIVEt4ek9WX2ZMa0s2WVpWMTB4SWVsQzRuclhhSnhyNEJ0RA?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-ba1de407995a47cfbee2",
-      "title": "Justice machen den Sound für „GTA VI“: Wie ein Videospiel die Musikwelt aufmischt",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T11:04:00+00:00",
-      "sourceName": "STERN.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbVN1VF9FWndrRmRueWpLejR4VTVhS2lMNVJxNEN3UDluQ3FoUFktTDhEUG5QdWsweEltUGxETklJSkp2RE14RjEzR1RGa1pVem9IQVQ3ZExndTFJVFd1Um81QXhHX1MyUTJYNmN3MWFZYkFEdFBkT3ZsaEtUclo2STgyb25nYUdBSjlLSndfZHVOWVJnVHZOSEtMdjlBM0E5YkJLZEFfQ1JmUXlNb3hRSW9xX2Q1NWdyUUdkRm1UT25HQQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-f005d959a5eb283bb7a4",
-      "title": "GTA 6-Fans sind wütend auf die Game Awards, die ohne Vorwarnung wichtige Hauptmission verraten, die die meisten noch nicht gesehen haben",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T09:55:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZlJWRDBqdi1uMk1RZ0tUMGNKdGtPZll3Snc5dlIwMmlGTFhCSlRQRDRuTjlmRC01R2ZicmZIVkJKOHlCSTBtNmhJeWk0dFQ1bFItbUhCNS1xTnJfQ3BjYjRnMHJYVU1VRkZOZy11QVZqbjZjR2VsMUdEUm5RUHB1ZFd2ZVBKVDQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-1552d6a22deeb1c0e679",
-      "title": "GTA VI räumt bei The Game Awards ab, doch Nintendo verhindert den Durchmarsch",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T09:50:42+00:00",
-      "sourceName": "jpgames.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTTZ1Qmg2M3ZJZl9xcjNDWEZoU3R4cm91Qnl1YnlZVnpKTHhKTUZHejFVY09HUUFUQjlfcW9oMXNnR1h1ZE5Ram9NYThmeDNwMlpucl9yTHVqeEpOMEY3MWtuV3hCS1pJUlIyT19pdWtESU52QjVHX29sVmI4OFpjZHpEQ2hXalBHbTNXdUdabWVxTERpUURwXzdTaDlyV1R1MkRtQ0Vyd0U?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-11cf4c4490db1e00ecdc",
-      "title": "GTA 6 für Best Ager: Als alternder Moralist unter Schwerverbrechern",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T09:50:00+00:00",
-      "sourceName": "RP Online",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc3doRzVNcDkyeVpoTFE4RnFmc1R4TjloZm82RGdTLWt3dE5IbXlDSHF2NElteTdGUEk1WmppUjBGdks5RG9wLUpsVWRKSG5XbC1CWVR4VjViRkVHOXBsNEFDODhqYUZSbTNmUm5NZEY0MVJkdERKdjgyLVJNS2t3aVdyYk10QkZBM0ladmc5NXUtT0k2aUpObTRPdTktWDZNa0E?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-6c9d6c443759f726aad1",
-      "title": "Game Awards 2026: Acht Preise für »GTA 6«, ein Boykottaufruf gegen Xbox",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T09:23:00+00:00",
-      "sourceName": "Spiegel",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSjVSMjVfVEV1ZnBnc2M5TG1zenQ1bEtjd0NCODMwbWNNaGMtaDdUdTJQMFF5MmtFaEpGM3RRVFo5bzcxTGtUYldxME5vZDhVWjJ5UnZJV3g2VGtxNU5xX1V6UDZveUdkMFR3TzNTX1ZwNDVoaGNEcENaVkx0NDJucmJwVGx0M3JnUWQteHR4ZGJZeWRrZ2FwYzlNbzFPbWgxYTlrMUJQUjhtLU1ZbzJBclNEZ2QycFprZnZrT1ZjQXFJVnFXbTVUTVZOeXZtbWhqbk1sbEdrdkdlc2ZlVmc?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-c9d483ddcab672deb2d8",
-      "title": "GTA 6: Spiele-Soundtrack ab sofort auf CD und im Stream - so hört ihr alle 50 Justice-Tracks",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T09:00:00+00:00",
-      "sourceName": "Netzwelt",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQT0J4NUU0Q090ZEszQnRvV25fZXFianQ0QjRhRUE0c3Z5WGFnejVBZ3NRU0p2a0RuLUxsSFVkVmRpTEV0dnRscXA0Q2ItNzEwWV95XzRBT3RuNHRWV1JvU1VubS1OSTlFVjJHOWVUT3VkLVNWZ1R3RzhmbVJsdEZiZ1h3N0RjVEJGcmZfbHZNRjlJSTVvX29KQTFmY09TNTZyVl8yLXZpUXpFRlFCVlBB?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-8200b24ccdc13b2dae44",
-      "title": "GTA VI: Das Spiel wird erneut verschoben... Sehen Sie sich den neuen Trailer an!",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T08:51:20+00:00",
-      "sourceName": "Sortir à Paris",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeXZoZ2pzbUk5dFc4MzRDREFXR3A2TzlwOGw4bmRzS09nclFNS0szcEJFNWwtay1kUlRsQXIxTk5ZZ2pZQ0FxaUl5R2htUjIxTURhdGVhWXNOQmJOeVNYY1hod1o0Tm1ONzBkRnZQY3l5VDBaaWVFYllQQWNvVDhaeGJvWWNxYWg2OXhSeDVyMGp5OVFCaW92VDk1Ui1xc0FLdVlWOUo5SDZKdzZaNnNxQjNFTDRSd2I0dHlZU2xmX25adU5oUllwcTNyem1mdw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-f177e00b15f0da2b1de7",
-      "title": "Verleihung der Game Awards: GTA 6 ist Spiel des Jahres - nächster Blockbuster in den Startlöchern",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T08:44:08+00:00",
-      "sourceName": "n-tv.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOThXZ21aZTNTQ0F0NkhzdTdJT1lhcmJ1c0szSHoyMC1XTWZWREE3TkNkZUVfSWJHOGhicEUtTmRfWVMtdFFrREgtTnZpSU1NR0Z2ME00Z1FMSmVrcDh1MHV1QjJ2d08xY3M0Tjc4Y3BJMEdFR1EtakdfYnUxVXhpZVdZRFIxMVFDdEZEdVJYZlIwaGt0LWVTQlQzd1BhbUlpX2lWOTdJU2drNGtUOXZPQm00Yw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-23edc73ff706fe38e9b5",
-      "title": "GTA 6 auf dem PC: Ports sind riskant – legale Wege im Überblick",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T08:35:18+00:00",
-      "sourceName": "BILD",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbnJLUEdzeGM0SkdSYzlZOGt0MHVGQV9kVHpjYVhsSUotakhzcWJzeDNLU2NlMmR0UXJwN2tVdzE5UVpMT3lYNUU2N1RkaFlKMDRkdHdwa3BLeGs3Q0ZvVXBoSWt2T2dRaEgyNXFtRE5wTDI3WlNWdU9nUWNCeUNIRjJFTFVDcVM1MFNVT0EwNlo0TmI1cVFvRHJjRzFaZWt6Uk1CMHBNcUJsdlJkN0YydGxIbFNSZTF4Zkw1QWRzVl9LdHJPblE?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-732803b7d5930be6cbbc",
-      "title": "«GTA VI» stellt bei den Game Awards einen neuen Rekord auf",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T08:35:00+00:00",
-      "sourceName": "OutNow",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc1hLOFdmU0t2U0Q0M0JLSk5uUHgzNGkzZGlhdUc5aWZZcUtFdEJwcmxxNFJtUEZDSDNUaGxBandjVE5vUUZLS01zSDI4TWxFc2gyYm05TUpTdUF2ZjdaNXFwLVIwMVdMT1dRMWZBNlFDbkJmcEZ3N2QtT1BZbHJwWVNzV0o5V21CSzlHemtwblpXdTRh?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-2097182182a19fe5eed0",
-      "title": "GTA 6 räumt bei den Game Awards 2026 ab und holt neuen Rekord",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T08:25:00+00:00",
-      "sourceName": "WinFuture",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9uc1ZqMF9pcFRpZ2dIQ1lVRk1iSFZtVDMxdVJpVkpWZkVDYTNWMUd2d0Y1Y09USE9vUWpfbmNmR2JnNjJZU2ZncVVkaHNSQQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-c7e7a67271d163e91701",
-      "title": "The Game Awards 2026 – GTA VI räumt acht Preise ab",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T08:01:29+00:00",
-      "sourceName": "game7days",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QSWxCdThOMzZmRU5sYk9tQ01mSVpsQ2RPaGxGREJ1UE4tdl9Xd1pfWHZ1WUxxX0ZIQ01hWUxSOXBmeTAtRmxkNzZ3UUpVRmwwdlVoSUJaeTRmenNsT281QXk4UQ?oc=5",
       "category": "feed"
     }
   ]

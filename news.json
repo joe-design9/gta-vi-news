@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T09:54:08.883892+00:00",
+  "checkedAt": "2026-12-16T19:58:27.141146+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -48,6 +48,106 @@
       "category": "official",
       "imageUrl": "https://www.vice.com/wp-content/uploads/sites/2/2026/08/Rockstar-Releases-New-GTA-6-Screenshots-of-Vice-City-Jason-and-Lucia.jpg?w=1280",
       "imageCaption": "Offizieller Screenshot: Lucia und Jason vor Vice City"
+    },
+    {
+      "id": "rss-f8489bbcf23e722d1b05",
+      "title": "GTA 6: Mehr Leistung, mehr Probleme? Was die Entwicklung für PS5 & Co. so knifflig machte",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-16T18:40:00+00:00",
+      "sourceName": "PLAY3.DE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSVMzdjBOMzZRclFsSFpkSE5TV3Y1bjcyb2ZyRC1xekttdHJ2V1J6TFNLR18xX3Jsd2VGRzhZSG5UemhlVEFURFlCR3hlZlJVeDNUMnlrYWV5SGt4ZXFvbEVSdFRvdXd6WlJYX0xPRTh0UXZHWVdrcjJXWXl6Tkh0eF9CTUlXd2ZkUmptNU85RW9OMHN2WWZnbGllTENjMER1MFdoMXlSRjlUei1fNE1sdUY5Smh4NjFT?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-254dc80bfd36fcdc8c9e",
+      "title": "In GTA 6 habe ich eine ganze Auto-Flotte, aber ich schnapp mir trotzdem lieber Drahtesel!",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-16T17:36:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wcGladGFlNm1UcllfTWR1N2pQMmNBM3RfU3JCdlBIM21oMElfTVZ0SFRIZ282SXBZZ0dIQlRkaWtsc0ZvQ1JiNmY5OEppRVhYTlludnFqa0ZGVVlHVEdUYVppQ1cxQmhnYkJObFV0ZkprNVJFNjA1WGV3?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-42a628d19d2c147c0d8a",
+      "title": "GTA 6: Wird KI solche Spiele bald selbst entwickeln? Epic-CEO Sweeney legt nach und erntet Kritik",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-16T17:11:00+00:00",
+      "sourceName": "PLAY3.DE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcm9YMDJGVDJ0RGowVzZhS1hmTVZ3eUY0Mm54R2dzd2s5R2JzS2p2b1JtX3dtdG41Sm9STXBvbHFBM0FmY205Rl9BeXFkNExPZV9sVHltWFZlOUZsUWNydE1xcTBvbGdrVmJtTUh4S0cyTDUwVmxGdkE2MTVvOGFTMlVQSDZfcjhOWmFoT19SaUU2aEtIbS04czZqdWlxdGtDeHV5dFVEV3R4WTM3WFZ5aWVTOGM3bE55b1BzQ21WaTFvZ0JjbnFF?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-d66f5c94347e39a2d2ad",
+      "title": "The Witcher 4: GTA 6 räumt bei den Game Awards ab – wie auch CD Projekt Red davon profitiert",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-16T15:16:00+00:00",
+      "sourceName": "PLAY3.DE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMFh0cXB3enpfYlZJQUN2cWk4TndiT2xLb052QnNCeGRDYTY0M01xeDdScnl2d0ZKZm9HbXNUUDJ4LXdqQmJ5VHE5SEJDRUMxWmNlSzlZV2VaeFNudzVtQ1VxQVM2eW13bTVra2QxS0o3bjdYbkkxeVFBVWxLUHJ1QW9sNzVyUFRlMlRjdUhIVEdDaVduLW1CU210Y0x0aFMyMFNpU0EtQ1J6aEdkVjd0THlCejR6RE4zcDJ6RG5ZdjA?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-5eb0a2f3e4cb2309ab35",
+      "title": "Rockstar arbeitete jahrelang an GTA 6 – Epic Games traut KI ein vergleichbares Spiel in wenigen Monaten zu",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-16T15:14:10+00:00",
+      "sourceName": "Eurogamer.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9aOUNiY1hsX2VzejNObVcwRzNLSUNBWGVvbjJfQmY0ZkZGQ0J3OC1TQ1JlMDhfeXFuWHM3d28tUEpWRmQxWkhaa0h5aXF5X2s5RDlMakJNY3ViaFN3ZTk0M2dsdHdUVjUxZUt2c0xSN2ZuXzd1ZTFB?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-a9078a328b1df7882503",
+      "title": "GTA 6: Fans entdecken geheimes Datum - Rockstars Hinweis auf ein GTA-4-Remaster?",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-16T15:00:00+00:00",
+      "sourceName": "Netzwelt",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVHh4N0pWa25nV096MjRaYlVBYVE3RkpJMDJIb19fMWJZTFNmS3NjN05WYVZTd2dTUjBnNTlJd1J4ZFlvX2o5RkJEdnZjTm9TTjVYRlJreFhyQXNoOE1YakN2dzkzamZ4SGxwZWFBOVViYVU5UU5MWnNoVEJuUTlOTVZST01ydEtRWG1KdEhwNTY3dmNMVFdsd2xpb05Wa01ucktIT1V6djdCeWx1?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-7e1b2c6e899619111e66",
+      "title": "GTA 6: Spiel mit neuen Verbrechensarten - so viele Straftaten könnt ihr in Leonida begehen -",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-16T14:06:00+00:00",
+      "sourceName": "PLAY3.DE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ3d4MndLVXJGSGxFcWNsZlVHM085WEQwSF9fcURQYWpra2Y1Z3ZQVEJCUGVsaWZrWjJ2Y09Lbl9SMVp5cDVobGR2aW9ZX0dOMFc5WDJKNXNmaGd2TXNDbzc0ZkZyU1hTTTNrUF9ZWVJLSmxBaFVCbFNBZlZuMGk1bFVtQkFxLXN5SThDNXRIZUlvUno2NHZyRzdDeElFVmRKNWI3SnhsTndFOXpWRGhGbE93REh3dTdFbmhtYndR?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-196915fb191bfa184757",
+      "title": "GTA 6: Wer den Abspann skippt, verpasst den möglichen DLC-Hinweis",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-16T13:15:00+00:00",
+      "sourceName": "PC Games Hardware",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUTltaURPUkhlVUU5UE5FdVBXY051V0NNblFOYld3UG05UjQ1Ry1WejB1eFlQNEVOUU5JNjI4R3A5RExKS29RM21ReWhyOFp3bXltTmhlQnZFTUxjQ1Z2SXREeThyaGNya0t5OHBTQ05nNjVGZ1FpVWtlNDlabEh0RzRtajZFWjNOOENuRmVSOUk1SWNCaVlrVnJPWGpONUc1?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-b089ed5d2cf8a05f6948",
+      "title": "Annis Elegy 1990 in GTA 6 finden: So sichert ihr euch die Rockstar-Version des kultigen Nissan Skyline GT-R",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-16T13:00:00+00:00",
+      "sourceName": "GameStar",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVm1JdUs4T3hqSW1BeWJYNjdMOWtpa0xxZEpteG9VaWdhbkl3ZGtJNDdvckYyRW8xTnp3VDJkQkpvTTRtcllyYmNWOGM5MTdjQnNkd2dXclN2MlBWbk5DbVRVMDRUa09tc3F4VWhxZlVvWVdNLVFlQjZVb3NDRjJjSjR3MmtyTHJIOG03TUhxUTVBajBQTVk3ZXlJTGplN0xlR1E?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-f07cab000f740d26f5c2",
+      "title": "Eigentlich ist GTA 6 nicht mein Ding, aber für Jason bleib ich dran",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-16T10:00:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uZzEtaG1jSWdWZXBGSjBWNlJjM09hY2praHdNNU5WV21OYmpVRC1ENHZwUGh3Yk9HRFV2Z0dOWFI5ZW1Vby1uR2dKTGNOZGZTUWtpOVMzVjVVbXVIaTNqbXpxRHRpNFlMa0tRLUR3RXc?oc=5",
+      "category": "feed"
     },
     {
       "id": "rss-c2bd5acb8f8d1379a478",
@@ -107,6 +207,16 @@
       "publishedAt": "2026-12-15T18:51:00+00:00",
       "sourceName": "GamePro",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUS1kWVNkWmtLQ1U3bTcwQkZmclllR21oM2V5VlcwNlVKQ010aHA5cW5mZXZvTXhzLWxQVmdUNXJUV1ZabmZheFNFV3RMVC1jUVhpcnZyZ0E0cEZiX2dLcFp3NnNrUVJkRWJuRWhFQzBWVkc2TEhVenhxZm1OdG5HVTViUzVjRkpsMGhZ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-677edc407d1eae01fdb2",
+      "title": "GTA 6: Bekannter Journalist erneut gesperrt – KI‑Moderation auf Xbox sorgt weiter für Ärger -",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-15T18:28:00+00:00",
+      "sourceName": "PLAY3.DE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVmhWSmw3MlppanRaR1F4c3BCSUVtN1NhcEJSNnhPbVdIWFRoRFRpZUhublpNTGZLa3BzUWpqM0dMYl8wWWZ5d3lXekx6dU1Ea3M5ZkwwOFNFU1pKM1c5ZTdwY0xVODMtYmsxLU84bEVxOWpBZFI4WTIzMjJhZjktcGFYSUc1eERObGhvVmFMYnVVX0N4NGk4NF9YTHJGS3B0cHRURE1QSnhFSV84a1hfUGg0VFlkZW5Dbm5CMkkyRUpjRllxNHhHOGhXOA?oc=5",
       "category": "feed"
     },
     {
@@ -170,6 +280,16 @@
       "category": "feed"
     },
     {
+      "id": "rss-363a98c91f25c09a2c98",
+      "title": "GTA 6 für PC: Fake-Downloads stehlen Passwörter und kapern PCs",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-15T16:00:09+00:00",
+      "sourceName": "TARNKAPPE.INFO",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMTVZb1Q4SHhHbllNVnotTXNRVmtiZDJ6bDQyUFFlaTNyTnc3bURfb2htS0Q4WWdEQndfQ1gzcEJBTGVFdGxhOUFtcFRGbE9sTjZOdy15Um5lMTBhNXFpNnJoOUkzVFgzRGxtT0JZcUVLLUI4eDBRbUhaVHUzSjlxX0RwSXFaLVZPMjBKTEZ6OUdOZzV5WndRVVE1QUxIaFk2NzJWTGM5TQ?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-f45c06f479ebe4ea9d49",
       "title": "GTA 6: App ergänzt deutsche & weitere Sprachausgaben",
       "summary": "",
@@ -197,6 +317,16 @@
       "publishedAt": "2026-12-15T15:04:24+00:00",
       "sourceName": "SZ.de",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTzhsMmJwc3Jkem41V2RuLVc2Zy1XSEtLUUR6cEFoa1JiYWsta252cU9BRnlBUzZEN3R2LXBiMlJQRnFYc2RDdnRWS05BbzR0aVRVVTlhNkJKbmxuaWNicUlwQ095Mms5ZTZQSXBzc09RU3RNMm9NOGtNbmt1eEUyZUV3QkJYTUFYeVNkQmpTalNQS2NWRkVfNGZKWGJpZ2prOXpxWHJRYTM?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-97119a41a6a98670aba4",
+      "title": "GTA 6: Höchste deutsche Verkaufsauszeichnung direkt zum Release - auch Zelda räumt ab -",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-15T14:59:00+00:00",
+      "sourceName": "PLAY3.DE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZGN5SWFxYlZkMW9NOXFlOU5iYll0b21ZU2hNdW5sSHFFd3NhUjNYZ1lZdGZTa0tyNkI4WHRSNzE1RnAwNXlkSjM3SHdyWXJXa1lGaDZSeWNZUm9ZdGs5U2Q0VFhmc2c3OUR5eHAzR1pveTQyMG4tUmpvbUlUdGZkMUpKWV9QaFh1RWdvZUZMWDNvOWgwQU1udWdiLVR6OXQ1ZHRpdU93T1BfUlk4N1BGWWxubDZpWHFS?oc=5",
       "category": "feed"
     },
     {
@@ -287,6 +417,16 @@
       "publishedAt": "2026-12-15T10:45:00+00:00",
       "sourceName": "Instant Gaming News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUUcwanFTRmVxQnZvbl9PcHFtUGhjQ2JKbmt1azdxck5NTVV6T1A2WGhwcEJkdXBTUGxGT3haWGVoNnhHdm9ua0R1SHlvR3IxZTVub2k4TGN1YTVFUFFsZ0pKM2ZEWnE4X2lNSkJBcW9TdTB0bzZMMmNhWldPSFROb2JnZnk5NS1IQ09DYUduOTZYVWJkYUhieGFqQmpRV2RHbTBfMlJwU0hiRC1XZWQ4?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-79fce6e2420925bd897b",
+      "title": "GTA 6: KI könnte ähnliches Spiel in Monaten fertigen, so der COO von Epic Games -",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-15T09:54:00+00:00",
+      "sourceName": "PLAY3.DE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbFlsbzFrcnJOaGltQWhyTVN1N3BmaWJRVVNVajFwZ2JhRFBBYXAtakxTdnh3SnpnSW9Nd2VIbVAtd01ET3laZWgxeF9WOWR0OUM2Y2h0VjF4NnI4OWRPU0l3WUdSRjR0SWJxUTBpQUR5bXJxNjUwV1NCaVNiaDVXb1JfZERVUUdFU1BpVWMxTnpMOWhHU05Gcnl6b2NZMHFPQmprQWQ4VFVWMndESHJEY0pB?oc=5",
       "category": "feed"
     },
     {
@@ -420,6 +560,16 @@
       "category": "feed"
     },
     {
+      "id": "rss-88a6c213b148da6af889",
+      "title": "GTA 6: Hinweis auf ein GTA-4-Remaster? Oder etwas anderes? Easter Eggs lassen Spieler spekulieren",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-14T18:38:00+00:00",
+      "sourceName": "PLAY3.DE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaVc0ZWVBVHdVTDNsS0RDRzl6VmxQUFYxM2d0aXJhZTg1dGM5RWpOZTZCYk9nX3dtRXl4dkRpU1h1dG1md3lJNGwyb2dHM0lmVC1Rcm9pSmZhckdySXVVdUUwR1ZPRG96MGF4RW92M3ZBeHJoU0trRFZFYktEcXFCLW9HVHVhazNnYWhVRk1Gci1FV3Rvejh5RUlPSlJvVFQ1RFp4aE5ySUFFSE5EUmxCdE5reDdQczdvendxbGJSTW5wWjdTakE?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-117aaf0612fb4fe5e459",
       "title": "82-Jährige Jacqueline zockt GTA 6, um Einsamkeit und Trauer nach dem Verlust ihres Mannes zu überwinden",
       "summary": "",
@@ -447,6 +597,16 @@
       "publishedAt": "2026-12-14T17:18:00+00:00",
       "sourceName": "Giga",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORlVUdUx2RnBPNXJWdFpqZGxqV3NsTm5mM1VaMTVtUUp3ZTJQa215MGJDMGpvWEFrM3lUaExGTDBUcmRaRTJwWS1IQno1TzF2dGNVdEdGb2NwUDY2X1FqYktfcTNBQnNjOFJzZzFoaEVhVDhGS3hhaTFWcWp6WHFOSGdROU5McFJBaExlODdlSkNldFlCRUpHVC1qN3ZJVlpjMXpYWWZjd3VoNVZrWm5KNEZmMFVlX1B0SU1MQS1uSFhpSUFOdzM1c2lWd3FtOVU5X0d4T1dn?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-47fde61a40861d7e6122",
+      "title": "Sat.1 NRW - GTA 6 Preload: Zahnarzt wirbt mit Highspeed WLAN",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-14T16:57:41+00:00",
+      "sourceName": "Joyn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNkpWdl9WNlZTbWU1anJLQ3lnTjB3SkFsQzVlTWtQa2xpVEU0SEZOTHNkbldoRWpaUVpkVlF4ZlQtUEhYcVcwT1p0RXhxdVQ4NXRjMndkLXdyaWQzSnFGRDcxNHVSanVVbXhyOGdXU2p6U0ZBcXV1RnhsWDVDMkp2X18xaVhsT3dGUEZZcklRdThaeG5aTlpNWUZzT3NScVAzTEstWld3?oc=5",
       "category": "feed"
     },
     {
@@ -707,6 +867,26 @@
       "publishedAt": "2026-12-14T10:28:00+00:00",
       "sourceName": "Spiegel",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNXJkSVJvQ09OMFR1OUx4NlpHVGdKTDI2NFBXMWVTYXFwZ2txOU5oMDh1N0xBaG5rU3d4YTVoVTE3eHJqUjg0eWxvZk02TFQzVDlHWk5LNFByNFY5SEpXZkN0LTRjZjMxSV93WnRpME5EcGtBN2lFcWtIQU1TRjJtVHcxLTBBT1piNmhOY0VJc1B6U056Y19OelRDc2swNlhUM0xhNUJ6cnQ4V2JFaE5kS1NpaEZYeGJ0V1pqbmowTEdRWFVXR3Eyb3h1YjFaQ3FGbHp2TnVLZDNab0t6dHBxdmM3RkMxdw?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-d96123f501be3368c1ad",
+      "title": "GTA 6: Erfolg führt auf der Xbox zur Sperre - Microsoft rudert zurück -",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-14T10:25:00+00:00",
+      "sourceName": "PLAY3.DE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRDJZdmdQeTVvbm1GOS1QSnZHamM4b0JoNjFEV056NUYwbHNFdUpHdklwS0tHaEVSMUk0QlJHS2pDb0xOM2N6NnFBVnI1d2tzMHB5bVptdjR5OXk1amQ5MlBILXNpRS1xRUprWDl4cjJRTlpNQUR1Q3k2elhFMElSQkYybEIxR292d1pTSElFaGw3VGU4aERpUnJobUx2WnBsN3ln?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-8f843a558d94c1f3f18a",
+      "title": "GTA 6: Zwischen Satire und Romantik – so soll der Blockbuster laut Rockstar in Erinnerung bleiben",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-14T10:24:00+00:00",
+      "sourceName": "PLAY3.DE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORnNrQ3M2bjVEdkFsYndQOExYZzhMQ3VDUnNMckZ2WDNtUXdCVmhmOW5vb1pqdEpoa2VBei1xU3NGUWJOS2l5anI5SjNxU2d1eXJ5UTlzaGVUMnVSNWJWNjdzMXhXcVkxLUVLc3V2X0xWZGphek84ZWFaUGY5bWpBUE9LelZVb0tpQUNkbGtybDlodmVFdXVsbEVzWDc2UC1oUldMUHVscG54M1plTEtmcFBJSUpya0ZJbklWR2xZNnZEQmk4eGc?oc=5",
       "category": "feed"
     },
     {
@@ -1367,186 +1547,6 @@
       "publishedAt": "2026-12-11T16:06:28+00:00",
       "sourceName": "BILD",
       "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdDlPby1mQzE1YmRKT01hTU1FS2R3WWRNOGlsb2RXZnQ0bmxNcjg1ajY1Ty1zdHFZWHBfVDl6T0Z6bFZFNENfcWs4WDM3aVR2aDdTalBoSTRyWkg0OGRQalFLS1d2LUpNVUpGczBBVkFLNVdBblBOLWZObEpRN3BTVENETXFCY0ZnLUtyMVZYRzNhUmdscE9UUlQ4QjAzTDJ6MjZUa3oxTQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-e4094e992764897d3f2e",
-      "title": "GTA 6: Szenen aus dem fünften Kapitel bei den Game Awards 2026 lösen hitzige Debatte aus",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T15:58:40+00:00",
-      "sourceName": "Eurogamer.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPekJUd3ZZWXhyVzVEcWRmRERGNFN4NTNKd1BmaWZ2ek9HNXlHdUlwNks1eFdiWkVEUDB5MlJqUkEtNEdibVlmY3VnUTNnTzBIeXpHS3ZyNmZockRLbW5MdDY0RUYwWkpXMi1STnJlanJzaWN5cE5PUlVLRlYwTWdOZA?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-9fc4d14ee4c78aa35350",
-      "title": "GTA 6: Im Safehouse von Kapitel 4 gibt es eine praktische Abkürzung",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T15:43:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWV9WUEJ1eF8wQTZURjd6RlE1ck9OQ25INnRMNG9uVENfUDQzQmlhWWVUVER0dWVyTVhrenhmNjBabDJWRFUyaE1NOUFtUmZpR19UeXUwZmVkbGt4NVo2VllGUUg2NERhSnlJTno1OVliMzhIbHFUWHRHQmhjUTk0TFlIblhvcnBPTTRRMWlmSXRmYXpqZzNJanhsWFdWLW9tQU9pbnNNRE55OG1XRF80ZThB?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-5791e205072a8bcba0e9",
-      "title": "Angespielt: GTA 6 - Nicht weniger als das beste Spiel aller Zeiten",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T15:42:00+00:00",
-      "sourceName": "WinFuture",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9VU2pmbThja2pMdW4ydGZmaVdkZXRuWjFrU3d3WFVvc3BXT0c3eWZuNF8zVkU1YmtQQmdCdFVBNDZaaG5Ha19IMko2WHM3dw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-b2b4053a5596b51fe27a",
-      "title": "GTA 6: Schwerstarbeit – So kommt ihr unbemerkt an die Daten von Kordell Grants Handlangern",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T15:28:40+00:00",
-      "sourceName": "Eurogamer.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IbGVYbWs0U3k0Y3ZXelA3TnN1UG5FSWFEYTdKOGtXUGFITkZOendQS3Vvcy1NRFlaakJmMnhSV1UzOE5NbDB3LVQtNGlnNHRPTEQ5X0t4SmhxMVdhR2wwX3dYaw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-8ae28f50ef5765072c00",
-      "title": "GTA 6: Justices preisgekrönter Original Score ist jetzt erhältlich",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T15:20:03+00:00",
-      "sourceName": "PlayCentral",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRHVaZV81ekZldDFtdndRRURHRTVVcUFRUGl3S05zR0RJSVYxbENNYTRra1pJTGNpbnVTY1pzUE5KNFhxcjFsRjRjakZ2d1FsU2pneTdjZWI1d000RkhtRldzS0dpS0Zid0g4bk9CM2pBOEV2V040dlk0cFh6QWVndzV4N2ItMmtMbFVpaQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-8fb03ac1b7994aa8a140",
-      "title": "Wirft die neueste GTA 6-Überraschung einen Schatten voraus, der uns früher oder später einholen wird?",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T14:43:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vX2hKQXhCdWJ5dk1QVUpxZ0xWdm9vLVRTWEl4alQ4TjRXLWJFQ1RrUjBseE5kcklUSXdJZzNvZTM4c3J4dUxJMG92aDkzQ1BhWUVubXp5WE0zZmJDbUJhWGZwWUJQcU9fcXp1Nms1cU9uSUJUVTByVjdR?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-6eadb33b5bc5e8051626",
-      "title": "GTA 6: Spielhandy iFruit erhält iOS 27 und Android",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T14:30:00+00:00",
-      "sourceName": "Teltarif",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOTlud3A3eTRWVUdJUTFQQmZSYU5UbWozZ29fZzAydVF3OUJiNHJNWmtmaGRHZDk4eUotNVBrWWtkNWFvVE82R18yVmtCVDVEUWhKamtLWXg3aUpWbHU5bUZwVFh0NkxfWS00b20zWTg5VUxmM1hNSy1IUjZ0NllKbWxndw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-aef2d4e0e50d5b8755a0",
-      "title": "GTA 6 Online: Multiplayer soll frühestens im Sommer 2027 erscheinen",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T14:23:34+00:00",
-      "sourceName": "Hardwareluxx",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZkZQY3V0eEFvNDBYSEVkczV3aDlSZEsxLXgySkQ4eEQyWmJZYl9DbGpUX2dLeTJraU85aTktWjdfSzBhN0NrRUlfQmZIc3Q5REFBZUw5NXhNeVl6Y0t0ZEFwTktkcTBjc3YzbmlWelhSbnoyU09yeHZud0REalI3ZXQyekFQbUZINWFuaW1HRmE1cWxOYkxRY0pJRlQwYm1sZnBkYnFKeGEyWGUybEhHd29VeVFqNUFOQk9FMkEtZkVtRHMzQ0VTd2hQQ1VNUkkzX3NJ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-9d2543cf2a21c3724798",
-      "title": "GTA 6: Eddie Acosta bezahlen oder nicht? Es gibt eine richtige Antwort und eine enorm lustige",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T14:04:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd1RBTXVJOFJlYU5HdVI2c3cyUGh0NklLVzVPemk0Wml5cmVSckZqaW1MUlM4cGNHTlpJaEdyNnRFM2JFWmJZU0N0OHlsYjBhbnlFTG9UdDY3MGJLS05oRFBsWGllNDZnQ3Y3eWRMOVVfOW9TWDctMXNHd2IwNEhCOWd1OVliM1o4Yzlj?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-6600b31b12b3542d0115",
-      "title": "\"GTA 6\" ist Spiel des Jahres",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T13:58:00+00:00",
-      "sourceName": "ZDFheute",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBZnpVY3EyRFVldjRCcmdLV3dNYllzbGZLYWtlcGJVemlNdW1aci10QlU0cFlCRU55ZkpMQ21CMGduVUNlWGxZTHFBZVBQWUNMVmJ3ellwSXhSLUFXUkM1TXJfRElQWmppcVRXU1NtQ0d4eDk5bjNNUjc5cjc3RkE?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-6206e86f858bcd3adf06",
-      "title": "Teasert GTA 6 ein Remaster von GTA 4 an? Verstecktes Datum auf bekanntem Schiff lässt Fans spekulieren",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T13:47:20+00:00",
-      "sourceName": "Eurogamer.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YODVva3lKRkRLZDVRWXRhWDFEd01FenVKaGY2T3NmR19NVUFZSkFsX0dLSDJsYnQ4V3VsYWp6alVxNHBnYXJTQ2xJNDBGSGppaERjSm0tRUFTS2Y5QWg0Zm5Zcw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-9f01c1d12c5ed6f712cd",
-      "title": "Modder bringt echtes iOS 27 auf das Handy in GTA 6: So absurd gut funktioniert das virtuelle iPhone",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T13:45:00+00:00",
-      "sourceName": "Netzwelt",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMDlZRmotYzV3QUxYd2JtZ2h4VGp5NkFIYmFKVDc2eF9ma1J5VVN4NmJYcVI3MUJLQmhjTGtxa1hfMW4wcmJzTThab2Mxc2tyZ1NMekFiWG4tQ2dZa3pYVVVHdUFhak5rTFVYbF9lMnBkS28xZGh3ZENMWGVyQWhDMGxXdUo2WXBEY2RoOVRTLTNWVHh3Rmx3MWdraXVyc3ZBYWZoalZxMlRmTmVfRGQzME5zTzQwemFaVHRreFh6VTRHZw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-75c13977262e1ffb4d9b",
-      "title": "GTA 6 gewinnt Game of the Year bei The Game Awards",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T12:57:37+00:00",
-      "sourceName": "destroy all fanboys!",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUDd0TExyQktPX2NFLVh2a3FBRlJNZXdDU245ZDhWam1xaEJ6cUlVN3VtLXZkMjFZbGtIT2ZIN0duYkNuNFlZaHl2dzcyUzR6RXVwMXVxa29iQjFXX2pvREpVTS1wdGtTRWw1MXMtS2lMZ0JBZTYzRWpaMDBBeFBBYlJyUlF1TDBF?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-abc82e07308c10e1b435",
-      "title": "GTA 6: Solltet ihr Andy 5.000 Dollar überweisen oder nicht?",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T12:55:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VQ0pxNFhfY1VYaS1NX2xxMWttNHN5TWJUQkg1SzRHUDZlSFVLZGI0YnYxeUhZeFBPZENjYTZ3R2lFeFRuWTZvUEhyeVBkYU5JNWdKX0VnX3kxMWFHZ21JRGdyZnp2ejFYRmo2SjdzLWxoSGpiSVUwYXR1d2Q?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-d007e7282c0618e69dd7",
-      "title": "\"GTA 6\" gewinnt Spiel des Jahres bei Game Awards",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T12:13:44+00:00",
-      "sourceName": "Deutschlandfunk Kultur",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZWEyNjM5WlVXUUh3OHQtQzd0VmFKUTlKeTg3WEh4YzhXRFIzLWlhZ2NOUVRnNi03QUxTNkJqUE53RmpJOVNQTUFSSmpuSEtNdGk4TFdSY1k2RVNCU19jM2RZUUhOZlY0aVl6NlFKcWhzUDNwVWtRVUFqclU4c1pVb0FxSHVjMGhTSUMtbExPc1poVXJNVlhB?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-b3e846c47a820d2d5d21",
-      "title": "GTA 6: One Eyed Willie's Auto Shop finden – Fundort und Bug-Lösung",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T12:12:00+00:00",
-      "sourceName": "Eurogamer.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xV1JCZWx2Q3FzNWR3N1JiZUl6ZXFrTUZrbVF1SkhpVEl2d3VkRkN6ekNrSlRJYkphTU1FTFVwU3VZdmhsYWN3ZUN3WjFPdjE0a2VISmdLNWVqRTV0NVFyR0ZSU1pCNE00eTRmZnJaMGZyZw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-d2d8f58660fdf9db60e3",
-      "title": "Völlig irre: Auf dem Smartphone in GTA 6 läuft jetzt ein echtes Betriebssystem",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T12:09:41+00:00",
-      "sourceName": "Giga",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMkRnTnpBVnBkWnpCQzZxb1A4akplZHNlR1lIdG5TclJHYVpDeXRyQWU0dEdpMjdxdjBTbWE5bHJfNXI1dWJRX2NQYzhRbFJ3Y0huOFYwN09waGFZMkttTndyX2ZpR3pvX1hQTVlXY3JObUxHTjFxN1AwelBHYUtMMXRlLURxWTdacVlqVWVvQmFFbFBHZXBYcUdyWV9RUjd6UUd4UTFpaXRQV19BdzM3UjdlZGtVUEs1LTRkVDBUcDlMSkFfbU93QWNPOFo?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-b35aa5ff690d5e7760fe",
-      "title": "„GTA 6“ ist Videospiel des Jahres",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T12:08:25+00:00",
-      "sourceName": "Deutschlandfunk",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mcGlmVlFFZFQyRzYwdThLUzdONDZRNnM3SU1CMkdkY1JCNks0dHlZSldpUXU5VTFhZ2lBNV9ZWlV5TzEwRVFsVUtqYmVpTTF5VnUyb29ReFBVZjhSalJTTU93eDEzQXVOR2psMlh1U0tLSW5NaFJEcUZOMA?oc=5",
       "category": "feed"
     }
   ]

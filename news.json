@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T19:58:27.141146+00:00",
+  "checkedAt": "2026-12-17T01:28:34.710244+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -80,6 +80,26 @@
       "category": "feed"
     },
     {
+      "id": "rss-38332af72a942b5535e1",
+      "title": "GTA 6: Auf dieses versteckte Feature würden Spieler lieber verzichten",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-16T16:14:00+00:00",
+      "sourceName": "Giga",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPelpHQnRYTkh4UFBUUzlocnRZdVBHSHhZaEdFNlpCSFA2UmMyaV84VUtTWFBCSFlJMkZQOGpyX2ZEeVBTZjFtNFVFMnI1QXFuMDU3RnZIUDlUZ29BZXhhYVIyZGNZdlNwSlNYU3BMTjl1S0Vsc1Y5SDNxSDFkQ09tY1pubWtzYWM5bGI3Tko4NTFPYUFqckxuQzhQQWhhVU84Y3hoZ19wVnVPLWQ5eHRMUjVkZkRqeUpIS3ZnZ0Q4Uk4?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-4a1a2aaf166f877161d5",
+      "title": "PS2-Emulator in GTA 6: Modder spielt Vice City Stories in Jasons Wohnzimmer",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-16T15:30:56+00:00",
+      "sourceName": "Hardwareluxx",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPT1F3MkxlZUlGaWp5SWZwOWx6bkhSd2pRSUc1UmEya3l1NWFkUWF4QkJhc2pqN0R3NG5fLTNjdjI3a1pXX2xSd29fMFEtOU83RzZ1X28ydGluMjFKMEI3YWkybkJtNXNBc1VZYVR2YlhMR0IzNFNMY3J6MjlrcnhlSlhWY0RKRktJUVZYVG5XUWpXajZsQV9ObWlEbG5iZG1GX3E0WkdZWlo3d3haY3BVZFZDaGRWVWJkNTdaYWhLanBrYTA5UC1Ddk15WlB1X0NmNVcyTW1lSlNqS0pQ?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-d66f5c94347e39a2d2ad",
       "title": "The Witcher 4: GTA 6 räumt bei den Game Awards ab – wie auch CD Projekt Red davon profitiert",
       "summary": "",
@@ -140,6 +160,16 @@
       "category": "feed"
     },
     {
+      "id": "rss-5018da3996cfa4216395",
+      "title": "Mein Tipp für Straßenrennen in GTA 6: Hört auf, Rennen zu fahren",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-16T11:29:00+00:00",
+      "sourceName": "GameStar",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSFJvUEFiNHdXNVVhS0hJUWRUaHhPNU83X3NFWGZpY2R2MS1Qd041d0tnbVctd3hDcjNuLWtROEpPVGZuWWRVaktLOVUtMDcwZGVRVFVtNnBtMDRWcThIVlhPWlU0c1NCNFpLSkxhUDJRYTNrWHZiay03Q25NcHAzNERSUzVpYkdj?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-f07cab000f740d26f5c2",
       "title": "Eigentlich ist GTA 6 nicht mein Ding, aber für Jason bleib ich dran",
       "summary": "",
@@ -157,6 +187,16 @@
       "publishedAt": "2026-12-16T09:00:53+00:00",
       "sourceName": "t3n",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5VV2pVaTdrMUhJMFJhajVMcEQwVjViNlI3SGE2ODNCamVqZmMtNi1fOEt6SUY4bVR3ZDNiYVZicncxTE1v?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-f199d9f19cc524f3e286",
+      "title": "GTA 6: Autopilot aktivieren - so fahrt ihr ganz automatisch zu eurem Ziel",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-16T08:15:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DRjlXWW5QeXpXTDdULVZKRl96T2lJYUI2ZU0wYjNveF9DdXFSVmt5aXhUNGhnaW5lajk4LXo0ZTgzenF4WmN2cFN1WG40NlRZbm9GZGJyWU9ZaWdXbHFfaWRUQkt2SGtLc1ZhZ1QydnJ5clVsZ0pZRVJ3?oc=5",
       "category": "feed"
     },
     {
@@ -1507,46 +1547,6 @@
       "publishedAt": "2026-12-11T19:27:00+00:00",
       "sourceName": "GamePro",
       "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQThRZHlkeDI0VFl0U1dwUmFVaEVQbFo1XzBIMTNjZXUyNGxmbHJ4cFI3YXN4b3poNnlKYUFEcjB6VVNnWkJ0dW42NUZsZjlVZm83QjFuaHh0VkVPbkVXSFZ4YW1rZ2lxNXdvYVJvZW9zR3RTQVVjU0tQTkNtMnVRMzNDRF9Jem93YWNtTWhKM3pvdmxIUDIw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-9e1149c51556a32636a6",
-      "title": "GTA 6 mit mehr als 30 fps: Mit diesem TV-Trick zocken Fans das Gangster-Epos flüssiger",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T17:29:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ROFpPLW5wbEF2R3NlaWdkQTJIZGZaZTVHTU9ZNWNGZzd0Y0hoQjA4Z3huX2xlc245UUpFWF90LTl1SU1rb3ZCVG1WeTR0RGhaeDI4V0ZmV0xUODViWm9VUXpYRnJsa3BkYUUzLW5VTURqNWNDbWRyUl8zdWQ3RFk?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-c1dd78b11d636ac4fb5d",
-      "title": "GTA 6: Darum fasziniert das Spiel so viele Menschen",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T16:36:43+00:00",
-      "sourceName": "SWR",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUFNpbXUwNURvRG4zMk1HTlRUSlo0dWZ1ZnNuOURWaWZWMzdNRDBEbWY0V0ItZXJJeUtaNEVuRFg2ck10ZlFKeERhQm5mempwM2hjVkVTWjAwMnBfQVc4QkhmRE5aLXNuUXRPc2VPNV8wX2d1NmJYZlBaRHFKYnM2Q2I2TTJlOWxNc015akRDQXdDVVFHLUY2UlNB?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-78f6b01095105a009d5b",
-      "title": "GTA 6: Disc-Verzicht führt zu Ausschluss aus GfK-Charts",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T16:19:53+00:00",
-      "sourceName": "GamesWirtschaft.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdHFjSGJNVWNybU4xSHI5cC05c19kMGdyN1ltSjVMZ3RYczhVRldheUlYbjByaTZyelhhdTJQUnpwWk9FR3k0a1VKUUZZS0ZMVU8zRy14V2RUV2wzekZjeENBVjhJX1dWaElQVFluWWxwOG5hUWVmRU1weTBDYXRId2RWRklNZ19acjdGb2g2OU53elU?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-f5794202fd5177098cdf",
-      "title": "GTA 6 macht ganzes Altenheim zu Gamern",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-11T16:06:28+00:00",
-      "sourceName": "BILD",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdDlPby1mQzE1YmRKT01hTU1FS2R3WWRNOGlsb2RXZnQ0bmxNcjg1ajY1Ty1zdHFZWHBfVDl6T0Z6bFZFNENfcWs4WDM3aVR2aDdTalBoSTRyWkg0OGRQalFLS1d2LUpNVUpGczBBVkFLNVdBblBOLWZObEpRN3BTVENETXFCY0ZnLUtyMVZYRzNhUmdscE9UUlQ4QjAzTDJ6MjZUa3oxTQ?oc=5",
       "category": "feed"
     }
   ]

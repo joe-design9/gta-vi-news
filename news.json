@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T00:49:20.199572+00:00",
+  "checkedAt": "2026-12-18T06:48:25.380853+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -48,6 +48,16 @@
       "category": "official",
       "imageUrl": "https://www.vice.com/wp-content/uploads/sites/2/2026/08/Rockstar-Releases-New-GTA-6-Screenshots-of-Vice-City-Jason-and-Lucia.jpg?w=1280",
       "imageCaption": "Offizieller Screenshot: Lucia und Jason vor Vice City"
+    },
+    {
+      "id": "rss-63a90a660a342f8ea462",
+      "title": "GTA 6-Spieler entdeckt, dass Jason in Kapitel 1 offenbar gestalkt wird - und die Community hat direkt eine Idee, von wem",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-18T05:56:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORWE4ZzdDWWNnSENheU51RDZxZlpzMDdPbDR0NmxGVUJrYjVoTVlZQUxwLWdoaFJkYVNBR1M2bXJnekJqS3JGUXBnRE85eVhUT1hmYm5jaTA3ZHh4djJVWUNkNlo3T3Q5X09MeEFnblpPSXp2Y2htYll5MUhxeXc1eGJSYnpIbTVUc2g0M0RHZnJHX2s?oc=5",
+      "category": "feed"
     },
     {
       "id": "rss-b89727ca16acdf183746",
@@ -177,6 +187,16 @@
       "publishedAt": "2026-12-17T14:23:30+00:00",
       "sourceName": "Eurogamer.de",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY1BwbFEzRXFUWTVTNTZweXo0dWI5UThzRFVDSzR4XzJ2VGRlajRpN1haOF9YSmloWUNLa2NiOFM4UW5xLUdLYVFhU0l0OURiQjFJSGQ3U3plMmhHcC0xSWhYQVRPNTE0MTNLeVBqenZwWElJTmJZOUNtcmRpSG1VNS1XMWllUDVQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-baaa6ebf74593af65494",
+      "title": "Japan-Charts: Nur ein PS5-Spiel bleibt - GTA 6 fliegt raus, während ein rätselnder Gentleman dominiert",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-17T14:18:00+00:00",
+      "sourceName": "PLAY3.DE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVmQ2ZFZmSWVURzhtXzVzWlh2dXNUMWhhV3BPQXpXMFhIeTZkdEtRdjJTZ09ZYU9tRkR4ZVFCZEloNEZGd2s2ZllqWlpUYTkwU28wTHNNN1loVDl1S3VCZWZVT1psbGF0NlFnRktfX2k4VlZVcUtTR1BVbTIzendzMm5BRkVWdU1hOS1EcFBha1NnbGNON1hGdmcxc2FGTl94T2xvakRpdUpLYUtVTDVvTHBOZ3V6ZG93alZjNktlOURYY19leUE4VVgzX2Nwdw?oc=5",
       "category": "feed"
     },
     {
@@ -1527,26 +1547,6 @@
       "publishedAt": "2026-12-13T22:37:00+00:00",
       "sourceName": "ComputerBase",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR3FGZHM5NlRCbjdQWGZNemQ2eWRJUVR2WlNQcUxMNzdCX3Bqams0UFBpQ0lMMk9fcVFiVGZocGcwZ29LX0lkU1R6bXkxOG5NeTQzalFPTmFTMTNMbmxraUJGYTd1YVRQRmVFOWJxRkpKcGdnQWwwSGNLWE4xWjRmdlhQR3NIN3YzR1h1NVdodXZVS1NmTVFVM3R4aHh0SUx2c2tEMHFtdWZVMGNQalZwazlmOWo4UUZaQmFHdE5tYjQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-a8918ff2cb3a5f563d8a",
-      "title": "GTA 6 - 13 Quality of Life-Verbesserungen, die sich Fans dringend wünschen",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-13T20:11:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRmI1bWxhcmdFNnZ1SXhJWHY4RWtZX0VrTVhLUTB2WFl4UVlra3V5V3M0b29NUi1vTXNzUEhmcXFNNHVXME5MeVlHTVQzcGRnMkF5N1JQV2VBbGJ0eEUxMUg1a3pEaTlzLTl0dUo3LVdtSU1UcTFKYlgtWVRGYWpaeWdjYnB4ZnJqNURwUmRybGFXV1I0Zzdj?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-1579d46d874fe8fd3c03",
-      "title": "GTA 6 : Selbst der Rockstar-Chef war nach 100 Stunden leicht frustriert",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-13T17:30:00+00:00",
-      "sourceName": "PC Games Hardware",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbmxiZXRyVnFmNFRkNmpuQzRZRHowZmtDb1pBYlhnci1pbjNLcWpFY0ZmUGwxQjV0TldyNHlvSEhjTmlVejg4V2NJNjdRVXdpaExQYmxvTjJLT1psMEtTbUZBY0ZiTjhsUlV5eTUwUXBqMGxnaTNNTlV6Um1sS1BFOER3YnVObmtnTDU5VlZTNS1hcDEtSXI3aWpnSFdHUVgxNndyVVVnOEExZzJNTDBxVlBYMUYwdzBVMUJkY2ZhUTU1d0NpTG5Z?oc=5",
       "category": "feed"
     }
   ]

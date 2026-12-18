@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T06:48:25.380853+00:00",
+  "checkedAt": "2026-12-18T14:07:10.434674+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -48,6 +48,106 @@
       "category": "official",
       "imageUrl": "https://www.vice.com/wp-content/uploads/sites/2/2026/08/Rockstar-Releases-New-GTA-6-Screenshots-of-Vice-City-Jason-and-Lucia.jpg?w=1280",
       "imageCaption": "Offizieller Screenshot: Lucia und Jason vor Vice City"
+    },
+    {
+      "id": "rss-41b22a2d2f49559fabe9",
+      "title": "GTA 6: Ich habe Jason und Lucia fast nie getrennt und erst nach über 60 Stunden gemerkt, was mir entgeht",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-18T13:32:00+00:00",
+      "sourceName": "GameStar",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04QlBwSW83WktObjZGdF9zWldjZk40MElYTklDcmJ0RVRLeUFza3k5Z2U0c2FKdE12UDQtNnJpRFVZZ1p1TU53Z0xDWjB0T1F2RzJFVW1WLThGWHZxWkIteU1SeWNJSWpkd0hGWGVjZWdIS0hiMnc?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-441fbd71218bd4bbaeb3",
+      "title": "GTA 6: Diese seltenen Tiere bringen euch richtig viel Geld – aber ihr müsst sie perfekt erlegen",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-18T13:15:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tSjZNbnVJM0t6QlVCS3BHYW9oYkJIaklhUl9hUDBnSEtXN3liMFBYaTdVZ1hEVzF3T3FBOWFzVEVJRDFqeTVNV3ppb2RyQXp5bnpiM0c1R2N4MlBFaDNQU19XSS0xcHhYVk1zcGZ3VmhNUQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-9318d72f75c741a13494",
+      "title": "Panini bringt heute (sehr teure!) GTA 6-Sammelkarten heraus - mit originalen Motiven aus dem Spiel",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-18T12:50:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fUENQTXlyY3RSNm9TaHJGYkJnbEZGNU9ncklLRHZPYm9SaHZmY19RNU5DLUdBZzVFU0s1ZFdvei1WOVFOZVhXeFFGTWF5dmdlR180QXRMNkJ1cWhYOC1Xc2o0b05RV0U?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-d5082e0ab1a8f3198c22",
+      "title": "Höhlentauchen in GTA 6: Wir entdecken ein mysteriöses Unterwasser-Labyrinth mit haufenweise Schätzen",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-18T12:32:00+00:00",
+      "sourceName": "GameStar",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMk9YeTdJOW9jNENtaTBhazBqRWlKVUQ2enNiUFREa3Q3R1hzSjZyeWpmajVKSUZuckpJbUZxeFdoLVVDQTFMZVc5YU52NVRlTGJLcDUtYUZnRTJieHFZOEFNcWRCWlI5aGhIYVQ2ZVBkQXNmVVFZSGVEeWliRExseVdKUFBUOEJmclotVldBNy1MQURpVkMzcUR5NkdIZEdBbGdsTGlISUIyeXVDWExZYjQ1bzQya2ctX0s4dmhDOVdialE2VHFENlR3enpqZmo3alhYUmY4MGtzb2w1V2c?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-d97a994d1aa45a5dea38",
+      "title": "GTA 6 und Zelda: US-Spielemarkt übertrifft Novemberrekord von 2020",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-18T12:25:17+00:00",
+      "sourceName": "Hardwareluxx",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVW1lMTRnVU43dDhnR0FReU9xX2gwOFNEZFRvckM4ZVJtTWhqVEhHQkc5QWdsNDVVcjl4Ujd3dHN3eHBjVFh5TEh2Z29Td0VyY1ZPQm5NSlZ0RUpqNXZpNDF2eGxlcU1qQ1RmamcwbElBY055N1F0OVNWWnJDYzJQVWhOSGxGUmRLN2RDV3RNeWtKMDJEZGgxOGtBS2pPQkFQeHlyQ3RmV2pNTEJKN2hoekt5Qll4TDQxLS1SRWthc3BUWW5taHRNLWhwSXFzZnlfZmc?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-3fc87690e649fe9bac42",
+      "title": "GTA 6 läuft bereits auf dem PC mit bis zu 50 FPS",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-18T11:00:24+00:00",
+      "sourceName": "Allround-PC",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZjJ6S0dBNzczNl9MNzM5U2R6bEZ2V0J1aldFbE4yaGUzc2cxUnI2SW9uT0ZaZDczYy1QeEFWRldGVGpZMDRuQ29iYlJURVJTeS1MWXNIM1llakhuLUEtNmcxVl84UkRjdUxuUXZJbnlXcnRqSW1TUlZ4N3k3Zy1KNldlZFJwU0lPWU9z?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-4cc6b76a04490482c081",
+      "title": "GTA 6 begeistert hunderttausende Fans mit einem simplen Grafik-Detail, das unheimlich gut umgesetzt ist",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-18T09:41:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSHNPR0luV2pPeEptbHE0WEl1dWFHeU9UcnN3RXZqOE1lalM1cjZKSC1scTN2cnVGLTBQYWwtTFNONjhnZEUwZjh1ZUY4Y2VIWVk2aWFIZ3JVcTI2UC1tcEEwYzdEWmhxcC0zdm5VQ0JDTWpCSGpLVHMzdktGYWVaX0kydHI4MEZoRjloMkoxQ01kcW1ocTRvNFZweUxubnpG?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-82b2929d827aa551d61d",
+      "title": "GTA 6: In Monaten von KI entwickelbar? Epic-COO bleibt bei seiner Aussage und erklärt, warum",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-18T08:20:00+00:00",
+      "sourceName": "PLAY3.DE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUlNGV2JTTWxieEJhckQ4U2tJVlVicUcwZWltTlBpU1MxZU5Hb3JHd2JrZG83aDJRbkJhNkVYREtMWV9wbWlxTm1lNzhsSWVrSWpwZDJmSDdLd3BfdHpJLUVKeUhub3BoMFA0ZXRYXzE4bGR0SzR2cmFPSm1CWm9DWkdWS2p0VV9GZE5Ibm5KdnNobXV4YTJ6V3E1S19CMUJpcmVHQ0hhOVF2Uk8xa3RhRTVFdFNEYy1WdUphcDZjRW8?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-8e0df9970c8d7685dc49",
+      "title": "„GTA 6“ ist der umsatzstärkste Spiele-Launch der US-Geschichte",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-18T07:23:00+00:00",
+      "sourceName": "heise online",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcEhvVGFMSV9jYTU0elp2d2JxWm9jVUVIWlFHS1ljZGxVVGdBYmhGM1hqQnZBNG1SblRaNTBiNWltN09IbVRUenBHOF84TjVIM2RBWmpOWm41RkJiaEl5WlZfT2d3UU1ZY3R1OGZoclV4MVFCd3VyXzA2VEptSEdmLS1nYVg4bDNjWmV5dkptNmxURUFvR0wzZm1QVGtyMXZBcEQ4?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-37c395db24a37073953b",
+      "title": "Take-Two Aktie: GTA VI schiebt den US-Rekord mit an",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-18T06:02:06+00:00",
+      "sourceName": "Finanztrends",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTklRdTJweVBfV0EyMkFvdUVYUDJ1eWlLNC1wTERhY1UwZ18xNGxjQl8yMzFZVF9mSktneEN5U0lhdlAzUmI1ZGFuSEp3bzFiX081N2RaSnh4VzRNajNYUXBvcGRsalYwTnRVTERSYms4Uk4yazMxVGRTYTZwRDNqRVJHS2F3SU0?oc=5",
+      "category": "feed"
     },
     {
       "id": "rss-63a90a660a342f8ea462",
@@ -227,6 +327,16 @@
       "publishedAt": "2026-12-17T12:00:00+00:00",
       "sourceName": "PC Games Hardware",
       "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY0FzdkhxWndZd3BzNnIyX0FKUkNKdmR5cHBsU05Xbk0yeHlHUHEwOWRlVERyWFVyOW5pbENRRlFhMDVKX3BMZEVLQS0yUXhYZF9FaGdIeGN5VGw2UjdCUUJJNS1XQ21Na1d6VVJUdGFNUnlyV1RkdmNUWGZDc0dXNW9QZmNPcDB3Nk9VTU1wV1lyX20wb29PYlJzM0tzd1Fna2o4NE5Ja291NjFF?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-dd44206b04e129ea0a81",
+      "title": "GTA 6: Was wir in 2027 erwarten können",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-17T12:00:00+00:00",
+      "sourceName": "IGN Deutschland",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU01SZ0ptVDU5T0liMHZNM1FxSzU0R0tyRk8zR25SczVSNUZVZjNORFR2cmc4aXJKTHo2RDQ4NjNZY0dUdVM5N2swSnpZOFJKNEpjaUJyWHBwMHlsQnV6NGZ6NDB5bGJ3N2hUVFlGVXNwNVhydVY4VU9aOHc1eC01RVlZQm1MQ0oxdU9R?oc=5",
       "category": "feed"
     },
     {
@@ -1437,116 +1547,6 @@
       "publishedAt": "2026-12-14T08:00:59+00:00",
       "sourceName": "Dr. Windows",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWnZhcFBjaUJMNFE0MGxRNUxQM2VwR2JZcnl4bk5xTTJVWlBUVjhVcll6bGxCNDhCWm8xMHl6LWFjWmZVYncwcmtkRkdLenpMUGY4ZENqcEFxMUxfZEpFbklUZUZ6TWxoNGF4MVJHblV3cGhBUDdxQUVOWkZZbjhITUpScVI1SzJvU2trT3ltWFRhNXNCRWV2RElJUHhGWEljbXM0?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-d6ce866f46c9d529b6a9",
-      "title": "Game Awards: The Weeknd performt Songs aus GTA VI",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-14T08:00:00+00:00",
-      "sourceName": "uDiscover Germany",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSmpXTjE3Q0wwU2hTbk1MM1dQek5RbUxsdElUQ1l5TTBfckxjS2xaVVZsM1U1bzVDNFBSdVJ2Vk5IYzg3bDRqN3h5eGhmM0FUQ0lza2l1OXZIUk1jSHlKemZYOTJqeTJsQUdZVkM4X0VwSF9VV202NEFlUTNVYXBlbnYyX0pJd1U?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-2485257c15e64ff77e3f",
-      "title": "GTA 6: Spielstart sorgt für auffälligen Anstieg bei Krankschreibungen",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-14T07:48:00+00:00",
-      "sourceName": "Spiegel",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY1F4YUlBeWFNWWplcVFldExkUFZYbkI0MmlfVF9rVjYwT05zVWwtTWQ0by02bFpKanM3NVAyRkNFb0MzcjNXTk8tSmVVVkRuXzFPWUx5V0hvMmNPdngwN0hGdDFfbFZDS0NUOHkzblVRcEtDX2VuU29odlV3ZC1yY0tDY2kwREhYaFdxVEZTTFlwWU1HZWJqZG5JM0xjejZ6Z0l6ZlZjM3V0MjlCOGxPZ090X1cxaWpraGd4NnRB?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-fbcca79f083b62a2eff4",
-      "title": "GTA 6: Microsoft sperrt Xbox-Gamer für Freischalten eines Achievements",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-14T07:25:00+00:00",
-      "sourceName": "WinFuture",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRVUkyWnlibXRaY0ZZTTBtZEdZak9ONEJ2STdlVzJ0dVRaTjR1QU1kYTdsdWZNamtnU0tqY0t1VEJOMnJFUjR4TlFyOXhpdw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-4dc85c502668dd85e70b",
-      "title": "Online-Lebensmittelhandel - GTA VI treibt Nachfrage nach Energy Drinks und Snacks an",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-14T05:43:00+00:00",
-      "sourceName": "Lebensmittelpraxis.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNaWVPTVppXzNBQ2xoTDBpejNMQzJwMDVjbTRLV3k1QnFteXB5ZjFpMmdkTUlqNHBRME9JZDdDSVJYZWxmU2RKX0VqWnJnWXBmMlotRElCNlFsOGxUc1hBck81Mlp1TnM4cGV4aG9YT3VtVXFUdlFZWXVJc2lCVFJ6TUQ3Yjg5UzBjc2lMczB3bUJ6bXR4cGR5TU9RZmMtS2x2bVh4ZHRWOXpsLUpicWVPWGg2eHRSaGRNaGZYS1kwWTJwNmhCSDFyOWxsbEZCSGw2LVRIU1BlU2premJBbEl0ZV9raExsZjJ1WVQtVWNwd0pWZkxGcVFMYWFROHA3Q00?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-5170721db0fd219cb733",
-      "title": "Ich hab einem See in GTA 6 den Stöpsel gezogen und dann auf dem Grund einen Schatz gefunden",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-14T05:21:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qRkh2d1NkQjZ2NFFsYkxQOTRTcHhhR1ROaHViOFExVVdvQnNFYlhfRW5vVW9TNUtTTHFZQk5WRzNaQ1VJa3Y0cHZxcnBUajh1dXVfOHBaeTl2blRFdHpBektzNC1GcVlBUC1RUTF1ZGp0NjloVWtkMGRhWUwtQQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-b01d9243a68d9f10caec",
-      "title": "GTA 6 räumt ab: Take-Two-Aktie – was schon eingepreist ist",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-14T04:55:40+00:00",
-      "sourceName": "AktienCheck.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVk9qZTh2WFhYZ3pybHAzZ3Itay1idHVsVm5Qc0NQbTVSU3FpQUpKT05tQmJMUkFIQktMRzdwZndrUzdFc1B4RGZSM2ZJcmJzUk5KZWRLd3ZpU3VxMy1Jd0NYNEFUa0U4OV9qbDI2Y3hXakhSWFZnRGM0TEZEbHJsNEdkdTdIUm02SnlkMktmbUJ4ektjd21TNTBmZw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-dc1f86901a11cea45a30",
-      "title": "Zu den Top-Projekten von Rockstar Games für 2027 gehören GTA 6 Online und zwei Max Payne-Remakes.",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-14T03:15:58+00:00",
-      "sourceName": "GameGPU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTndQaFVkcnptVVRFZHAtSGFFTWl1QlBhR3I0Sk1fdmVJSlJIMU5ld3NweHdnRU5ycnJIbkxfRDVyUEw1cTA0am9fMkdjeGxYT0JHSFFoTmZ6SHJKdkZ4TEY4TVpxNmw1TUJweU1BRDdoZWhDbG5QbUh0ejZ1RDJ3WVpDSk11Y2pHTy1pZjRmRTBPVHoyV3FOTFlCT2dGTEVueDYzVzNlZG5pUS0tNjlMSnFmcm1KN0FRRzRrT3p5SnNJUQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-0b4f1dc11ba89cd6e858",
-      "title": "GTA 6 unter Windows: abgeschlossene Kampagne mit inoffiziellem Xbox-Port auf einem Mittelklasse-Gaming-PC",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-14T02:15:06+00:00",
-      "sourceName": "KarloBag.eu",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUFg3MUI4SGZhZGVldlU2NjBsOW5xSHRxZkpkdENpSmNaeEFCM3VJUDUwMnZaV2JDakZ6S3VZZ0JEWEtWV3dOZlJnVGF0bmdKY2NaUUZSLTJ5U256S1VLeGMwdnZ4TVRsMU14RnZxS0tIbnpka0U3X0NtTUZjX1ZTckw0Mm82cUY2bnYwVkVqMldnX3JrX2Ntb05fUElXXzlUQk1jeEt0OXZ6SEhIMTlWMHFoUXVsLUxydWc?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-13730011909885de6359",
-      "title": "GTA VI: XBOX hat die Accounts einiger Spieler gesperrt … wegen des Erfolgs von Kapitel 2",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-14T00:24:00+00:00",
-      "sourceName": "Instant Gaming News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONGhWUXFTY3VHcy0wLUpiQTFSOHhGVEstUU9HS00yaWZYc0x3OHA5d21vVlVwSXFEMnpyRE5iMTdKS3dRd0xxckFJSFY3bjJUOGI3cW5aTEFXemtXRHRtaDJpamUyQ2xTaVlXSWRtbXl1UU9IQ0RpQkpFU0dURTIzNS0yTDlyVVhMamhiUFdjdFRnTlFNMXhqaFVtY1Jtb2VJLUZxaWdZR2VpT19aQ213Z1VmZFBQSm1ROHlIbWJTMnRwV1hTdWR5c0V2di12czg?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-653486dfaeba02e43bf9",
-      "title": "Rockstar North: Rob Nelson spielte GTA 6 über 100 Stunden",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-13T23:35:00+00:00",
-      "sourceName": "Netz Trends",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VbGEyckRhdF9QaVNRVmcxUk12UVRxUDdQandNMy1kYXlhZW5BSWJRU1pRSTZOZWxkX2JQS0JuTlJwVDZnR0UzZk5Zc0RYR1p6NUJjY0h5NEUzNEJFa05BbmlqWUdnZFZmaGZQQURaNmpfX25XYVBUcTRBOGI?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-ac96d3141a54f34bc052",
-      "title": "GTA 6 unter Windows: Spieler will Kampagne auf Mit­telklasse-PC beendet haben",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-13T22:37:00+00:00",
-      "sourceName": "ComputerBase",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR3FGZHM5NlRCbjdQWGZNemQ2eWRJUVR2WlNQcUxMNzdCX3Bqams0UFBpQ0lMMk9fcVFiVGZocGcwZ29LX0lkU1R6bXkxOG5NeTQzalFPTmFTMTNMbmxraUJGYTd1YVRQRmVFOWJxRkpKcGdnQWwwSGNLWE4xWjRmdlhQR3NIN3YzR1h1NVdodXZVS1NmTVFVM3R4aHh0SUx2c2tEMHFtdWZVMGNQalZwazlmOWo4UUZaQmFHdE5tYjQ?oc=5",
       "category": "feed"
     }
   ]

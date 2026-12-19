@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T19:11:10.140779+00:00",
+  "checkedAt": "2026-12-19T22:22:53.213182+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -48,6 +48,16 @@
       "category": "official",
       "imageUrl": "https://www.vice.com/wp-content/uploads/sites/2/2026/08/Rockstar-Releases-New-GTA-6-Screenshots-of-Vice-City-Jason-and-Lucia.jpg?w=1280",
       "imageCaption": "Offizieller Screenshot: Lucia und Jason vor Vice City"
+    },
+    {
+      "id": "rss-cc04ec2c5b1b049edd14",
+      "title": "Kuriose Verhaftung: Betrunkener dachte, er sei in GTA 6",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-19T20:50:07+00:00",
+      "sourceName": "Frankfurter Rundschau",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZzl1SUNKZGZ3T1h6aGk5RUpfM2p5QkgtaEhwTlItUnBtQ0VVaDVTVzNkQzVOekJ6UUxGbHdzcy1lQ2Nkd2tXY290aTZDcjNjZllWZnRSQzhRUXFOVU8xZGR3Vk8yU3JjQ0RfcFdzNnZ6SzM4ejhhNVJoWld3VjNNYkNtYl9vOWllRU9TQTN2Uk05c0xvd3h4NTU0dw?oc=5",
+      "category": "feed"
     },
     {
       "id": "rss-585d8e67e23a1b3c6311",
@@ -367,6 +377,16 @@
       "publishedAt": "2026-12-18T10:50:00+00:00",
       "sourceName": "IGN Deutschland",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWU9LVUxOaUM5Z3BVdUNMNXZYU0l3ZHc1aDR6Z0phMVVkZFFIcWVHeWVHbmxHWVRvU2pqVFBNTER1elNrSVpMaUstdTdzcmlXbjZtR3BUODIxMURQbkFYWDZVMllQZE5rYUVNV0NoRnNiSWptQlBxWTFnSGxsZFo0XzczZ05RcC1YUWQ0c2RGcDFjcGlycDNGaHEyRlZkclROc3FBUHd6bUFuZTU2WVJzWlNIb2dhVHMtdUxldERJRDB1R205OTlkMlBKZDFnNWNvbWhpMi0tQ3dZaVNqY0tr?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-962277cb89d54ff10983",
+      "title": "7,14 Mrd. Dollar: GTA 6 und Zelda-Remake brechen alle US-Rekorde",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-18T10:15:00+00:00",
+      "sourceName": "WinFuture",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1tTmhWb1lxek9iU0tRQjg0Y2VvRUJ5NTJFVjJrRkpHVnZ4VjlYaTh0MEIxN0JsZmhjZmhIZHR5OURWdUp4TVBrR2M2UE5Mdw?oc=5",
       "category": "feed"
     },
     {
@@ -1527,26 +1547,6 @@
       "publishedAt": "2026-12-14T13:47:00+00:00",
       "sourceName": "GameStar",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNck5UZGEwVWJ0YlNhNXBqRzlXQmpsYXdIX1YzT1FxS0tMaHB2clFPamoyVmlUdXFtOHJpcXhPaHlUTEVzQjRFaFJCa3dzLWlqeVljalRURUhsZ2VGMWdkZDk1NUZrTVVGX2FLYTd0RmszRTEwQzhJV0NweWE4VWRQaWxXQS12WkV1Y2RwOWQ1dS1rbDMtNDBYb1hXWE15bU1yM3Y3azlzWGdfdzZpQ2VLR0d2aWV2ZWM?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-8aa9c4560d1bfb7229ba",
-      "title": "Der Tag, an dem GTA 6 erschien: 30 Prozent mehr junge Männer in Berlin krankgeschrieben",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-14T13:39:19+00:00",
-      "sourceName": "Tagesspiegel",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcFc0bGg3YzBaZFctY09JQWUxdlNkZDduNWF6SW5XbHRBd21HR3VlcHJDNmxuNGFxNENOelViNHFPRUlpS1lqdWp1MG5QQ1FLTDBLTVhwU3VZS3k4azAxSGJQNUszRzNQSDl5bWxNQWVscnBpV0JLWklwRzVlN1hubGx4Z3JwN3dMaDN4QTBpVE5Sc3dKSlhtNXFCVTFxa2VCaktGdjRfYzdGcVFVTngyYThOQWRMa1FDcHhvaUczUl9KMEN2LThsMFpXall5QlU?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-dd6b25bd10925a4718d5",
-      "title": "GTA 6, Minecraft, Skyrim: Eine Google-Maps-Alternative navigiert euch in Videospieloptik",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-14T13:32:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa05WdXFUYXhxcDdNNEtJYnkyNjhMU1BJUDY2SzNRbXhIVTFOWjFtY3VWVjAzQWpNaURmaDViVTJqYkhnUWh3SnQ0eHlRS29ybmRZX09DWWFFanB5UHVleXliejRxalc3N1ZZSmRLYTlyWTN1SHRrOXN6VGFCZzBPT0JaQW9YZzJFaDJXdGpHbkpvLVU?oc=5",
       "category": "feed"
     }
   ]

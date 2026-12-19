@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T14:24:38.545907+00:00",
+  "checkedAt": "2026-12-19T19:11:10.140779+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -48,6 +48,16 @@
       "category": "official",
       "imageUrl": "https://www.vice.com/wp-content/uploads/sites/2/2026/08/Rockstar-Releases-New-GTA-6-Screenshots-of-Vice-City-Jason-and-Lucia.jpg?w=1280",
       "imageCaption": "Offizieller Screenshot: Lucia und Jason vor Vice City"
+    },
+    {
+      "id": "rss-585d8e67e23a1b3c6311",
+      "title": "Trotz GTA 6 schaffen zwei Entwickler einen Verkaufserfolg",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-19T15:15:00+00:00",
+      "sourceName": "PC Games Hardware",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGlUUy1mUHdoTWRqb2RUYld4V1RJd1pPMW8tYjNhbUROVEduZmxRRXl0SHRsbFdtSGlHYkFSTlJvdmROelFIX0hhZTl2amdITVBwZVZ4QlNYVWtIbktUbTc5dG9PODAxN2h1YUxOMUlKNmR2TFgzTHlxSGQ1WGpJbHptX3lEeGRlSHNRVGZ2RG9ubTRZZ193a2R5SHRUUQ?oc=5",
+      "category": "feed"
     },
     {
       "id": "rss-ac5e1bb0474cd949eb82",
@@ -307,6 +317,16 @@
       "publishedAt": "2026-12-18T12:50:00+00:00",
       "sourceName": "GamePro",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fUENQTXlyY3RSNm9TaHJGYkJnbEZGNU9ncklLRHZPYm9SaHZmY19RNU5DLUdBZzVFU0s1ZFdvei1WOVFOZVhXeFFGTWF5dmdlR180QXRMNkJ1cWhYOC1Xc2o0b05RV0U?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-23edc73ff706fe38e9b5",
+      "title": "GTA 6 auf PC: Ports sind riskant – legale Wege im Überblick",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-18T12:32:36+00:00",
+      "sourceName": "BILD",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbnJLUEdzeGM0SkdSYzlZOGt0MHVGQV9kVHpjYVhsSUotakhzcWJzeDNLU2NlMmR0UXJwN2tVdzE5UVpMT3lYNUU2N1RkaFlKMDRkdHdwa3BLeGs3Q0ZvVXBoSWt2T2dRaEgyNXFtRE5wTDI3WlNWdU9nUWNCeUNIRjJFTFVDcVM1MFNVT0EwNlo0TmI1cVFvRHJjRzFaZWt6Uk1CMHBNcUJsdlJkN0YydGxIbFNSZTF4Zkw1QWRzVl9LdHJPblE?oc=5",
       "category": "feed"
     },
     {
@@ -1527,26 +1547,6 @@
       "publishedAt": "2026-12-14T13:32:00+00:00",
       "sourceName": "GameStar",
       "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa05WdXFUYXhxcDdNNEtJYnkyNjhMU1BJUDY2SzNRbXhIVTFOWjFtY3VWVjAzQWpNaURmaDViVTJqYkhnUWh3SnQ0eHlRS29ybmRZX09DWWFFanB5UHVleXliejRxalc3N1ZZSmRLYTlyWTN1SHRrOXN6VGFCZzBPT0JaQW9YZzJFaDJXdGpHbkpvLVU?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-833632965c28d316db9d",
-      "title": "GTA 6 Tallaloko-Rätsel: So knackt ihr den Code und sichert euch das einzigartige Messer aus Gold",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-14T13:25:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbk56a1hZMmYyUzZlNzZZV19XR1QtWXB0dU5Cd1JncnpoSzVuMU1RenNlako4VjZzWjREdGt5WWdsTXBzQXFGdUJicWFDVXRBOU9zQm5UcUtvNzE2WDJMTEVSa2w3eW5vV3BfN3AydXBOZV96VXc3b19maXZuZnM0bkVqZ2dCVlph?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-fd096ad8b88d84a3bb74",
-      "title": "GTA 6: Microsoft-KI sperrt unschuldige Spieler auf Xbox",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-14T13:10:00+00:00",
-      "sourceName": "Teltarif",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT21xWWRZMEg0Wko2S1c2T29JSGQ1Q1lZVzlodXpsUmdCUTMtSF9zU0hxSXFrTksyVndiYmlKQ0xYVzNSd1YxbG5LQXg0OWsxT0h2SVpWdUlvSUxsWHdOc080b04yejNyM3JKTXN2TTgwc3NLSXNsS1NDQWNiVEdhVm9pUTRQUDZVQUxF?oc=5",
       "category": "feed"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T06:40:50.415765+00:00",
+  "checkedAt": "2026-12-20T13:35:23.089772+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -48,6 +48,56 @@
       "category": "official",
       "imageUrl": "https://www.vice.com/wp-content/uploads/sites/2/2026/08/Rockstar-Releases-New-GTA-6-Screenshots-of-Vice-City-Jason-and-Lucia.jpg?w=1280",
       "imageCaption": "Offizieller Screenshot: Lucia und Jason vor Vice City"
+    },
+    {
+      "id": "rss-98f89591cf0017e70428",
+      "title": "„Gewalt, Nacktheit und Drogenkonsum“: Iran verbietet GTA 6",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-20T12:28:54+00:00",
+      "sourceName": "Deutschlandfunk",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQjZlZFItTktjRDQ3dUZpTkRUYVJJNzRyWGVtQnNmaE5KZjl3RjhwWDFCcTc0WnJSTVBvWEN4b3NPNzRUVExYNW5LLWItOEl1RVlwckl5eWdSS2NndFFVMlhpb1FpUXZ0ZDQxMjlKT253MGtSN0I2dDRGbXdiZzBOZE82Y1FGSC13SXFGRF8xVmw0RXVFREFV?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-3f8274d43b6fe530e4e6",
+      "title": "Iran verbietet »GTA 6« – wegen »Gewalt, Nacktheit und Drogenkonsum«",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-20T10:36:00+00:00",
+      "sourceName": "Spiegel",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZUJyYjVYbFNaOXZoeXBzM3V4VHliNVEydkNPNmFYN3BtLW96X1ZlQ2hqNzIyTThWdFZRNXdFVnViRVNRT3J3Y3RJWGEtYlhzRkJtV25zVV92aHEta2NweXhIQmtSV2Q4ZkRVVmdraDNMWTBVLUU0TUtneldBcFhfOVAwNDJYZG9wQWpnNjhvTkwtdXBNdGJmNHg5RnYxMlZpVW02M0FMbGJBeGxZTVBsZzMzY0M2azUxSnh0OWkwZzV0QjRwZWJ5YlhhZTBlLXNDbFhiYWo3ZnlKaDBPbEE?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-03528c9f7474d5cba152",
+      "title": "GTA 6 Kapitel 4 Missables: Unikat-Waffen, Easter Eggs und alles vor Sunset",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-20T10:23:52+00:00",
+      "sourceName": "Pressure Magazine",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZYmh0VlRVOTNGV3ZneWNMdC1Ja19heFp1UldUWWFwa2F0ZzFKR3h0SzBUd1dHVDNWc0tiLVRjWVVlQXIxVVJ3eDdPSnBTZTZHbVowaG5vYTFYTkVzREt6LU1xNXNrTDJUVi1MRk5JSEFqYTVISy1waEJMV3IzSDg?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-9ae8a367808fdc9d39ea",
+      "title": "GTA 6 Kapitel 2 Missables: Was du vor Checking Out im Starlet Motel erledigen musst",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-20T10:23:39+00:00",
+      "sourceName": "Pressure Magazine",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yaFIwNkEzWFQ0R240V0gyLXpOWmFCZ3ljZXNpck93WVRZTGh4bUhfaU1UbDVIeFFZLTFnT2pYYzZELXZEaW1GaGRtSWlaT0FGU1cyaDE5NzRLck5SX2RLeGV5RVR6YXBZbERhMmlaSndnbHQ5QmZyMmhiWkJvLW8?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-073eb66a8efaf0a6762e",
+      "title": "Meistgespielten Spiele 2026: GTA 6 stürmt die Charts, doch für den Thron reicht es nicht - Bericht",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-20T08:00:00+00:00",
+      "sourceName": "PLAY3.DE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQnZpRkE4SzdadWV2WGpEenY1U2xTdXNmeGdXTkJ3bmRUeGNhbHMtdmpKdGxQWHhxWmRQdGxRZlpqQ2pJalY0SzZSX09qNU9KX3E5OUxIMnlVVmRpdnVLVzIxNGFlM19DTmhISEtNQ2lmeHBuRFdSX2p4TmU1SGZwbi00dlJIcnN2TWtxQlNsUXgwWXRjVVVwMl8zbUtpRUEtZDNpb21xN3RTWlJ3ZXVmU1o1S1BFWGFKS2l2MGpYb2ZVRDluVTVBSQ?oc=5",
+      "category": "feed"
     },
     {
       "id": "rss-8f5893260b4471c281cc",
@@ -167,6 +217,16 @@
       "publishedAt": "2026-12-19T05:00:35+00:00",
       "sourceName": "Der Aktionär",
       "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaC16NV9iaHd2ckRfMW5iVVo3ajNDeENYMXd6MXhUNVNJZk1YamVwOEJmUXN2clRsOU5RUzhES0ZCU3BfSzQtZExDVWI0c29IRUs3anlBaVNqR0ktbWI1OUNOcThYdVNMRjdlVmdPOVgweVVyMGtPbmcwNmh0UEV0ckpmTWlKcDkza0hab2xfdTkwR2ZyTEh1RjVLeC1tYmE3ek5Vb3g5SU5FM190czAwbUVRaGxsT1NnNHJsZ3YxT0tYQ0FneFE?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-8f381e24dd26e35a43fd",
+      "title": "GTA 6 auf dem PC: 12 Mods, für die wir glatt noch mal von vorne anfangen würden",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-18T21:00:00+00:00",
+      "sourceName": "PC Games.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6b19BQkxMX1BoSnJadU9hQVFqZ25lbm91TE1pNWFZeTFpd253Z0FzUTNYVzJfSGRfUHNkTk9SNVkyZS0tLUpRNmRudG81bjRiaS1oWVlsaExxaHJDS01lMDlIQllWRThlemtTVTRGbURfQXRhVWVJdUhWTllaSjA?oc=5",
       "category": "feed"
     },
     {
@@ -1487,66 +1547,6 @@
       "publishedAt": "2026-12-14T16:22:35+00:00",
       "sourceName": "Sortir à Paris",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOEs2UEtTeFlmbXhmQlVONXp5b3dmMW9tSDNpc2tNbzJyWXpINDNjdnR3SEtTSV9XU3ZrbFRlUW9EOC1fMHQtN1E3Z3k4NV9ESmlxLWJGakxhQVB3NGxGajQzX2w5U1plNlBtT3JWbjlmOG5fb2FpRWtyQ0MzN2Y1OUFrdktoaXY1WlZkck1HV0V4ZkJ2ZFdsM0hkSUthb2VLREZVTkE5OXQ4WTRRRmpoMlpUbEFwMUtJbVdBV0hmQ3B4MklLVk9PV3lyamFHWWRxT2hVbFAtbU1KdzRZQlQ3S1gyRUxyaGtRT1dQOUNscF9MUQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-925e70a2781bb3e3e8e0",
-      "title": "GTA 6: Ein Achievement ist so vulgär, dass Xbox-Spieler dafür gebannt wurden",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-14T15:30:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeUg4c1B6bWo1SWp3ZWI5YlRSamE2V2ZQa2hGTVpXT24yOFN4SHpRREpQM1c1LTdraTkwTnEwQW1MZU8ydjl6NXRxUHZfbmRQMTlHbS1MX1BScmg3VW9BMElJRndUS0F3V05SU3A5QmM1RG11TjkxZDhhc0RuWmItY01fckZxR0htclZNdkRVd1VPTUhKQ3c?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-9aae6c50b0c102dbb423",
-      "title": "GTA 6 - Kyle töten oder umarmen? Ich habe eine eindeutige Empfehlung für die McKittrick-Questline für euch",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-14T15:01:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVmQ2S2xabzhIMkVWUEUzZ19aRmdEYUV4R1FQN0JwdXVXLWF4Y0lVRHBMNkdQSjRLMnFralpkaTJ4Y3RqS1lXUGdqN1pzTURFNnFPVS05a3d1ZV9ha21tMi03SUJZa2dDd0d2dWNQQlg2NFc0NmRPQXhfUmRhTDJBSmVJWnpLelRITmhQQnFrTmRTNjNqY0dmNXFTNXFDQ3ZLUDdFU0NoNlQyRUIweF9EbjFnbW51bjdoS0xsRVB3VzNlMTNLUlp1bDhIQlk1Z0JkeWJudlFOWGJKN1N1NTJicHdRYm0?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-02fb6e8f9b797448f0b7",
-      "title": "GTA 6 für PC: Nicht angekündigt, aber auf RTX 5060 durchgespielt",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-14T15:00:00+00:00",
-      "sourceName": "PC Games Hardware",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVnRFd0R5cFN6bnNIc20yQU5QR0otZmpjdld0Njc5T1NycVBHdVhXNG5NSHRmM3JZX1U0MlZkUFVtNlpDZGpfOXg5Uzh0cHpDMVFNZUgxOXlHZGRyR0RTM2pFa1BYdlEyM2gxcDFpSkJVSElUWFlTZmdkN0p0bnNQaWxoalc0Ri1Oa0kwMjVEQlpSUEN6Vk56aHhhTERJMjJWbmkyUlFNeTB3cThrckZlemZUS0hYdw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-493e21f82ef52a2200d4",
-      "title": "Take-Two dominiert mit GTA 6 die Game Awards",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-14T14:52:17+00:00",
-      "sourceName": "NTG24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Xd2hRRGh6VDBrZFc3YzFGMVV1Smk5NkhSLWZKdlotSnRkTWQ4STVmSTExbG5iVjZDSTJ6bnJsa3ZWSXlTOGIxOW1UMnp4eFlMNE9JS3pQZGphYTZmMGV3OEE2VkQtazlfNDRHNDJR?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-0223387620870f0c814d",
-      "title": "GTA 6 hat eine Szene nach dem Abspann und die könnte schon einen Singleplayer-DLC anteasen",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-14T14:44:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNnBfNHhOSWpNaVgwandQQjcwOEtoem55cVB3UDZ4T1lMczRTMkNKem4tekpsVG92eW9mOEN6UlVVR3BSSU1OSmtBeW9NenczS05FY2h1WmZEaDNCX2FmRlpPZXRNa0U0b1NjVDR0bkViRVhkTFZKN2JNOC01ckJyc1g4REF1czBlX29DbVpkZkF1WGhPOUtSTjdpYTZUZGJlOW42bFlKLV9TQlN4MEU3a184MmpYa2dldHUtTVE4ajVRWVBwdzdlX0VuSkNTUjdn?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-6cb2ca767009c1ab5287",
-      "title": "Krankmeldung wegen GTA 6: AOK schaut bei jungen Männern ganz genau hin",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-14T14:30:00+00:00",
-      "sourceName": "Giga",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN0c4WElaaU1tcUFJTjN2VU1SazRkSmFUUHFOeWZlNWd4ZC16TzgzRkU0OWYyNmhJeUlXV0twUENSQ2lmNXZYWmpKMVllVjJWRFUwSG55QUIxOHJSZGpJQmI3amEtWkhTTEhmWHo2a2o3LVVWc293cVlvdGN4RGw0VUE3ZUx1WnZsMmNsMjQ4QVBSek1BckFJWlU4MTVmUUU0OFh4cjU2N0VzWTczSFVDeUtwd1NhYTRhMWlLRDNHckg?oc=5",
       "category": "feed"
     }
   ]

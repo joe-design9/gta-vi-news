@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T01:16:44.664873+00:00",
+  "checkedAt": "2026-12-20T06:40:50.415765+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -48,6 +48,26 @@
       "category": "official",
       "imageUrl": "https://www.vice.com/wp-content/uploads/sites/2/2026/08/Rockstar-Releases-New-GTA-6-Screenshots-of-Vice-City-Jason-and-Lucia.jpg?w=1280",
       "imageCaption": "Offizieller Screenshot: Lucia und Jason vor Vice City"
+    },
+    {
+      "id": "rss-8f5893260b4471c281cc",
+      "title": "GTA 6 im Test: Grand Theft Auto zwischen ganz großer Freiheit und Quicktime",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-20T06:30:02+00:00",
+      "sourceName": "Golem.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPM0ZpOUVXQ0FnVE1lUy1nZzZ2bHI5OG0xUnVlM0NkNWJydW5EbERycy1pOC1oaHQwQmdjOW9JNVZVYU9GRWRuN3NBTDl6NWlZSjJUVm83SEY2QU5hT1kxYUlDdmhVMGdzaGgySjJ6SUU0QzN1VVVBMHF5UHJ5bHpfYlNmMWNnMF81dy1fRUhOM0xKU3ZWWXdJLTVUdVIwRTVQMnBlTXlvV2s2ejBJdWVKaWU4NTV0bG1EZEE?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-9baa4ad774d212cb6c6c",
+      "title": "#042 - Von den Game Awards zum Flughafen von GTA 6",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-20T04:04:46+00:00",
+      "sourceName": "Steady",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc05wYkJCaE9ZcHg0aFVqM2VWdmRXRmZNY3ZiME5XUnZFRG1Fb09jbTVBaGxuRGM4YUttZTR2WHFYdHpwdHllaFRtYWNnVDVKMVJMMnJWYmRneXNYYXVTMmU5cVFXUXJqQkRER1VhbmZfS2FyWUE3NXE5dG5kQnc0TjRGMC0?oc=5",
+      "category": "feed"
     },
     {
       "id": "rss-cc04ec2c5b1b049edd14",
@@ -1527,26 +1547,6 @@
       "publishedAt": "2026-12-14T14:30:00+00:00",
       "sourceName": "Giga",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN0c4WElaaU1tcUFJTjN2VU1SazRkSmFUUHFOeWZlNWd4ZC16TzgzRkU0OWYyNmhJeUlXV0twUENSQ2lmNXZYWmpKMVllVjJWRFUwSG55QUIxOHJSZGpJQmI3amEtWkhTTEhmWHo2a2o3LVVWc293cVlvdGN4RGw0VUE3ZUx1WnZsMmNsMjQ4QVBSek1BckFJWlU4MTVmUUU0OFh4cjU2N0VzWTczSFVDeUtwd1NhYTRhMWlLRDNHckg?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-d29c28ae3d7d80134a8b",
-      "title": "Take-Two Interactive Aktie: GTA VI sprengt alle Erwartungen!",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-14T13:49:17+00:00",
-      "sourceName": "AktienCheck.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMFNkWER3ZGJFNUNJNWdOaE9QZHVULUNxeU9vSFYwVWU3LUFDWXJkSGZCY3hMTngwaldHcjZvU3dvTlp2cmdWc25iOGNvNU01by1FOWZkMTBGUUhhX0dGYllScFotNmFMUzhYWThtUXdkc2haVjY5dUVzNEd5ckhUbVZOd1RyMHJrc1duZkxIV1gwMmM?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-e7d20490b04c1c19caa9",
-      "title": "GTA 6: Ihr sucht spontan einen Helikopter? Das ist leichter, als ihr denkt",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-14T13:47:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNck5UZGEwVWJ0YlNhNXBqRzlXQmpsYXdIX1YzT1FxS0tMaHB2clFPamoyVmlUdXFtOHJpcXhPaHlUTEVzQjRFaFJCa3dzLWlqeVljalRURUhsZ2VGMWdkZDk1NUZrTVVGX2FLYTd0RmszRTEwQzhJV0NweWE4VWRQaWxXQS12WkV1Y2RwOWQ1dS1rbDMtNDBYb1hXWE15bU1yM3Y3azlzWGdfdzZpQ2VLR0d2aWV2ZWM?oc=5",
       "category": "feed"
     }
   ]

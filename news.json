@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T02:38:44.463791+00:00",
+  "checkedAt": "2026-12-23T10:31:23.256243+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -48,6 +48,26 @@
       "category": "official",
       "imageUrl": "https://www.vice.com/wp-content/uploads/sites/2/2026/08/Rockstar-Releases-New-GTA-6-Screenshots-of-Vice-City-Jason-and-Lucia.jpg?w=1280",
       "imageCaption": "Offizieller Screenshot: Lucia und Jason vor Vice City"
+    },
+    {
+      "id": "rss-710bfc9e92bff8161b58",
+      "title": "Jahresbericht 2026: GTA 6 beeindruckt mit gigantischen Zahlen und auch der Gesamtmarkt legte zu",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-23T09:21:00+00:00",
+      "sourceName": "PLAY3.DE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNY1B6akVxYlJXcklpTTFNd0hoTGxsNUNZU29KTHNBN0J3UmJOTV90cEJxR2tUazVYQ2trS18ybUxEc2VIZWlVX3dnTk4zOFRYZVlaZnRPZFpwaFQ1cTdMN2JFT1UtUFZWSDVTSGYyMmlqcXVyeVh3TDJVb2l4RGswWVhWOXlJbUludWE0bWJPb0VGTGRjRzB1a0lhbGoxVER1djk3R0dyNmdnaW5BNlRJLUt2ZVdKdURIRHdyX3ptOTBOS1hxLUE?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-9a6e385cc050ee846cde",
+      "title": "Tausende GTA 6-Spieler haben versucht, diese bronzene Tür auf der Map zu öffnen und niemand hat es bisher geschafft",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-23T06:02:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01aDRZOVZKRVZmbW9xd053NUpJWGZTMEt5Z3VURWZlWEFvVFdSQURGSm9tWUtnbXl4akQ0NEZHNmtNTkNHYTRWbTZyWk9DeURjSUV3OU9yZHA1ZVp3U2pVcm1QVG1fTzBKUXBSeA?oc=5",
+      "category": "feed"
     },
     {
       "id": "rss-fadb332e3891eab2e952",
@@ -560,6 +580,16 @@
       "category": "feed"
     },
     {
+      "id": "rss-a386c64cf741e5b37c98",
+      "title": "(Update) GTA VI: Ein Dataminer soll mehrere Infos zum Online-Modus entdeckt haben",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-21T04:45:00+00:00",
+      "sourceName": "Instant Gaming News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRzFxQngxNVNPNnVKYkV4NXd2OThoN0ljbzFUaVNJWXFTd2tZc0s3bXlBLWJGRUY5c3JGeGY2Y2I4NHZfNHRPZDRVNkVNcU43RThmVng4U1ZHWU1xUXRja3ZRMDZGb2pyeUN1QVE2N1ZJaE4zTmZ1a25BZkRjbmZfWHRyUmk2SnJFd1Q4bHdUVWk0Zjc1dzVoTmJkNHlPb2ZZVzctWDlWTEZfeVZkSzJoV2RDYnpwUXJkdk0yeVNLZmhZVXZ5OWc?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-138a0fa543173ba2dd4d",
       "title": "Tausende GTA 6-Fans jagen gerade aus einem bestimmten Grund eine Figur im Spiel - jetzt reagiert ihre Schauspielerin darauf",
       "summary": "",
@@ -567,6 +597,16 @@
       "publishedAt": "2026-12-21T03:45:00+00:00",
       "sourceName": "GamePro",
       "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVE5ISEk2ZGV2Zk9GZDdSNlg2RmUtTXV3ai1ZVU9weGxKU2t5ZnZzVFNPS08zbVZUVGhJSXBSTnhveF8ybFNoT0c2cEt1TGRIME1sOE9FSzBqYWxNTHYtOFJzRm5XYVN2WEtTRFQ3QmxOMmJqUXBqSHF1cmFDTjlyR3FkSFpzcmRORXVEejNaZWxXUQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-b563e3ec011c634b5a43",
+      "title": "GTA 6 PC Port: Take-Two geht gegen Whiplash-Devs vor",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-21T02:44:44+00:00",
+      "sourceName": "destroy all fanboys!",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRzRGT1NMVVJmM05XbHJlUHpBbkFYQ01OdXJqVjdBR3c2T2lhWFNsaHR5U0l4a3ZmQ3phTUc3YjIwQWx1QlRxRzlkNGFxbXloMC1oVzU0ejVXdnI4dnFTbHUtMmtYOEVkbkhpY3J2QUVNRWk2RmpIc0VvU1ZNbTZVZ1dvdEhfTGR5Q1RzWXBuNlRXLWgtaVBEX2R0dw?oc=5",
       "category": "feed"
     },
     {
@@ -1507,46 +1547,6 @@
       "publishedAt": "2026-12-17T03:41:00+00:00",
       "sourceName": "GamePro",
       "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZWp1OTNyMm9FcU9XdmhLTHVlTGtFRE1iRWphYXVtT0FSQ3NjTVpxTnRjaVhOT0RHOGtRbFpJUGZKeEhwZlhCbUg1cVVod0pRZmJySFBHTTBLZjZ1NWZRRUJEbGpMbDhxU3hScDJoa0tqS1ZldDlIMzdfWGxEUFUxMWh6Z2dLODJpWlhUcTRNYS1lclRsOFJZ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-e54dc7c61cdd642d1ba7",
-      "title": "GTA VI: Ein Spieler hat das Spiel in weniger als 22 Stunden durchgespielt",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-17T02:50:00+00:00",
-      "sourceName": "Instant Gaming News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVWRXeTJVWTBZVGpoMzRxc1VzUktDWUZHUnJYUkJjSjhZNUl5TlFnTm5wQTExWFM5MlVIdG9YcWlLTXFnMVU0R3owN3FCQmJ6NFEwUTM1VDNzaTl0dzhvOW10UzhwY2x0RnhkQ0Vqc1ByWk1JZFdiX1hpMWgzeFBGNEplaWNIa0hGX0Q1YWw0bnF4ZE1lOURGZkVGS19RU2l6MTBuRGJpbV9XZUNxUE5pR2Nid2g2emNnWmpILVRB?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-0dc6a93f891b8d3e53de",
-      "title": "In GTA 6 könnt ihr versteckte Romance-Szenen freischalten: So lasst ihr es zwischen Jason und Lucia knistern",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-16T19:22:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVEhtbDZjczI2XzV5R3VsaGFNRGF5Y3RLSFQyY1VfV0dVSV8ycFM0TFVuTHVyMDlWS01KQkFQN3YzOFcwTFhYNDFobUctQmRKcHA1Si1RLVlra3VkX0RtQU9uZGZaUkZkcFp0ckp0N3g2azNHSHlwV3pMcnphVVI4YVlrWmdMdi0xckNEelMyQ0duS3VUbDdsUHg3c1NtT3FzZHc?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-f8489bbcf23e722d1b05",
-      "title": "GTA 6: Mehr Leistung, mehr Probleme? Was die Entwicklung für PS5 & Co. so knifflig machte",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-16T18:40:00+00:00",
-      "sourceName": "PLAY3.DE",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSVMzdjBOMzZRclFsSFpkSE5TV3Y1bjcyb2ZyRC1xekttdHJ2V1J6TFNLR18xX3Jsd2VGRzhZSG5UemhlVEFURFlCR3hlZlJVeDNUMnlrYWV5SGt4ZXFvbEVSdFRvdXd6WlJYX0xPRTh0UXZHWVdrcjJXWXl6Tkh0eF9CTUlXd2ZkUmptNU85RW9OMHN2WWZnbGllTENjMER1MFdoMXlSRjlUei1fNE1sdUY5Smh4NjFT?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-254dc80bfd36fcdc8c9e",
-      "title": "In GTA 6 habe ich eine ganze Auto-Flotte, aber ich schnapp mir trotzdem lieber Drahtesel!",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-16T17:36:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wcGladGFlNm1UcllfTWR1N2pQMmNBM3RfU3JCdlBIM21oMElfTVZ0SFRIZ282SXBZZ0dIQlRkaWtsc0ZvQ1JiNmY5OEppRVhYTlludnFqa0ZGVVlHVEdUYVppQ1cxQmhnYkJObFV0ZkprNVJFNjA1WGV3?oc=5",
       "category": "feed"
     }
   ]

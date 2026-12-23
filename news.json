@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T22:13:49.824940+00:00",
+  "checkedAt": "2026-12-23T02:38:44.463791+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -117,6 +117,16 @@
       "publishedAt": "2026-12-22T14:00:00+00:00",
       "sourceName": "GameStar",
       "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOTNuX01mdmhFZmF5ZG4tb085R0xQSF8wd2ZiMHR3VTFINVVhTFpTdnBacWdCdEhJdXQ3OUh6QlBwWkZoMWE0Tmk0ZGFJQjFLZUJaQkw4ZDlHamk1V0gzNklIczVYWjhwSXh0T2t4LXVvSUFTYVRralUtTVhHQlBiTXpCN3FzUQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-cca1402b7e8ab2e99156",
+      "title": "Rockstar Games: Fast 90 Prozent haben GTA 6 noch nicht durchgespielt",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-22T13:51:02+00:00",
+      "sourceName": "Golem.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM0dHRFEyaV9NT2xZSFBVcG9Ib3hrMzNhOFgyaExJUWZJc1BRa3ZnTXUwN29mb1RJc3YxMXlPSGNLcHRfN0lMa0lEREcxOU42SXI3VzVGT3JUQ0xCQVljTVU3REswOU04c0hmb3EzM1BuS2dta2hzWS1hQnRFLURTYmU0cmlLc3cyRzl0bGV2RHJiMlJvLTZzV2hzcWNSYUZoaUc1N2hCMnFVTnhqQV9Z?oc=5",
       "category": "feed"
     },
     {
@@ -247,6 +257,16 @@
       "publishedAt": "2026-12-21T20:15:00+00:00",
       "sourceName": "Eurogamer.de",
       "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pNnBUUW1leXdmT3RiZnJWOEVUZXhQalE3eHh2cG03RVM3bzgyWHR1Um9LQUJzeEtielFnblJEaXR4WGFod1lra0RJSzRuQ2QtLXJiT3J4eExzWVhDd1BzdmVYLXBTb0tLTzEwRVYzRzA0dw?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-b0c0fb3717aa35494135",
+      "title": "GTA 6: Keine Eile - So wenige Spieler haben die Story nach einem Monat durch -",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-21T18:22:00+00:00",
+      "sourceName": "PLAY3.DE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZXd4cDBlT0dGMmRpX2tvUHZheWplc0trN1RVSUNlamsweXNZWkRZSm16RGFzNjRMYlhGVE1YZ1JxQU9zcGR1TTA3eEZWNXJRNnBZZU1BTU1FS3N3ODhkVjktZHp5ZS1QYkEySV9vV1gyUDd4VTNGd3pOQl8xOGNaVXdEWlJRYnZTRWFIamRERlFKZG13X2RJS29PY3F1OTI0YTFaU2IzcUVBZw?oc=5",
       "category": "feed"
     },
     {
@@ -1527,26 +1547,6 @@
       "publishedAt": "2026-12-16T17:36:00+00:00",
       "sourceName": "GamePro",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wcGladGFlNm1UcllfTWR1N2pQMmNBM3RfU3JCdlBIM21oMElfTVZ0SFRIZ282SXBZZ0dIQlRkaWtsc0ZvQ1JiNmY5OEppRVhYTlludnFqa0ZGVVlHVEdUYVppQ1cxQmhnYkJObFV0ZkprNVJFNjA1WGV3?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-42a628d19d2c147c0d8a",
-      "title": "GTA 6: Wird KI solche Spiele bald selbst entwickeln? Epic-CEO Sweeney legt nach und erntet Kritik",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-16T17:11:00+00:00",
-      "sourceName": "PLAY3.DE",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcm9YMDJGVDJ0RGowVzZhS1hmTVZ3eUY0Mm54R2dzd2s5R2JzS2p2b1JtX3dtdG41Sm9STXBvbHFBM0FmY205Rl9BeXFkNExPZV9sVHltWFZlOUZsUWNydE1xcTBvbGdrVmJtTUh4S0cyTDUwVmxGdkE2MTVvOGFTMlVQSDZfcjhOWmFoT19SaUU2aEtIbS04czZqdWlxdGtDeHV5dFVEV3R4WTM3WFZ5aWVTOGM3bE55b1BzQ21WaTFvZ0JjbnFF?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-64eddf42d50017dd2242",
-      "title": "Mark Zuckerbergs Metaverse scheiterte. «GTA VI Online» könnte in die Bresche springen",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-16T16:44:33+00:00",
-      "sourceName": "Watson",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53Q0l1R3FOaWo2am90aUlKV01CSUdqQW1ReWJhZmplS1cxVVZRa2RKeTk4M0VMMUJsMVNTa2lkTTB6enM5TnQ2U0llRXUzR3ZLSElVWVE2bGdNd1RrY1NJSndWME5JeVBTZlNIN2VlNWNjTEV1RnN2aFpxMTh4b00?oc=5",
       "category": "feed"
     }
   ]

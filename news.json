@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T23:18:26.353581+00:00",
+  "checkedAt": "2026-12-24T03:30:31.310586+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -307,6 +307,16 @@
       "publishedAt": "2026-12-22T17:26:49+00:00",
       "sourceName": "Sortir à Paris",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRzNGWHBTdV9pbUpFLW14VU1iVFIxa0FrQnl0X3FWbGw0aHExcHlUU3dzQ1hiNlJlWEJ5elVWWVVESTRKRGttUGppT2syWFlKZW11akpsbzlmVEp1RWpacW1jTDItWkJtOU9IYU1PMVRlRU5hUlNqRkZzN0s3V0FYOG1ZdFE5NEIwRXI1WGRQaEZNQmhxRWlnLWZxTlFfRzBLY1M0RlgwSk9UeXlwbURHX3E5RUJzNFNJNDVGTjNVUlNkZzZpcFpOY1ZjVTZhT08y?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-d1c8dd7a3bc5bcf277c5",
+      "title": "GTA 6 führt die UK-Charts an, GTA 5 steigt um 23 Plätze",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-22T17:07:46+00:00",
+      "sourceName": "PlayCentral",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZRVVvM3dScXVsRFpoZ2NSbW5TaVRScnlCOTJOWGw2MWdjVFQ5OFdxRE51R29lT2VmNmNYQlJWRG5FU2czNGdwWWR5NGNOWXBBcVhQaWh2c3l5Z3dfcVZyYU1nYU90YV9GLTU5TFVhUlV4NnFx?oc=5",
       "category": "feed"
     },
     {
@@ -1537,16 +1547,6 @@
       "publishedAt": "2026-12-17T15:01:00+00:00",
       "sourceName": "Eurogamer.de",
       "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oNHNMWVVlcnpCc2ZuZXBaSTJ0UTMwQ3dsOU83Nk8zODVxWE5MMS1zNGhLMlN6UElqazd6MGRmYndVVEZmNmRmTi1sOElkN2ZrRWdtdFJWSjN6cVV6cDZwYlJjY0tuOE1nWklWaVpxSDN0dGhFdUE?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-ceb0087a9e45b2015693",
-      "title": "Den Canis Crawler in GTA 6 für Moses schnappen – so gelingt der erste Autodiebstahl lautlos",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-17T15:01:00+00:00",
-      "sourceName": "Eurogamer.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVOFJMV2gyRFVmZFJPdUFPRUE3bFl6d3JySHA2NThDX2ZqeTREWER0eTFGVm1SN2c4bmptazc2T2RmNk9XS0xOdkYxeEN2M1h1YmF6aEo0N2lVM0hYNHVzWTZCUVNEUmRDb2c?oc=5",
       "category": "feed"
     }
   ]

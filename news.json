@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T06:34:13.389252+00:00",
+  "checkedAt": "2026-12-25T14:56:22.240443+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -48,6 +48,36 @@
       "category": "official",
       "imageUrl": "https://www.vice.com/wp-content/uploads/sites/2/2026/08/Rockstar-Releases-New-GTA-6-Screenshots-of-Vice-City-Jason-and-Lucia.jpg?w=1280",
       "imageCaption": "Offizieller Screenshot: Lucia und Jason vor Vice City"
+    },
+    {
+      "id": "rss-391fe7c2d434a4d31f84",
+      "title": "Das Weihnachtshaus in GTA 6 und seine versteckten Funde",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-25T13:00:00+00:00",
+      "sourceName": "PC Games Hardware",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZjJfdUlhM29QQWd3ei00S0d3RmxGc1I5TWZRb3VCUGhkREd2UmtnNV9qYnprTkthbE1qMFEwLWRRTHNrWVBhQXNIeVdOdWRreE5HYUJwTUZDVWlKZmtpbnBUcmRYdWJDa2tDREFwM1lsYTZ5Tl9TUFRwWmFFMUpGOU5xSjc2ZFpEX3VIdjJ2a2FOWDRJSmtDZk1JbVdmcXpyVjh6eE80STEtNDJMeWFNOXR4bkgzV2xRZ2NPaVZSRVZzUWtTQ0pTeF9iemNDS3hsU1E?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-a97a2185e38c578686ea",
+      "title": "Schnee in GTA 6? Ihr könnt die Spielwelt zwar in Weiß hüllen, aber das erhoffte Weihnachts-Update ist das nicht",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-25T12:31:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORUlSbWtsaVJDMU5pSERSRDhNbm9YMmRZRlN3d3huQUxBNHJ2endyTUMwRXFBbVJFU20wWHJ4NG5EOS03TUxnaWNrRjVQTHlUREdhYXJHMy1KZEl1bzBSS3k0dFQ2aTdOSGc4VmNWdVp3ekM1b2RZeF81d2RGMnNJNmJUQWxoVi1KZjVDMm5JM2c?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-b98616b6ce395059360d",
+      "title": "GTA 6 auf dem Steam Deck: 45 Fps sind nur die halbe Wahrheit",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-25T06:30:00+00:00",
+      "sourceName": "PC Games Hardware",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaVcwX3o2S280N0hMTWNBY1RoZXladTBSbzE1WF9FWG10TUJTU2gwdzJGbFJ6ZS1wOW4tMjVKVFJmM09XNlpsRWh1UkNsa2RjNGtjN1RIcDNHYWRHYkIxMFJzcTRFMkQ0cDBWZl9RRWFfdVhzRjFTcDN1MkVjTWhuZG1rTVBDcTlzMXRqRlZmY2VFXzE2d1VV?oc=5",
+      "category": "feed"
     },
     {
       "id": "rss-1291b3f89c317c0c49c8",
@@ -400,6 +430,16 @@
       "category": "feed"
     },
     {
+      "id": "rss-5c1623d403d9e3ab0495",
+      "title": "Laut Digital Foundry ist GTA VI das grafisch schönste Spiel des Jahres 2026",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-23T05:59:00+00:00",
+      "sourceName": "Instant Gaming News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNWJ5MTRaSlNZeDBXMEdtUDFxUGxGajBlaXFvOWoydjhLeFhlYTJub2NYMXV6QWF3Tml4TUFmQmZLNkVJQ3NUeFpXTURHdzVRaTBDTllOd00waHZUWVBWWW1xVThFa2pjaFhvaGhTUFdrMW5Jc3didjBNeV9zdlZBMFVFZTh2M1dRYjA1R3BieVctOTVsdTl1X1ZXcEhXbi1oZEZXM2dSTFdsRGdQSnE0ZUtxdHZCTzI2TGphWjhiX0VEUThxaXc3cWdpTGJscE1CdmFNSkVFVmpUbzFvdTdhZU40VmNvV3ZvYWtnRllxSjFMZ0k?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-a8d819974f056387560f",
       "title": "GTA VI: Das Spiel läuft auf dem Steam Deck und wird sogar auf einem Schwangerschaftstest angezeigt",
       "summary": "",
@@ -580,6 +620,16 @@
       "category": "feed"
     },
     {
+      "id": "rss-d2b8e26d89eddfdbbe0f",
+      "title": "GTA 6: Wenn ihr in dieser Szene zu lange zögert, trennen sich Jason und Lucia für immer",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-22T09:47:50+00:00",
+      "sourceName": "Eurogamer.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41aURZSjBWMk1oRmVhY0xZYlJIWUQwd0w4anRVaDRtVWpjV3UxY3QtTmtMREtOWm03TU1kcC1rTkZvdXlqZGNVZWxhSVpmZ0toNU9YRnRMSHp2X1FRbFBQWHBiN01Gc0ZDMk04ZlM2SUx6YjdtNURQLU90djNJZw?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-7a887d263d2d9db6e398",
       "title": "GTA 6 stellt euch vor eine schwere Entscheidung – könnt ihr Raul noch retten?",
       "summary": "",
@@ -640,6 +690,16 @@
       "category": "feed"
     },
     {
+      "id": "rss-75f161c4e93aac40de2a",
+      "title": "GTA 6 für PC: Release, Systemanforderungen und der aktuelle Stand",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-21T18:23:33+00:00",
+      "sourceName": "4P.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQXVuUzJhMmpLdlVPV00xaG9XblpISmdlSGl5d1FWRndTU1Zyb3djOTFmSVVyNTVzLWlKOUd4U0ZvMHNPR01SZUg0eEhpWjJRN3NQMTA1Mzh5X3dIRkRFdzJRbnc4RlpTSWhRdUxfRmhvRi1tUWZOTEJnZ1NEdkZZRW1jX201NUFEdXh2V2RtR05fcm10X1lheWt1RXFNLVEyVDBtTQ?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-b0c0fb3717aa35494135",
       "title": "GTA 6: Keine Eile - So wenige Spieler haben die Story nach einem Monat durch -",
       "summary": "",
@@ -687,6 +747,16 @@
       "publishedAt": "2026-12-21T17:21:00+00:00",
       "sourceName": "Netz Trends",
       "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0ySS1EWDlFWHFlNzZGVW1TX1RFcXNKbnVOcDR4U1ROclVhSlhfVzhRNEVlMXRuVTh1TVRSN3NBWmJNcEZ6Y2EzUk9aSElGV0NoNVlUVlVtWl9FR2hVb0VDekdJNUFHcDh0TWhYdzZB?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-5f5266c6128085da4149",
+      "title": "GTA 6 knackt US-Startrekord und führt auf PS5 und Xbox",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-21T16:59:37+00:00",
+      "sourceName": "PlayCentral",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FWERSSUFoU29qd3Fvdm1UVUVjaFFFWjB4cVBGRnJDT01JN2xzT0RhYnBjR2lULUpJaUpUcUJYeURHR1hDdTltMm83SmFXdVVZY1lIYV92YXozZi11cnA2TEVqWTg4ZURZQ3g4OGlnR29WU1Vu?oc=5",
       "category": "feed"
     },
     {
@@ -987,6 +1057,16 @@
       "publishedAt": "2026-12-21T01:14:00+00:00",
       "sourceName": "Instant Gaming News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY1hhSTByZ3pyVnVpOVFpa0VhMWZ0blN1VnZNQlBJdjR0MEVLcnNFeEFwU09aSnNoM3JJcTlJbHdoODFGNE9wWm9XWjJqWW04RDNFOGkzdkVaaWNGNzRTZkJOb2Z0bzBJcVFpeGRobXltSGRsRTdISkgzNDJ5MDRHQjM1TVN6Q1BCR0dHaWVjQk04SDVxUVVKRDFKQUNOSTVnS0ppM3dCRURSdmNFdVdvMlc0bGRocjNXX0t4TA?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-d8167108e8ef813fd13b",
+      "title": "GTA 6 DLC: Drei mögliche Orte für die Map-Erweiterung",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-20T22:48:37+00:00",
+      "sourceName": "destroy all fanboys!",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWmNsV3NfYW5EaU1uQ0FnUy1kNmlEVFlFS3YtbUVfM3NFbFV5cXd5Zl9aRHNfaE1HTmZYV0tWMWV3MVdzYmJqUThGSzB3QnZSOEFuQUJud0hJYkdWNnYyUF8wNGk3a2ZMUDNsMWZ3b1hZTkk5ZmNpRnM0bEdBY1RRTFdFWHY0alE?oc=5",
       "category": "feed"
     },
     {
@@ -1467,86 +1547,6 @@
       "publishedAt": "2026-12-18T13:15:00+00:00",
       "sourceName": "GamePro",
       "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tSjZNbnVJM0t6QlVCS3BHYW9oYkJIaklhUl9hUDBnSEtXN3liMFBYaTdVZ1hEVzF3T3FBOWFzVEVJRDFqeTVNV3ppb2RyQXp5bnpiM0c1R2N4MlBFaDNQU19XSS0xcHhYVk1zcGZ3VmhNUQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-9318d72f75c741a13494",
-      "title": "Panini bringt heute (sehr teure!) GTA 6-Sammelkarten heraus - mit originalen Motiven aus dem Spiel",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-18T12:50:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fUENQTXlyY3RSNm9TaHJGYkJnbEZGNU9ncklLRHZPYm9SaHZmY19RNU5DLUdBZzVFU0s1ZFdvei1WOVFOZVhXeFFGTWF5dmdlR180QXRMNkJ1cWhYOC1Xc2o0b05RV0U?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-23edc73ff706fe38e9b5",
-      "title": "GTA 6 auf PC: Ports sind riskant – legale Wege im Überblick",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-18T12:32:36+00:00",
-      "sourceName": "BILD",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbnJLUEdzeGM0SkdSYzlZOGt0MHVGQV9kVHpjYVhsSUotakhzcWJzeDNLU2NlMmR0UXJwN2tVdzE5UVpMT3lYNUU2N1RkaFlKMDRkdHdwa3BLeGs3Q0ZvVXBoSWt2T2dRaEgyNXFtRE5wTDI3WlNWdU9nUWNCeUNIRjJFTFVDcVM1MFNVT0EwNlo0TmI1cVFvRHJjRzFaZWt6Uk1CMHBNcUJsdlJkN0YydGxIbFNSZTF4Zkw1QWRzVl9LdHJPblE?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-d5082e0ab1a8f3198c22",
-      "title": "Höhlentauchen in GTA 6: Wir entdecken ein mysteriöses Unterwasser-Labyrinth mit haufenweise Schätzen",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-18T12:32:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMk9YeTdJOW9jNENtaTBhazBqRWlKVUQ2enNiUFREa3Q3R1hzSjZyeWpmajVKSUZuckpJbUZxeFdoLVVDQTFMZVc5YU52NVRlTGJLcDUtYUZnRTJieHFZOEFNcWRCWlI5aGhIYVQ2ZVBkQXNmVVFZSGVEeWliRExseVdKUFBUOEJmclotVldBNy1MQURpVkMzcUR5NkdIZEdBbGdsTGlISUIyeXVDWExZYjQ1bzQya2ctX0s4dmhDOVdialE2VHFENlR3enpqZmo3alhYUmY4MGtzb2w1V2c?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-d97a994d1aa45a5dea38",
-      "title": "GTA 6 und Zelda: US-Spielemarkt übertrifft Novemberrekord von 2020",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-18T12:25:17+00:00",
-      "sourceName": "Hardwareluxx",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVW1lMTRnVU43dDhnR0FReU9xX2gwOFNEZFRvckM4ZVJtTWhqVEhHQkc5QWdsNDVVcjl4Ujd3dHN3eHBjVFh5TEh2Z29Td0VyY1ZPQm5NSlZ0RUpqNXZpNDF2eGxlcU1qQ1RmamcwbElBY055N1F0OVNWWnJDYzJQVWhOSGxGUmRLN2RDV3RNeWtKMDJEZGgxOGtBS2pPQkFQeHlyQ3RmV2pNTEJKN2hoekt5Qll4TDQxLS1SRWthc3BUWW5taHRNLWhwSXFzZnlfZmc?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-3fc87690e649fe9bac42",
-      "title": "GTA 6 läuft bereits auf dem PC mit bis zu 50 FPS",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-18T11:00:24+00:00",
-      "sourceName": "Allround-PC",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZjJ6S0dBNzczNl9MNzM5U2R6bEZ2V0J1aldFbE4yaGUzc2cxUnI2SW9uT0ZaZDczYy1QeEFWRldGVGpZMDRuQ29iYlJURVJTeS1MWXNIM1llakhuLUEtNmcxVl84UkRjdUxuUXZJbnlXcnRqSW1TUlZ4N3k3Zy1KNldlZFJwU0lPWU9z?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-d5ff47792fa49fdf20f0",
-      "title": "GTA 6-Exploit: So registriert ihr dauerhaft einen Panzer oder andere beschränkte Fahrzeuge eurer Wahl",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-18T10:50:00+00:00",
-      "sourceName": "IGN Deutschland",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWU9LVUxOaUM5Z3BVdUNMNXZYU0l3ZHc1aDR6Z0phMVVkZFFIcWVHeWVHbmxHWVRvU2pqVFBNTER1elNrSVpMaUstdTdzcmlXbjZtR3BUODIxMURQbkFYWDZVMllQZE5rYUVNV0NoRnNiSWptQlBxWTFnSGxsZFo0XzczZ05RcC1YUWQ0c2RGcDFjcGlycDNGaHEyRlZkclROc3FBUHd6bUFuZTU2WVJzWlNIb2dhVHMtdUxldERJRDB1R205OTlkMlBKZDFnNWNvbWhpMi0tQ3dZaVNqY0tr?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-962277cb89d54ff10983",
-      "title": "7,14 Mrd. Dollar: GTA 6 und Zelda-Remake brechen alle US-Rekorde",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-18T10:15:00+00:00",
-      "sourceName": "WinFuture",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1tTmhWb1lxek9iU0tRQjg0Y2VvRUJ5NTJFVjJrRkpHVnZ4VjlYaTh0MEIxN0JsZmhjZmhIZHR5OURWdUp4TVBrR2M2UE5Mdw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-4cc6b76a04490482c081",
-      "title": "GTA 6 begeistert hunderttausende Fans mit einem simplen Grafik-Detail, das unheimlich gut umgesetzt ist",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-18T09:41:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSHNPR0luV2pPeEptbHE0WEl1dWFHeU9UcnN3RXZqOE1lalM1cjZKSC1scTN2cnVGLTBQYWwtTFNONjhnZEUwZjh1ZUY4Y2VIWVk2aWFIZ3JVcTI2UC1tcEEwYzdEWmhxcC0zdm5VQ0JDTWpCSGpLVHMzdktGYWVaX0kydHI4MEZoRjloMkoxQ01kcW1ocTRvNFZweUxubnpG?oc=5",
       "category": "feed"
     }
   ]

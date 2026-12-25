@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T14:56:22.240443+00:00",
+  "checkedAt": "2026-12-25T20:42:24.760110+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -48,6 +48,26 @@
       "category": "official",
       "imageUrl": "https://www.vice.com/wp-content/uploads/sites/2/2026/08/Rockstar-Releases-New-GTA-6-Screenshots-of-Vice-City-Jason-and-Lucia.jpg?w=1280",
       "imageCaption": "Offizieller Screenshot: Lucia und Jason vor Vice City"
+    },
+    {
+      "id": "rss-95b1c78179b486171084",
+      "title": "GTA 6: Ich habe erst nach über 100 Stunden erfahren, dass man sich eine Kamera holen kann - die ist aber nur zum Tiere beobachten gut",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-25T18:02:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54RjkzTUJHZF91QkJER0ZvMjgwOHl2T1BOZ044S0JJeG5yX0J1NDliNjcxV1IwLVY4b0JHc1hYLUlsel9ZZnlsVHN1R2ZEZlRLM3lCRFZiUGVRT2dUZ2VLWHM1U0tWUVdPbHJNQXpXNlI?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-20a638c237c96379ba71",
+      "title": "GTA 6 auf dem PC: Mehr Raytracing, aber Radeon bleibt außen vor",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-25T17:00:00+00:00",
+      "sourceName": "PC Games Hardware",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWHZMSGJlWVF0dkxBa0lfcHFWQmo3SWxDT3dpVG1QZGNjVTZ0b09LQlk0QkE1YlJvYmJGclZSeTc4ZFJXOS1KM25qUjFnV2VYME5aamZtMmFlTENaMy05cE05LXNQZGRzZEMyeHpmUFR3Y05aOGZtREtFQlBOXzBSd1ZZOHBYNGZwT003YjNkNUtic2hWYUhCZ3pwaEhHQ0VjdUE?oc=5",
+      "category": "feed"
     },
     {
       "id": "rss-391fe7c2d434a4d31f84",
@@ -960,6 +980,16 @@
       "category": "feed"
     },
     {
+      "id": "rss-da4721017dc3d30de6dd",
+      "title": "GTA 6: Beim Flughafenüberfall könnt ihr eine einzigartige Waffe verpassen",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-21T08:45:50+00:00",
+      "sourceName": "Eurogamer.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaVhkWG1qMWFlbGMxeGhTbU42QUtJQkpjNTVEYmdoOWZCQ1ljMlNHS3l6R1pRWE5XTWVpWl9GQWhkMG5GVHZ3N0JqUnl4c2puM2JGSlVpYTcxWHlqanhocy0xUjc2MzNEMkVqcmdKREs4aFVqUHJJQzMwY2hPU1ZLek4tTDVHV0k?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-abbe1791eac4d1a82fd5",
       "title": "GTA 6 Online: Leak deutet auf Crossplay, Koop-Missionen und zahlreiche neue Features hin",
       "summary": "",
@@ -1517,36 +1547,6 @@
       "publishedAt": "2026-12-18T14:00:00+00:00",
       "sourceName": "GameStar",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSjJ5eHBvQ3lLWWU5MWE5UDJQVmdHQ28wM2N2STY3emNCMTNlYUp3QnozbHVfb0JKMEZOUTl1Y3daQXdLMUZpNm9YY2JIakpGSXo1TWM0X194cUdFWk0zZmhMN1VOWFNyakFvTDNMaHdzTThnZUF5bUcwNUZkRy11ZGx3?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-77bfbd12dd7044b07b7c",
-      "title": "„Mehr Verkäufe auf Disc“: Gothic Remake nimmt GTA 6 aufs Korn und feiert die erste Million",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-18T14:00:00+00:00",
-      "sourceName": "PC Games Hardware",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSVY3SEZrTjVLejRzNldDMTVaTTRETlViZ0N6UlRVU0lDYUM0aDVYbWVZSkhodWZOTW56MTlEQ1RPVFBwMmZFcy1pVENFdkFCMUNtcVlwQjFNbk1oWnJFS2l2dFVDejJ0SUg3MHJ6RTBoSlJUOWhVUkszOHZpVy1ZSDNRR3V6SXZoMFYtUlE3eUNXNVk?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-41b22a2d2f49559fabe9",
-      "title": "GTA 6: Ich habe Jason und Lucia fast nie getrennt und erst nach über 60 Stunden gemerkt, was mir entgeht",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-18T13:32:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04QlBwSW83WktObjZGdF9zWldjZk40MElYTklDcmJ0RVRLeUFza3k5Z2U0c2FKdE12UDQtNnJpRFVZZ1p1TU53Z0xDWjB0T1F2RzJFVW1WLThGWHZxWkIteU1SeWNJSWpkd0hGWGVjZWdIS0hiMnc?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-441fbd71218bd4bbaeb3",
-      "title": "GTA 6: Diese seltenen Tiere bringen euch richtig viel Geld – aber ihr müsst sie perfekt erlegen",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-18T13:15:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tSjZNbnVJM0t6QlVCS3BHYW9oYkJIaklhUl9hUDBnSEtXN3liMFBYaTdVZ1hEVzF3T3FBOWFzVEVJRDFqeTVNV3ppb2RyQXp5bnpiM0c1R2N4MlBFaDNQU19XSS0xcHhYVk1zcGZ3VmhNUQ?oc=5",
       "category": "feed"
     }
   ]

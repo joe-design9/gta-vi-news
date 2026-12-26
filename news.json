@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T08:50:02.868937+00:00",
+  "checkedAt": "2026-12-26T15:47:02.941850+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -48,6 +48,76 @@
       "category": "official",
       "imageUrl": "https://www.vice.com/wp-content/uploads/sites/2/2026/08/Rockstar-Releases-New-GTA-6-Screenshots-of-Vice-City-Jason-and-Lucia.jpg?w=1280",
       "imageCaption": "Offizieller Screenshot: Lucia und Jason vor Vice City"
+    },
+    {
+      "id": "rss-0e285ae27f0429106fe4",
+      "title": "Take-Two meldet SixM als Marke an - Hinweis auf GTA VI Plattform",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-26T12:06:55+00:00",
+      "sourceName": "PlayCentral",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpV3V0R3NuQWJnWVpxdDJRTHc2eTRLaDVCRU1hV3lrNng1cEo3SC0xNzFNSFFEUGR4T00yWWdpTVZnTWJFYndObnRfRVpqU1kzelB6OXlTS1hlWnp2SnIyeXNPcDdLYmtnR3ctd2hQVEV3QjhTUXBCTTBn?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-7362afe2d9f30467ef92",
+      "title": "GTA 6 - Hilfe, ich kann nicht aufhören, mit dieser versteckten Tastenkombi für Chaos zu sorgen!",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-26T11:45:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSlpUOXJocVEwRk8wUmMtMDFUMFJTTVpqS00xUEhHVWpJODZnUGU1UnJCQm03UmswbWNNek5TWV9qYXlSMmVEQUhEUVhEQ2hTSUZPRGF5eFp1c09QVXh1NFhSMlQ5a0FKQVhpcUFmbFFURlgzU1o5YXlfNmRmVm9BRGxJdWgwZnBRTFE?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-42caf836bb7e67b08ff4",
+      "title": "GTA 6 – Wer diese Zwischensequenz in Kapitel 5 überspringt, verpasst ein legendäres Wiedersehen",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-26T11:33:00+00:00",
+      "sourceName": "Eurogamer.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yX0FGRnhRaXQ0bTVMR29McjZadmpOLXRhTDk5MzQwZmNYdkZVSnQ2cXQwN3BkcWZWYzRLNENyYVR1QW5DdUhTQzBnZWFMMUJLZVBPMEoxWVFXRGJyNmNOR3h2SDJ1VDIzbnJROW0zQ1NyRVA2emYw?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-e3d8edf8de405d9f5b2d",
+      "title": "GTA 6: Wenn ihr Mattia in VC Baby nicht helft, greift er zu ausgesprochen drastischen Mitteln",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-26T11:32:00+00:00",
+      "sourceName": "Eurogamer.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wcVZMb2x3bmJWbHVRN3h0Q1hTaDZ0Zlo0VlI3ZjZNU08yXzRYRXVENlBJUUktbUZfWmtRZmgyclVPcFF3TXB1eFUzWEhuYy10ajcyaWNELW94eFBzb3RCTm1BSmxHMFB1cTYzVC1qbXJtVEVG?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-1abf0bfc113e04326c7f",
+      "title": "GTA 6 zwingt euch womöglich, auf einen Hund zu schießen – so verhindert ihr es",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-26T11:31:20+00:00",
+      "sourceName": "Eurogamer.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN2Q0V2tOUXBKRk9Cc3dZSmJXOVdhQjgzTV9mWGQ1YWVGbm9XTW5sLXlfaGc3M1ZiaHBISVdidU5tVGdkSFYxaXBMcXRRRFlCNWVLdGo5VkNiQVZrT3ZGT2pPVkY4NjZfSm1OdWV0aEt3WGFOUUV3dmo0WVJ4ZkpUNjlmREdmU3UwSU85LQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-b6333c7005295f39860b",
+      "title": "Die schlimmste Mission in GTA 6: Ich würde lieber jedes Drohnenrennen spielen, als mich nochmal auf diesen Stuhl zu setzen",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-26T11:23:00+00:00",
+      "sourceName": "GameStar",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPOWM1YUR2ZTlsOVB0MVU0YmVLVEE1dlhmcGpQd05iV09EZmswcVlHeGd3dXdkSFNueHc5OUJ4MzZCTklfVFFlamRJX001Qnk2a0ZOWlBCdVBmT1N3X0ZQa3g4X1pUMzZTSGlOTGRyZXlWaTVsT1BCbG1VR2pSX0E2VE9ER1o5T3RFc1Rfcm1FUXRmbWVfSVVpMFJzam42amFGazNmNWhzZTNoaklGZXZSdGxrOVRjS0tqUmV6VjRkWHFtZW1CdkJra0NsTGVndnpUNXMwV0pWTEhrTUZXRUIyaHhYQ0plUF8teHpxUTNWQnVfRjhIZzFCajVn?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-130f88e4e8f516f5b8dd",
+      "title": "Rockstar Games: SixM könnte GTA 6 um Multiplayer-Server und Mods erweitern",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-26T10:31:02+00:00",
+      "sourceName": "Golem.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTG1hN0FSY0RFdm1UQXJKNkJLMEwtLUk4eS1QNGdwSG8yUVN5bmJGcUdQRFQzWGxVWTVSYTBjMjVlVDZ6VERUei1sY3U5TTJaVDE3dFVJQnN3QkFJc0p0dWxmdUR6Tjg3NlE4cDFYNkZpbWFGMExlSHNhVHgwZXdVTmFGbldUaHVxLVB3QnhvOGJEZEk1RE54Rmxza1NtMHpURGxOSDBjNEZxbDYzVzRnbG9IMkRIUUVF?oc=5",
+      "category": "feed"
     },
     {
       "id": "rss-0b49fe281a885ace4b63",
@@ -107,6 +177,16 @@
       "publishedAt": "2026-12-25T12:31:00+00:00",
       "sourceName": "GamePro",
       "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORUlSbWtsaVJDMU5pSERSRDhNbm9YMmRZRlN3d3huQUxBNHJ2endyTUMwRXFBbVJFU20wWHJ4NG5EOS03TUxnaWNrRjVQTHlUREdhYXJHMy1KZEl1bzBSS3k0dFQ2aTdOSGc4VmNWdVp3ekM1b2RZeF81d2RGMnNJNmJUQWxoVi1KZjVDMm5JM2c?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-3cbd306a1a8eacca6cb6",
+      "title": "GTA 6 – Dataminer entdeckt 357 Fahrzeugnamen in den Spieldateien und darunter sind echte Fanlieblinge",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-25T10:04:24+00:00",
+      "sourceName": "PlayCentral",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9adkN3LXlaVkZ2aEZUMXYzRUxWS1czN0N1bWhNVzFPekJVTVMzaVoxOTdSQjdjX3R5WmR3cGw4X29Tem5GRkktSXdvSms0N1V6X21QenRjNlhhS2tHcXRyaWtzU2FmT1BVOHhXRktUeVpWOXZFWmFMWV9B?oc=5",
       "category": "feed"
     },
     {
@@ -360,6 +440,16 @@
       "category": "feed"
     },
     {
+      "id": "rss-7c328309c322ab4a410d",
+      "title": "GTA 6: So viele Spieler haben Kapitel 3 und die Story geschafft",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-23T12:51:00+00:00",
+      "sourceName": "PlayCentral",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FY2N6NkVzS21IYkZ1SFVhUDkwQnk4Y0NPWmxTMlRBN3ZzR2g4S3dsOC1uLWdmYVRHQWR1bm4wWVVoMkl3UmMycWRiV1cxb0lRVG1ocEtWU2xXc3RfSmNpUElwZVFuWmtnTEhPdDR6NVh0ZzZHZm5jdjNiQQ?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-a4fd56559f5a90d9176b",
       "title": "Lucia aus GTA 6: Welche anderen Rollen kennen wir von Manni L. Perez?",
       "summary": "",
@@ -377,6 +467,16 @@
       "publishedAt": "2026-12-23T12:19:00+00:00",
       "sourceName": "GameStar",
       "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa2FKbUdpdDNPbHZBWXBSQTlNeXlXMFlSQTh1b3FKUGoxeVdlOTE3eG13NWR2YmdYSWdfM0VMaEtPUG1PTHVhdV9TZEFDQTVYXzA0Y0FJX0dDbnYyZXA3d2VidmVHVGdGY212WjNzSzJIdDJVZm94bFY4NnczVTV2eHUyYmpIeGdzbGQ1b2JOT25UTjg?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-88a567408a7408225efb",
+      "title": "GTA 6 - Peter Molyneux lobt Technik und Spielsysteme",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-23T12:01:05+00:00",
+      "sourceName": "PlayCentral",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BQTZXVWVJS2VHVEQ0NURyd1A0S2Y3WEg2QVNGWG5OdWVwa0huaDVLX1BTU0YzUHJLdFEzTGdyM09zOTJUcHlpVmxRVVFJSG5NcU13S285MXI3elo3cmp0TFFwRkMwT3E0YkNoV2t3anlHbVUybmx3?oc=5",
       "category": "feed"
     },
     {
@@ -1447,106 +1547,6 @@
       "publishedAt": "2026-12-18T17:30:00+00:00",
       "sourceName": "GamePro",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQekxKVFA0WHRPZGJ3eEZfcDRGVWlrclBJcEFKU0dYejlFOEJCcVl3M1B6QkdzVHZrOE01XzNoa01pb1lQRlVmQ0lUTmIwWnhoc3FaUkhuVVdXQi1lMVFvLTBNNHdsbFg0ZmgtTEVCVndJSUFhZTN0UGdmcE5PQjctUTN3?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-4e9a5bb01607e07bb03d",
-      "title": "Ich wollte eigentlich GTA 6 spielen, habe dann aber vergessen zu essen und zu trinken - wegen diesem Spiel",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-18T17:00:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONW9DdExHOVpPSTZTeGlhRlNfTjYwUHdDUk96dVFqQk5rTlJLSHU1T3dKaVJmbFVMWG1ZRE1idHBpWWRFYWVuUkFxa1dXWGZ3ek9fQWwzaHNtLWVXTjBFNHg3UHNKTjBEcnBNNzhBWHVqVzZ1dUVRMXBQVXoyQ2N4Z09uQQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-a22c15aaf0993041da40",
-      "title": "GTA 6 zum Anfassen: Eine Kooperation verspricht edle Sammlerfiguren",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-18T16:45:00+00:00",
-      "sourceName": "PC Games.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORy1yM1c0UHhYdXA0ZmtsVVZWZGlZSmRHMlJUckJqM1RicnljcXMybDBoV2FUV2hpeElSWGVZMEFRazMtMnJoRDJmWFBSSEFYc1p3VEhsWkNZY1JSYXNuOWY4ZkEzb0hEUXhWTVUyVmhnN2VTSVh3cElvWGNyUzNzdG5vbGZ2WHRNTUswcl9SemlQb1JoNHR3NzRUSFVUalRSRC02MUlTS3Jjb3M?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-70f0f266321be7a37f0f",
-      "title": "GTA VI: Das Spiel wird erneut verschoben... Sehen Sie sich den neuen Trailer an!",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-18T16:36:00+00:00",
-      "sourceName": "Sortir à Paris",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOWF0NXN1VjEtdnQzQ3JwZDh0VEJZRTRqVkNaa0pma0tuUExiSXZqTTBjSE8tRC1nbjE3QUx0TXpUSDl3VThmSUNkYTEzb2gwMEF5TVp2WFoxYVBwOElyZE9qSFhtQkRGZ01vLXVYYk4zMEZmMzY2SkxZZjFJU2Q2bDRTY2FDczk1RWNQem5wbFNoWVoxeHlQUXJCa09qTy1maXNIdVl1UjJFUHNlczU1SHU1ZUdYbzFReW1wbTZFTkpPMjlFTzBYOVBPWmRjWmg2Nzd4RFhFaWJTdDFfQVFQY0tVT2VSMWhhTDhqdXVaUQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-6ab336e8f67de493e53a",
-      "title": "GTA 6 Polizei Impaler stehlen: So kommt ihr heimlich an das Polizeiauto in Ambrosia",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-18T16:25:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMUdFYzBKUmQ0c1dvaVVyM0FXNk9xR1llYjNhMW53TFhsSTBIenczRFEwWnVobHYxRmxiSkFEUkg3b0lXZjVtcW5uTHRTQWRXRWNVdzIwSjk2aGdOQmh4NklxQkxzbmk4UHRyMzhqaEpoYy1EYUNlVGhLeExINUFUYVBTTDZ4UlBDYVlybDE5NWh5cTA?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-d8894fba8ee8104d55ba",
-      "title": "GTA 6: Macht euch in Kapitel 4 noch keine Mühe, Geld für das beste Ende zu grinden – wartet noch ein bisschen ab",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-18T16:20:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRHdRNm16TE81N0ZYajZ5ZU1ydTdZdkdNVDZmMVJoREd5S05UbXpLMlNxcGZiR1oyanRxMTY3UWgybU5JSWp5NkFzd3gzYUpRWDBNMTZ5UFF4WW1TODBfMkpWUVZHek1aN3JXT082TlVtWHJ3SzZfU0pJNW1lbzRsYVlRanFxcE9LekFRT1R0bkZNWHFxdUVibGIzU2lXOHFXUzJ3?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-c2afc3dae6fc2f55a7b7",
-      "title": "GTA 6: Dieses Auto gibt es nur in der teuren Ultimate Edition – ein Glitch ändert das",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-18T16:01:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWDdKOFFXNGtKYm5XVi1jdkk0aU5faENnRGhDMnRxQ0g4QkVQZE40RzA1TzRYdHdHT0p5UElNQ0o3WkdiUmFvQm9ERmp6RFdyYnl1aUNBOGFkRWZJc3NzYUdpbjFUZ3I5RXotRHZPdW1GQlV2T3M0Z2hkYUs4XzE0elo2Z2NUUHpBU3pSYmc1Q3dUNGh0LUNRV0hMSHk3S1Y0enoxX3JHcVFweVhyQWc?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-47cf2735a25c9379bfc7",
-      "title": "Eine Taiwan-Flagge in GTA 6 sorgt für Ärger – Chinas Streaming-Plattformen greifen durch",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-18T15:46:30+00:00",
-      "sourceName": "Eurogamer.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9INkpJdEQ4SHNiVzFpWUFnXzQ1dnZSVVh6T2oydlBVcXhMN2xtREl1WTFoNHZPd0tSZkNaSjNxSWJTZTczQ1hiODRsOFhJai1YdVVkVUlxU2k0Q3c5NG44OXZpSk8tMFdqQUV6azJXZ18zNWlONG1n?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-bbf801e32e637b39d246",
-      "title": "Bevor Kapitel 5 in GTA 6 endet: Mit diesen 4 Schritten startet ihr perfekt ins Finale und Postgame",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-18T15:13:00+00:00",
-      "sourceName": "Eurogamer.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hU2lWcUZPR1VOX09DNjZ2Z2NfTmdVTkltek41UlNyVjNZaWZCWmpJcWd4SlZzMDFXV29tMzRNZUcxT2Z1b0pPdmZnWk5aTWFTb1ktNzBnanUzbnJsb3FnZw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-90ac439302bfe14aa0e8",
-      "title": "GTA 6: Warum Ferrari, Nike und Co. für Rockstar verzichtbar sind",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-18T15:05:00+00:00",
-      "sourceName": "PC Games.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb2VDN2JROW5zMjZCZEtJM014d2I2OHdnVTZnTEhpdDZwTGNmWGdiWXM5WkFSdUk4ZVF5RUxQY3ZtT3hLM0RSTnhaTGJrS1VmNFFsOGdjdGExNGVEaHlYZGdKbDdnSk1icTNXTlZMRkpsZXpvZWhlc0FYX2VTOU5ENVpBaWVSbzJXTF9KVE0tbjhzR3k5ZDlTNlhsQ1V3MGpUOGc?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-c55559399da836f9a7c4",
-      "title": "GTA VI ohne Konsole spielen: Diese Samsung-Fernseher machen es möglich",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-18T14:56:07+00:00",
-      "sourceName": "IMTEST",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfMUt4VHhBWFo1LUJaOVFvd0V5OFBkS3dxQi1VNkZ6WWxJc2ZxZzhDTFhBNk40aVp1d0tnYzNsdUVIQVFYN1F6Z2ptQmJERmtwSFNkVVZzZ1lvdWM2Tl80SHBVY19kS1hRZkdFNHN5OXdad0RpZXlMenJlbmk?oc=5",
       "category": "feed"
     }
   ]

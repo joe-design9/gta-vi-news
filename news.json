@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T20:13:48.883101+00:00",
+  "checkedAt": "2026-12-26T23:49:08.950707+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -50,6 +50,16 @@
       "imageCaption": "Offizieller Screenshot: Lucia und Jason vor Vice City"
     },
     {
+      "id": "rss-a6c49b190e03db64fe0b",
+      "title": "GTA 6: Warum das Penthouse Jason und Lucia nicht befreit",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-26T20:40:56+00:00",
+      "sourceName": "jeu.video",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XbC1ZM2tTczRyaGk0YnBDUG1DZTdiWXlGcXlxQkNtc0oxNTRYdk5qNGsxdVpmLTZBRlRjTU1EY2RCTlJmQl9ZLVV2TWUyZkU0VnBKZHFlSC1PbjlJZUl3WDZaMlNLUzlqcXZJQ05wTU5BUkxtZGFz?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-a2adcdbb0de2a860a460",
       "title": "GTA 6: SixM-Antrag weckt RP-Hoffnungen für den Multiplayer -",
       "summary": "",
@@ -67,6 +77,16 @@
       "publishedAt": "2026-12-26T16:01:00+00:00",
       "sourceName": "GamePro",
       "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYzlHb3laRkZtVVoyMDNUdnY4MGN4dWZsdDBYTkdrblhnb0dMZVJ6blRUQXAzRG54aS00NUpaazZlbTRHQmdYUVI4XzZTQW5rZjBnNTNhU3gxQm5Wd2x4WHdzYVZtSmw4U2Fid1dTRXpOQTRxQjlHcWRKQ2paUEpES2VkY050UQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-c74ea67025ad63c26ef6",
+      "title": "GTA 6: SixM-Markenanmeldung deutet auf mögliche Multiplayer-Server und Mods hin",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-26T14:37:29+00:00",
+      "sourceName": "TopTechNews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPenVpYTFlV0RxcjkyU1BoNVFBeERIRExVZlgyck5rblJhLUstWlFOVkZVb0ZReV9lMVNCcVJlNW1yT2lVdnF2TUdpeW9Xd1AxT2pINXVrRDh5ZHhfUWRiRF9DLWhlOS14Szk3Mkg2RFdkRGtHRndReGxIdmV1N2VpaUQzaXRHMmViZWhKX2FTbmxLUmdNV3JDUmhMcHo2RFctX1M3aEg4TW85bE5oaFJRWU1kZ3NiRnJfcVE?oc=5",
       "category": "feed"
     },
     {
@@ -1527,26 +1547,6 @@
       "publishedAt": "2026-12-19T05:09:00+00:00",
       "sourceName": "Allround-PC",
       "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdUwxUl9ZUVZVNS1CRmVPTFZ5NU05NzVNbDkwa1ZOMkdBcTFhcnRxZzBUaTE4aC05RGdjdDZmRHRfN2Y5eDhGZEtPeHNWTTV1UW5GeVdSM1hkTlJjVnpVbXV6YmZBQ2loUzdQSjZXUWRJTVJlMmRkclVJbFdQOE5ZeWJxSWc0bmE2SjY1TQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-a36692056995714d040d",
-      "title": "Take-Two-Aktie: GTA 6 bricht alle Rekorde – wo bleibt die Weihnachtsrally?",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-19T05:00:35+00:00",
-      "sourceName": "Der Aktionär",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaC16NV9iaHd2ckRfMW5iVVo3ajNDeENYMXd6MXhUNVNJZk1YamVwOEJmUXN2clRsOU5RUzhES0ZCU3BfSzQtZExDVWI0c29IRUs3anlBaVNqR0ktbWI1OUNOcThYdVNMRjdlVmdPOVgweVVyMGtPbmcwNmh0UEV0ckpmTWlKcDkza0hab2xfdTkwR2ZyTEh1RjVLeC1tYmE3ek5Vb3g5SU5FM190czAwbUVRaGxsT1NnNHJsZ3YxT0tYQ0FneFE?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-8f381e24dd26e35a43fd",
-      "title": "GTA 6 auf dem PC: 12 Mods, für die wir glatt noch mal von vorne anfangen würden",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-18T21:00:00+00:00",
-      "sourceName": "PC Games.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6b19BQkxMX1BoSnJadU9hQVFqZ25lbm91TE1pNWFZeTFpd253Z0FzUTNYVzJfSGRfUHNkTk9SNVkyZS0tLUpRNmRudG81bjRiaS1oWVlsaExxaHJDS01lMDlIQllWRThlemtTVTRGbURfQXRhVWVJdUhWTllaSjA?oc=5",
       "category": "feed"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T01:24:57.393758+00:00",
+  "checkedAt": "2026-12-26T08:50:02.868937+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -48,6 +48,16 @@
       "category": "official",
       "imageUrl": "https://www.vice.com/wp-content/uploads/sites/2/2026/08/Rockstar-Releases-New-GTA-6-Screenshots-of-Vice-City-Jason-and-Lucia.jpg?w=1280",
       "imageCaption": "Offizieller Screenshot: Lucia und Jason vor Vice City"
+    },
+    {
+      "id": "rss-0b49fe281a885ace4b63",
+      "title": "Gerade so in den Top 10: In Japan wird GTA VI von überraschenden Games geschlagen",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-26T06:08:48+00:00",
+      "sourceName": "jpgames.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMXE2V2NBQ3pyTDdFb3hUR0FwcVhIOXA2VGJjb2hQamRZVTc4Z1lHM0R0WkZPZHdoSXh6T3kwS3g0TVplZnZ2QS1mZmxhSEc5ZTBZYThiNThBWndTMEhadnVCZ21yX0RaU0E5UXhQWV9hLVYtVWFFZjhIek43OTNPRTJXTk9pRGtoRXhmRzk3WjdobWZ3aTdfZFBlSHUwRnFQY2ttZ0M4NXNWN3BLWXc?oc=5",
+      "category": "feed"
     },
     {
       "id": "rss-95b1c78179b486171084",
@@ -1537,16 +1547,6 @@
       "publishedAt": "2026-12-18T14:56:07+00:00",
       "sourceName": "IMTEST",
       "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfMUt4VHhBWFo1LUJaOVFvd0V5OFBkS3dxQi1VNkZ6WWxJc2ZxZzhDTFhBNk40aVp1d0tnYzNsdUVIQVFYN1F6Z2ptQmJERmtwSFNkVVZzZ1lvdWM2Tl80SHBVY19kS1hRZkdFNHN5OXdad0RpZXlMenJlbmk?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-3c1101bc00ad2691520f",
-      "title": "Ein Spiel wie GTA 6 in nur vier Monaten entwickeln: Epic-Games-COO legt nach",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-18T14:32:20+00:00",
-      "sourceName": "Eurogamer.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1nV0dUalVvdmJoeTltejZpQzJJUVgwTzJVLWxhNXhaOHVJVDlBcmdJVHRlQlRmeGlUNlJYOGNxZG1kVnJ0cEdWQkd3emppa3NleDdBa0NNWnpxUTVISDFuTG9tUEpXN3RvWTBDX1ktaTNhcVFxNFVBMjVwLWc?oc=5",
       "category": "feed"
     }
   ]

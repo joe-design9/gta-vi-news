@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T18:58:35.688436+00:00",
+  "checkedAt": "2026-12-27T23:00:02.848827+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -57,6 +57,26 @@
       "publishedAt": "2026-12-27T17:33:00+00:00",
       "sourceName": "GameStar",
       "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU196emFfMElMbWFYU2doNnRFaThlYmQ2ZTFPS0ZoVlRmdGxvY2JoLTlVeGF2bE5CdERZQnptRlJyUlNsdTRWUGI4Mk40REZuZF9LR3BubklYVU53dkZ3Z2RLc1l0SnFwOUcxNHhrSFN3SXNTLV9Hbmo5Rk9CSmhOUGRPZURHUnhCMWNGVXNHeTJQMHhaWFZ6Ug?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-1731194253939ade75bb",
+      "title": "GTA 6 - Take Two meldet SixM als Marke für Server und Creator Tools an",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-27T17:12:14+00:00",
+      "sourceName": "PlayCentral",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQmJNQk1WWVhOczIzQjhxNnJPQzVpSjFFY195cDlTLWQwdmVYZHc2bHpTV1RFdWVBNlFKSEdONzJ5T0h3MkI1QnlJYjN4SHNDcDh5ZUpoaDBuVkFKcEF5TE1uYlJ0d1Q3bEc1ck15dTJRVXlwTkVkU2k1Z3k3enQ4dg?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-26fe72ea3bb42a7e0386",
+      "title": "Mein Spiel des Jahres 2026: GTA 6",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-27T17:00:45+00:00",
+      "sourceName": "mobiFlip",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEMEJMcEdxNldYb1FFYkNDUTdFSUtYVy02aTN2czRzeGdob1ZSWlhmOUZybFUxTVVVa0Y0MDBxWkdYdnA1TWE5NDhRazNLMDNJMVhSdGtjQ2pOYmtpREJ2QjhfaE1rSWpj0gFuQVVfeXFMTURUM0tMX2UxTlJhenhPRGdlcFdpVEVHZUJaRFZFNzQtWTVnWk41aGJmZDhlVUp3cDlmdm0wemJPem91N2ViSkpFMkxNQjhkckFQTmx4cWc4WkdFWFVoLWExZ3VwVV9vTERmdW5JS2c?oc=5",
       "category": "feed"
     },
     {
@@ -810,6 +830,16 @@
       "category": "feed"
     },
     {
+      "id": "rss-087b3f36888a807b69fa",
+      "title": "Wir besteigen im Video den höchsten Turm von GTA 6 und finden ein Easter Egg - im wahrsten Sinne des Wortes",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-23T11:43:00+00:00",
+      "sourceName": "GameStar",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZVA2dWFEbjdRV3ZLTm1QUmNfNjZWXzJfdTA3VEVSY3dsLXhZcVczbDBVMDNOcldzdGJTeEhjdWF0QmpiWDFwUGVxU1c1VmF6b1NIMUdCQUZtblBkOF92NGJvemd1aDZVYzhVOFRfZWE1V2lOQTVGMkp3bWl0WUZ0Sm9QaEdPQjJBLWphcVNrWUVEai02NU5MMkdpbzRGbWJmeENIZFdCcGQ3bm82cHU2X2dTSlBHZ29rbjZ4bmVvRGJUQVpRT21WbHI5YTBmVmF0OTJRMWZVUHlQNHBQVmU4VW01UQ?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-ee0690c65edc8295ab1f",
       "title": "GTA 6: Einen solch grausamen (aber auch witzigen) Tod von Jason habt ihr noch nicht gesehen",
       "summary": "",
@@ -1147,6 +1177,16 @@
       "publishedAt": "2026-12-22T05:30:00+00:00",
       "sourceName": "XboxDynasty",
       "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMEh2X1AzOTRheEh3LU13ZjhxeXV1OUJKV0o0MWp1Tm9UQm50aVl6Y0lQUWJtVDlmZHhrS0wxSXFoTnFJOF9mRmY2ZklQTFY4UGRQUi1NZTJxeHNVRmR0b2lwRWc5Sm8ySnp0YlY1ekJRTDlpWmxyVGdjc2taN0xpM21MTXdnTmI5dWptdDRtcWlKR3c?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-0d476ab2611be416bebe",
+      "title": "Remakes, Fortsetzungen, Erweiterungen: Es gibt ein Leben nach GTA 6 – diese Spiele kommen 2027",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-22T05:02:00+00:00",
+      "sourceName": "RP Online",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUzZycGJ4NkVmX2IwUGtCeWtEM1RpZzNQUzZjdHZoNGFKWFEzSmJLQmozS0NudjJsTHl4d2p5aDd6X29EMjVaN1A0NlJnYUxNLWRMeFpyMXo5NTZrZ2RGVTZVX1FrNWVtZlZyb2JtaWhVbkd3SUYwUGxNdFZCLW1rUVNlUmpYVFhiV2V1NVYtbDNPR2hQQ2VSZ1QyRlpaUHJ1b0ZnZ1ZENi1LR3hUZUtn?oc=5",
       "category": "feed"
     },
     {
@@ -1507,46 +1547,6 @@
       "publishedAt": "2026-12-21T05:58:00+00:00",
       "sourceName": "Instant Gaming News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZEc3QVFwMlNuU1lNMll3MzdwR0lkME9CeWgzUXZtaURMcUVDa2ZwM3AwbHl1SS1vYlp5TzR0NlQwc2dSU2djdHQxa2t3MHJEMHR2LVBJZVNOa0hQcElvOFJfTmkwY2Vuc0pQemJTQlVBYUZXNDU5bmtsM0NoT0xnNThzN3Zmd2JXMFZqLTVMZGNmS2ZTRmhyVnJiMmw2ZC00NjhDeW1GOEU2SmN5Qm1RQ0hpUFRscWJKUkNGemNRQzJ1cUJNOWVpd2NFZFlxc0dCSGJVU0doNTNneFFpQWpvdnpiWFRqQXVSWHdLNUdPaGtwcGZJTHc?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-a386c64cf741e5b37c98",
-      "title": "(Update) GTA VI: Ein Dataminer soll mehrere Infos zum Online-Modus entdeckt haben",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-21T04:45:00+00:00",
-      "sourceName": "Instant Gaming News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRzFxQngxNVNPNnVKYkV4NXd2OThoN0ljbzFUaVNJWXFTd2tZc0s3bXlBLWJGRUY5c3JGeGY2Y2I4NHZfNHRPZDRVNkVNcU43RThmVng4U1ZHWU1xUXRja3ZRMDZGb2pyeUN1QVE2N1ZJaE4zTmZ1a25BZkRjbmZfWHRyUmk2SnJFd1Q4bHdUVWk0Zjc1dzVoTmJkNHlPb2ZZVzctWDlWTEZfeVZkSzJoV2RDYnpwUXJkdk0yeVNLZmhZVXZ5OWc?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-138a0fa543173ba2dd4d",
-      "title": "Tausende GTA 6-Fans jagen gerade aus einem bestimmten Grund eine Figur im Spiel - jetzt reagiert ihre Schauspielerin darauf",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-21T03:45:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVE5ISEk2ZGV2Zk9GZDdSNlg2RmUtTXV3ai1ZVU9weGxKU2t5ZnZzVFNPS08zbVZUVGhJSXBSTnhveF8ybFNoT0c2cEt1TGRIME1sOE9FSzBqYWxNTHYtOFJzRm5XYVN2WEtTRFQ3QmxOMmJqUXBqSHF1cmFDTjlyR3FkSFpzcmRORXVEejNaZWxXUQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-b563e3ec011c634b5a43",
-      "title": "GTA 6 PC Port: Take-Two geht gegen Whiplash-Devs vor",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-21T02:44:44+00:00",
-      "sourceName": "destroy all fanboys!",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRzRGT1NMVVJmM05XbHJlUHpBbkFYQ01OdXJqVjdBR3c2T2lhWFNsaHR5U0l4a3ZmQ3phTUc3YjIwQWx1QlRxRzlkNGFxbXloMC1oVzU0ejVXdnI4dnFTbHUtMmtYOEVkbkhpY3J2QUVNRWk2RmpIc0VvU1ZNbTZVZ1dvdEhfTGR5Q1RzWXBuNlRXLWgtaVBEX2R0dw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-d018d7fc7bb925e0f49a",
-      "title": "GTA VI: Ein Dataminer soll mehrere Infos zum Online-Modus entdeckt haben",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-21T01:14:00+00:00",
-      "sourceName": "Instant Gaming News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY1hhSTByZ3pyVnVpOVFpa0VhMWZ0blN1VnZNQlBJdjR0MEVLcnNFeEFwU09aSnNoM3JJcTlJbHdoODFGNE9wWm9XWjJqWW04RDNFOGkzdkVaaWNGNzRTZkJOb2Z0bzBJcVFpeGRobXltSGRsRTdISkgzNDJ5MDRHQjM1TVN6Q1BCR0dHaWVjQk04SDVxUVVKRDFKQUNOSTVnS0ppM3dCRURSdmNFdVdvMlc0bGRocjNXX0t4TA?oc=5",
       "category": "feed"
     }
   ]

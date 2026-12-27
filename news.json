@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T23:49:08.950707+00:00",
+  "checkedAt": "2026-12-27T06:06:45.210574+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -407,6 +407,16 @@
       "publishedAt": "2026-12-23T17:00:00+00:00",
       "sourceName": "GamePro",
       "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR1V3WDFwR1BqVHM0LXRpemxUbmdybXFOdjUyektjampmSXVuVVRyTVJPemNzT3lEcDlYRllhUTZfQWJzMWlKLXJLd3pCMUU5eWp0M1RvSnNfVXY5MlNSNlg4WEtObjNNdDN4YW0weS1sNTQ4b09wN2VPcS1JTk83bVlZUQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-d9383a451da8356ef593",
+      "title": "XBOX-Störung: GTA VI und weitere Spiele-Titel nicht nutzbar",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-23T16:18:57+00:00",
+      "sourceName": "Hardware Journal",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZE1waEo1ZnJETU5DMDFXbGZ0NjBYcU5yVmFCWkJHa1dPTEp3QU9IZVhSSnh6VzFNcGdQOFEzaF9weGNoSU90dW1HZWdKa29QZ2FiT2RabkhWRDNIZGZQOHp2QmJtUlRpM085bnRLbWhXa01DMmRla0M2blJmVTFGb3gwYjV3T0VJNkJ0SEMtSS1xTU1McndfaDVYbXQwN2hndFFhSmlCemwydHdB?oc=5",
       "category": "feed"
     },
     {
@@ -1537,16 +1547,6 @@
       "publishedAt": "2026-12-19T06:08:00+00:00",
       "sourceName": "GamePro",
       "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUEtGU2E5WmFGS0RGOWlCbTdUSFNvR09WdTF6eFRXYmN0LWxXMzh2SnV3MFdCbk9FbkxQU2xkRDZib3lrejVvN0YyVlRWVUQyc1J1NFNGcEo2YklQVk5EbjJfTEI4LWZSSjRxTjlWamhocHR4a3JRMUtpYWIyMjgxM0NLX29SekxET0tmUA?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-e6a37bc7e5f51e0f1a57",
-      "title": "GTA 6: Schauspieler sprechen über möglichen Story-DLC",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-19T05:09:00+00:00",
-      "sourceName": "Allround-PC",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdUwxUl9ZUVZVNS1CRmVPTFZ5NU05NzVNbDkwa1ZOMkdBcTFhcnRxZzBUaTE4aC05RGdjdDZmRHRfN2Y5eDhGZEtPeHNWTTV1UW5GeVdSM1hkTlJjVnpVbXV6YmZBQ2loUzdQSjZXUWRJTVJlMmRkclVJbFdQOE5ZeWJxSWc0bmE2SjY1TQ?oc=5",
       "category": "feed"
     }
   ]

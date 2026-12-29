@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T04:45:52.333249+00:00",
+  "checkedAt": "2026-12-29T13:45:38.480431+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -48,6 +48,156 @@
       "category": "official",
       "imageUrl": "https://www.vice.com/wp-content/uploads/sites/2/2026/08/Rockstar-Releases-New-GTA-6-Screenshots-of-Vice-City-Jason-and-Lucia.jpg?w=1280",
       "imageCaption": "Offizieller Screenshot: Lucia und Jason vor Vice City"
+    },
+    {
+      "id": "rss-998786dc71b776305c37",
+      "title": "Bezahlt für Motion Capture, nicht fürs Gesicht: Schauspieler verklagt Rockstar Games wegen GTA 6",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-29T11:30:50+00:00",
+      "sourceName": "Eurogamer.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXOHRjNXBLWUFMMVVrajJNdnBWVlJXclJsS3FEYThfOXQ1UzdZY2ZsVk52NVVYVTg1ZFVOTG0zY3JwWEhULU8zNjU5T0Z5UnVNSFZIckgzakRhMV8weVdsQnNqUkhPREI3TVE?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-cc5b12c3698a19a4c08e",
+      "title": "Slideshow: Exploring GTA 6 on Foot",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-29T11:06:36+00:00",
+      "sourceName": "IGN Deutschland",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BT2hsSDJjeXVpRFZIYW1uN0xoUnk5NEZ6RFFSSnZEeE56SkJkem9majN6c09zcTdpcEFEcXROZUg3STV4WlNiRVpadGswMFN5VUI3YmNJdTdzamtrbUxkc3hzX0VFR0Z1YlZla3JqelpOVnF2NlBmdg?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-fb7d311d514486d23b07",
+      "title": "GTA 6: Vergesst Banküberfälle – mit zwei Hotdogs verdient ihr jetzt ein Vermögen",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-29T11:00:00+00:00",
+      "sourceName": "PC Games.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZVVFa2QxdWpQYVdzOEdCUUtQckZWVk0yTF8tbXNZanp5VGF2NFpEdmVNOVdrdDVxQ3M4MTd1emlOTk9yTmw2cUlKTWoxMnF2YlpzZ1FlRHFSS2l5dUJ6cFlLRkZ6SmhKUno5SE9MVTNpd0hVTUxnZDdreW1XOEVRdVdOekdTTktvOWhsUlJzanF3X0xGNHJKS091VkNnSU1TdkVwVlpwaw?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-96ae5d6dbd747bd9a880",
+      "title": "GTA 6: Schauspieler klagt wegen angeblicher Nutzung seines Aussehens",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-29T10:48:40+00:00",
+      "sourceName": "BILD",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORkNmbXp1eG9JUk5FbVZfbG1CSFg0RWFjNDVPaTB0UkotMWdCdXVDWndZUEVhV1RBeG13SHZQekpjS2JxekhWQ1hHTXgxSXRzWlIzQkVTaENkaklTX25RTG03Y3R1TzdOOUktU0o0Vi1Jc2IzY1IzY21XNzRkajA1QlppU2dyaWZ4MktnUUU2ZHgxeUFLTi1mdXk2TXBvdGlNTnV0cVdnS01nemFicTBKSVhCcEZmRnU1SFlHWWhycjBQTUlFcVNkZkdsbW96a3dYVlNYdkJScmw?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-cc5e1dcce2e5f2c2f245",
+      "title": "Gewaltszenen im Hospital: Krankenhäuser fordern Zensur in GTA 6",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-29T10:31:00+00:00",
+      "sourceName": "BILD",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMEhmZTdHR3g0UXFEcElaLVN1ZmFIM0x2Z2R3aVBIbjFlZy1xbWRUM1NuQ0xvMGVpUWkyWkJscjFVT1V3N0lCczlPZXJ4NEU2NlhVX2lKMWNvYS1TbEpqWEMyRGhfNlZfOVJrOUthaVZ3SGFBemxRQkdZLVMxT3JfeThFaXZnLVo5ZWdWMGVEOEk5VGdSaUh1QTJSSFA1NWxPSkppQm5lRXNGSkljYWJmemlybzY3QnNmRkNqRGxZWXJGWkp4NWJxaQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-b4b2af5e5e1aa8c60d8d",
+      "title": "Nach Fan-Kritik: GTA 6 erhält Option gegen nervige Vignetten-Effekte",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-29T10:20:00+00:00",
+      "sourceName": "WinFuture",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5WeWZteXRGN2xYY19mbVdVNmtRRlo1NU9OWTVMVHQ3UUVGQmZqMW5ONmlITVFsV1pDZ1oyVkIzaXozTnJwVFAyOGl0UzhKdw?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-fc77869ead63015133e6",
+      "title": "GTA 6: Warum ein Entwickler im umstrittenen Beziehungs-Feature eine unerwartete Chance sieht",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-29T10:12:00+00:00",
+      "sourceName": "PLAY3.DE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNEFvNTN6LUI2MWFmc09lcGJRenlaZklMS3FqWk9uV1ZtZ0xNcHZwNHZLV2FhY0pBQUdUMDFoVkxPek41MzlMamcxVkZ4Qjc1VGJzQkpLWmIybVN3T2JYcno1TUFMTWFPdG9BUkpCeU5oOC0xdm1QcERVbGZuSzRqR3dWZW5vRFlDeHJFTER6N1lvaXJTcll3dzl1dmNpOWcwbW4xVGFuNGdIUWl5bzlabVdpcnRhMWtXci1aMUZCVXd1QQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-359a351e7432f848cc0e",
+      "title": "GTA 6 für PC: Eingestellter Fan-Port bekommt einen Nachfolger",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-29T10:00:00+00:00",
+      "sourceName": "PC Games Hardware",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTkFDblJyanFyOHptYTBvREk2SlVWRHZnc3dGaXRGdGU1YmV6NTcwZy0weC0xZDhERzMwbW85Z0NKbGdId3N5MDJQeThnczNOcDRqRzBXX1B2XzRmWWNkbFdWcERnb2xvYWFxY0R5MFkwekFaYXFaWjdqTmJ3dk02RXhTLTJCUFBwc2JQZmFjcmc0MDR6UGF0Sw?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-c7cea5faf2d8b48b3f93",
+      "title": "Schauspieler verklagt Rockstar Games weil der Entwickler sein Aussehen für die GTA 6-Figur Boobie verwendet habe",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-29T09:42:41+00:00",
+      "sourceName": "IGN Deutschland",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdmZIM08xLWlCTXl0d1hWU3dCa3JJTkUySVZGUnd2Y1BHM1lTUkdsZk1jUjg0TnYtUWVGS1FKNUdZUmlYUkZzRW5OZjVMSWsxUjBldjUzVUtOejd2RWRpZGI1RWZNUkJrRGlqS01nQllqWkQ5dWpNTDRSSWVTNmhMS2xoc0IyT1BUeGhlSUtoeGZXUVlTOGNtV3pMM2IyVlZ0LUxHNUVlUmhZNERfMGJVenV1azFjVTVSQlcxaHlpTWs1ZmxXNlU5eElDdTVuOTZyaUZJTUZnaG0zOHpEZ2p3?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-ccb1332cb8077568246e",
+      "title": "GTA 6: Fast zwei Milliarden Gigabytes: In den ersten 10 Tagen führte der Release zu Downloads in einer fast unvorstellbaren Größenordnung",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-29T08:53:00+00:00",
+      "sourceName": "GameStar",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMF80alVCOHBGS2wzeFJYS2lwdzNBUDNSVkt2ZDU3eG00YTZScnhaTk5wUEtIMjBhZTIyUmljWGh6M1Y4MHZfSjY0V0d0RnJJVThJd1FDVmZpWE1pTTlQbGdYQVBrSG55VlNhaWZhZTJFWXBMRFVRb29xUV9sUnJnUnVyVkprQV92X1pManVZTlRBQms?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-17e4d807b9feaa5bb010",
+      "title": "GTA 6 im Kreuzfeuer: Ärzteverband will Gewalt aus Krankenhäusern verbannen lassen",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-29T08:31:10+00:00",
+      "sourceName": "Eurogamer.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTS02eHlaRlRsRW5QSjJid3piRjBKZmRKeW52akNuYjhaWXRRbk8zTEtOdXNuNjBJRmpXSnozNFdtRy1PY1E2dWxvVWEtM1h6OEhOcjlqQnhZNEdBamhmZHU3dW5LeHZpTTlndWFONVdyaFlGRERCWE5ONk1NWkE2VzUwTXBDWllLZjVEd1QxUE1PVFV6?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-7bf429a7989472a76669",
+      "title": "Take-Two Interactive & GTA VI: Der größte Gaming-Launch ist schon geschafft – was bedeutet 2027 für die Aktie? Jetzt fehlt der Online-Modus",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-29T06:40:07+00:00",
+      "sourceName": "AktienCheck.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc0MxSVpTMjlwTmhxWEo3Z2lJNUdIa3dFX04wMXNOSVhnYzZTQksyTHEyZzVkcEd3dG9NQ18ybEcyVDlQd0llczBYQWRBWWxZNEcxV1dSVHJ2M3F5UG0zdUQwdmVUSTlxaG9BUGFWQmRjOUxJVTUwWk13S0Jva3MzUHlIX2lPX192?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-b7870b21e4aedec55c07",
+      "title": "Hisst mal eine US-Flagge auf dem höchsten Berg von GTA 6 - dann bekommt ihr eine versteckte Szene",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-29T06:05:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGa09LOTRkaGJPTjhWV1RlYzhIMXRkQ3hSRk9kSzVvd1JVWHZyeFhUdE4wLVIyekRfUjBRbFc5cElWT1gyYmJJNWtmdk9mY2EtWUVDU1ZPTDkxTzZFdU5Yd0RDMm0zZzZoRGYxV05CZ0JKLU1xd1dhOENsZXpLdw?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-af51f5d2778a903c6287",
+      "title": "Ich hätte GTA 6 beinahe deinstalliert. Jetzt ist es mein Spiel des Jahres.",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-29T05:31:00+00:00",
+      "sourceName": "Eurogamer.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uYWVWUFZpVk9YLU1BSDBMSlFqVm9NTVhSREhlLWhvdE54SHVaSHg4X3RMZE9vV1V5UUhxXzNwbE5lbi03OXJGcGhEblRKRWwxeXUzTFdIYi1HUlpqR3I4ZkduNXZrNXQ1?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-334ca5a2769283854d58",
+      "title": "Grand Theft Auto - GTA VI",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-29T05:08:31+00:00",
+      "sourceName": "FAZ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DTlpsek94MDNrOHRtR1loaTVIM29JSVAxNmZxSkJsQVVvQVVEZ3VQZ2lyenFmUEF4VEVxQVViRE1Md01vY3IyS1U3SjJUbHkwWng3RUxTc05fYkNHUWd5Wm1aNHpKU1ZwUkpjNFZTZzM2dw?oc=5",
+      "category": "feed"
     },
     {
       "id": "rss-79fe6027f0240545eb74",
@@ -1397,156 +1547,6 @@
       "publishedAt": "2026-12-22T12:30:00+00:00",
       "sourceName": "PC Games Hardware",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbFJBX0JvYjRWUDJNck9BeW9FVWR5NHc0dUY4SkVCYVJCdmVHX3R3aGRIMWRjTHYzWVRRbWZ5OXl5a3ViMXMwNll2dk1FWG9lMlFHbXhZUjZZZGEtMm91RXNPUmRRX1hBbF92bloyVGRucy10bG1mYTRFWHlXcnFxT3dQMDdrRkRDSWlSZC1IRDVYOGR3MjRCTEx1M2RzNkhSTXZBOGhrNUdBNzhFSFJ4VWY3UUFzajhwZlFNX3F3ZDk2SVBXM0dsZl93?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-a78b10feb5f262934e4e",
-      "title": "GTA 6 Mod: Kleinkind Tomas statt Lucia und Jason",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-22T11:19:09+00:00",
-      "sourceName": "destroy all fanboys!",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeHBhZ1hpd0NKclQySkxjQUhfTlFCNlhnbG5GX3FJLXU3Y3QtaXI2U2hFU01XRDk1SGxheWZHSkxPVC1VODd1VHVZRTJud25WUGJ2WncxelhpZDN3emF6bFcwYmgyVXJwWGx2dU03eWVHa3BWRk9LbVRvSWxhRWctSVFRVUpPRzRmRmRr?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-3dc1143801a07b86d8c3",
-      "title": "Indiegames: Auch im Schatten von GTA 6 entstehen Millionenhits",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-22T11:00:01+00:00",
-      "sourceName": "Golem.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0R1Z0txRjFvc2JOS2dRUmdQamJ3SGJGbGllaHYxUUExdFdVR2E0dUIxNkhpT0lPbXI3VzBzODEzWXNhX3hLYlBLcW5MT1NGVmxDTmNlYzJ6ZUVQd1VCMnFrY0pmS2lqcnFHSkl2ZENLemoyWVBqNWtkcEpxZmVsT256akxLeEtPOGszWWNpNEhSTUs2S191NUJBV2c5Z3lQd2V0LVNDRQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-9b82d8a0522e10ff3e94",
-      "title": "Wir haben GTA 6 auf dem PC gespielt und unser Fazit ist eindeutig (Update)",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-22T10:16:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRnJOMkVjVXd4Q2RFWFpvQ0t2NmVnbkdoWktEakhCQTBnb0RuNnN4NHhZM0JXdXZGdVNaT3JLMlZobFZuZjdZQkpJNEE0ZGdlTjBxUHdOYW1HQ0ExYkxwbFFfbHhTTmluY2FxdVlyanhvRlF4cENTRXBNNWtUSGs2WmxxYTloQWFkUkZwWkZVTWw4UUVraEdHeTFB?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-d2b8e26d89eddfdbbe0f",
-      "title": "GTA 6: Wenn ihr in dieser Szene zu lange zögert, trennen sich Jason und Lucia für immer",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-22T09:47:50+00:00",
-      "sourceName": "Eurogamer.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41aURZSjBWMk1oRmVhY0xZYlJIWUQwd0w4anRVaDRtVWpjV3UxY3QtTmtMREtOWm03TU1kcC1rTkZvdXlqZGNVZWxhSVpmZ0toNU9YRnRMSHp2X1FRbFBQWHBiN01Gc0ZDMk04ZlM2SUx6YjdtNURQLU90djNJZw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-7a887d263d2d9db6e398",
-      "title": "GTA 6 stellt euch vor eine schwere Entscheidung – könnt ihr Raul noch retten?",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-22T09:47:40+00:00",
-      "sourceName": "Eurogamer.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYW9pdmhzd0dMdEt1YU1JWXRwUHJKaUI1SjBnd3ktNVNHcXE0T29URk54UWx1dUh6X0xOMW5qSktIQzV1OFNzT1l6ajU1R0kwWFZDYWpwLWgzQk1aZFNMc2hDWkpaZkxYeTE4a3FQcGdVUUQ0dzdod1ZnWUVwT05XZ21wUQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-30a026fc99b7185f4f0d",
-      "title": "GTA 6: Das Beste, was ihr in Kapitel 2 tun könnt, ist 12.500 Dollar für dieses Upgrade auszugeben",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-22T08:45:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qbzRiNVFuRk9zNVFCQnJwQkZGcmhlZWptTXdCT2VNTUx4TXhKT3NVeWxFOXAwOXBDZDB5Q005QngzYU9MNUdNNnZGTDZCeHI2XzRKM3NrQkljdnV2dFlZOXZncmp0cDBmRkFqTDRFXzJBYkQzRXhvdnJn?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-d02aff16229cdb48654a",
-      "title": "GTA 6 – Wie viele haben die Story beendet? Nur 11%",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-22T06:56:08+00:00",
-      "sourceName": "Meteora Web",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTFo4a1VON0RobXU5ODIzcC10QmQxd2ZOM2lmcUlRSVc5S3o3clN3ODNYWmNweDYwZHNjMklQN0FIRVV4MlpsbXQ3LWJmY0FTbFRUaURhbjMxSzF1N1JMcWhyQzJjcC1kNzZrbEdxbldxSVhjNThuQXFnZTByR0JXaA?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-92ee1fe48c5a3d72a539",
-      "title": "Helldivers 2 : Was Helldivers 3 von GTA VI lernen könnte",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-22T05:30:00+00:00",
-      "sourceName": "XboxDynasty",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMEh2X1AzOTRheEh3LU13ZjhxeXV1OUJKV0o0MWp1Tm9UQm50aVl6Y0lQUWJtVDlmZHhrS0wxSXFoTnFJOF9mRmY2ZklQTFY4UGRQUi1NZTJxeHNVRmR0b2lwRWc5Sm8ySnp0YlY1ekJRTDlpWmxyVGdjc2taN0xpM21MTXdnTmI5dWptdDRtcWlKR3c?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-0d476ab2611be416bebe",
-      "title": "Remakes, Fortsetzungen, Erweiterungen: Es gibt ein Leben nach GTA 6 – diese Spiele kommen 2027",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-22T05:02:00+00:00",
-      "sourceName": "RP Online",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUzZycGJ4NkVmX2IwUGtCeWtEM1RpZzNQUzZjdHZoNGFKWFEzSmJLQmozS0NudjJsTHl4d2p5aDd6X29EMjVaN1A0NlJnYUxNLWRMeFpyMXo5NTZrZ2RGVTZVX1FrNWVtZlZyb2JtaWhVbkd3SUYwUGxNdFZCLW1rUVNlUmpYVFhiV2V1NVYtbDNPR2hQQ2VSZ1QyRlpaUHJ1b0ZnZ1ZENi1LR3hUZUtn?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-cec3994842a768a35b73",
-      "title": "GTA 6: Spieler will Lucia treffen, doch dann wird sie plötzlich verhaftet – und mit dem Ende hat niemand gerechnet",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-22T04:02:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVlB0Qk5zQW1YX3dERXdadklXYXJCeVZ1MGRMbXFsVHRCeGNMSENLV3BHMk14MjVNQWQzWkVYekFFUDNOSGpoRE5VSnRSRVp0VmcwTnVvYnhJUHJEako1MFdibnYyMC1pSFVXc0pVS29lX1NrM0Z2NVFhclQ1UlNhS1l6Sk5XWHJveGdZaG1vWHJzWFBEdHlLUXNqOHlnT21aQlEw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-a76b34fb485314a685d4",
-      "title": "Alle Entscheidungen in GTA 6 und ihre Konsequenzen: Welche Wahl folgenlos bleibt und welche zählt",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-21T20:15:00+00:00",
-      "sourceName": "Eurogamer.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pNnBUUW1leXdmT3RiZnJWOEVUZXhQalE3eHh2cG03RVM3bzgyWHR1Um9LQUJzeEtielFnblJEaXR4WGFod1lra0RJSzRuQ2QtLXJiT3J4eExzWVhDd1BzdmVYLXBTb0tLTzEwRVYzRzA0dw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-75f161c4e93aac40de2a",
-      "title": "GTA 6 für PC: Release, Systemanforderungen und der aktuelle Stand",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-21T18:23:33+00:00",
-      "sourceName": "4P.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQXVuUzJhMmpLdlVPV00xaG9XblpISmdlSGl5d1FWRndTU1Zyb3djOTFmSVVyNTVzLWlKOUd4U0ZvMHNPR01SZUg0eEhpWjJRN3NQMTA1Mzh5X3dIRkRFdzJRbnc4RlpTSWhRdUxfRmhvRi1tUWZOTEJnZ1NEdkZZRW1jX201NUFEdXh2V2RtR05fcm10X1lheWt1RXFNLVEyVDBtTQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-b0c0fb3717aa35494135",
-      "title": "GTA 6: Keine Eile - So wenige Spieler haben die Story nach einem Monat durch -",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-21T18:22:00+00:00",
-      "sourceName": "PLAY3.DE",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZXd4cDBlT0dGMmRpX2tvUHZheWplc0trN1RVSUNlamsweXNZWkRZSm16RGFzNjRMYlhGVE1YZ1JxQU9zcGR1TTA3eEZWNXJRNnBZZU1BTU1FS3N3ODhkVjktZHp5ZS1QYkEySV9vV1gyUDd4VTNGd3pOQl8xOGNaVXdEWlJRYnZTRWFIamRERlFKZG13X2RJS29PY3F1OTI0YTFaU2IzcUVBZw?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-f01c0a197888803eb4c9",
-      "title": "Exklusiv-Interview: Wie Massi Pregoni Mattia Tauro in GTA VI zum Leben erweckte",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-21T18:08:06+00:00",
-      "sourceName": "BlairWitch.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMkl2dVFRR3l3Y3NxYVk4NXhlbHJ0LUVlYThxdW5TMzRPRGxHUGhwbDdSLXBmcFZuMFpFeGdJWVlUMmtoUjNYZTZjbDZENGlKUHVOblVseVllUVV0Tk5JY0UwenhVNXl6QnFNR28wVjlZX1RFeGFzc1JNV1BEbUNmZXpHRE5DWFkwZVhMMFpveHJtMWtrRXplOXJNUnprYTNWMWZCYU16aHBYNnVMb0phbA?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-7e7f205c7437a27a0665",
-      "title": "GTA 6: Alle Autos finden – Komplette Liste, Werte & Bilder",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-21T17:56:34+00:00",
-      "sourceName": "Giga",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2h4MXBOQW81RmM4UlJXa3Y1RmV6eEQ5cTd0cGhDNlJsSjViclYxYkVTdThwellJaXI1cFlGX1JpOTZIUFRPNWlfSmpGaFFmZ1RQWWpMN0FKc1RCWWk2bjJsbUhZOUkzMXFkWlg3WllkQm10OXdsZmNfTEVZbmFFVjYzc0t6ZVBLUzlUdVJEQlMzSjRJdUdkb2dmbW5WY3FJc3EwcERTbGNOQQ?oc=5",
       "category": "feed"
     }
   ]

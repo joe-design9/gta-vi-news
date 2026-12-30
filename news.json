@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T21:23:57.518290+00:00",
+  "checkedAt": "2026-12-30T02:49:41.087377+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -67,6 +67,16 @@
       "publishedAt": "2026-12-29T18:15:22+00:00",
       "sourceName": "PlayCentral",
       "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rRHppWll3Z0N0SUlVanVKYmU0ZDU1OTZwU2REcDRkN2hObC1rOVE5cTF2Q3NkejI1dmppWUVsRlJweFl2aldPNnhtanF6VGwtQjFPMjBidFhXSGdFcnFrZndFQ2hKOTBYWG5EWVhSSVZRaHM3dWc?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-3f05860be2742303a981",
+      "title": "PS5-Jahresrückblick 2026: GTA 6 und Sonys Ausblick auf 2027",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-29T15:47:03+00:00",
+      "sourceName": "DVD-Forum.at",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6MVJZS1NWQWZYR2Y5azlaNk9rQlE5Q2hXMFcyR25udlE3REpYcjdkNWhycTdCc0paY2hlRlR4bUR1bThEQ01qNmljeFdST0xwTldZNEU3YUxfTE1MSzRfQmJhTUh4RTF6QmRlX05WMjJGWGxvZHZMQQ?oc=5",
       "category": "feed"
     },
     {
@@ -1537,16 +1547,6 @@
       "publishedAt": "2026-12-22T17:02:00+00:00",
       "sourceName": "PLAY3.DE",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUWJrWTlGOF9FbFhIY1c2WEF6cWNpNnZPUnBPWEJ0Wll4WlFIUDdPU0JOZ1o1ZFNUbExmQXVGN2JIR2dkYUNBTnFrZEpzX3FLZDRtZmFaNXhvVFBzcjFYOFgyS2lGcHdpVi1nREplVnp3SXdXRXZJeTJSVGU2ZmY3SDhIT1g4OERwcXkxMDFTcm91eWZjRzJzaGhTbHpSbkdqbG5kWFpROXE4MnVBc2Vrb3hxNzAyZHRLVFFRUHVoNl8?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-32e52a18cb9f5023f720",
-      "title": "GTA 6 Panzer registrieren und anpassen: Ein Glitch in Kapitel 2 macht es möglich",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-22T15:44:00+00:00",
-      "sourceName": "GameStar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdl9yTGYxcUlvOUJtN19WUTlmUXMxVE1Ic1lkVlRibkFaLXQ1Z0UwMzVZeVJVZG9mZGREX0ZyWXU2QlpBdVdUcExBd2NiZkdvYzBtR3NrSU1fTHp0TmlYVFh3UHNoM295MTdCZ1FrRm5GRUpaMW5XaktHbHJYZzFFWElleGFSeklVaE53YXQzZF92YmlDWXhxUFF5M1c2anVIN2tkbUZPS0U4Zw?oc=5",
       "category": "feed"
     }
   ]

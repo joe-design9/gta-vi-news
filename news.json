@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T02:49:41.087377+00:00",
+  "checkedAt": "2026-12-30T10:58:22.427168+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -48,6 +48,96 @@
       "category": "official",
       "imageUrl": "https://www.vice.com/wp-content/uploads/sites/2/2026/08/Rockstar-Releases-New-GTA-6-Screenshots-of-Vice-City-Jason-and-Lucia.jpg?w=1280",
       "imageCaption": "Offizieller Screenshot: Lucia und Jason vor Vice City"
+    },
+    {
+      "id": "rss-7431b696edbe5eae45aa",
+      "title": "Rockstar Games: GTA 6 soll sich bereits über 65 Millionen Mal verkauft haben",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-30T10:26:02+00:00",
+      "sourceName": "Golem.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUFlkNDBSR0I1UC1FUFZPSDZmWlNqRk9YRTlNaUJZamZ6aFppWS1fVXpnc2ZBLURBc0UtVVVVRHd5Nk5DVmhhR0NtOU1pME5PUjRfcHVsNWRkY29feXdVd204anV6cW9PdlpKT2UydVYwQUtwMWE0VGVjY0d5cjBRUTNLVV81MGk1bGI5YUU2Q2d5Wjl6V3dHZTRrYU5CQk94Q1dTZVpENTlCMTFHSTBJSllndC00VnlhWklv?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-024eb640fea75d4064b3",
+      "title": "Eine der albernsten Missionen in GTA 6 bringt euch richtig Kohle ein",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-30T10:05:00+00:00",
+      "sourceName": "GameStar",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hSUlSWEktaWRHM3gyX0hWRXgxWmExQ3RhLTQzOWhod05SbzNoMUQwRjVHek1MTGZRU09HdWYteEdUS1NWTmF4S3hiTmc5TFE2NjRTUnpxY1VCY2M0cW4wYlRLWTMxN0pjZ3RGZUpKZS1HNGtKRVEzdEp1VEhEUlU?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-6889c93af3fcf7685fca",
+      "title": "Alle 6 Industriefahrzeuge in GTA 6: So findet und verkauft ihr Bagger, Traktoren & Co für bis zu 21.000 $",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-30T10:04:20+00:00",
+      "sourceName": "Eurogamer.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNWpJNWdSS2VjeGFlTnE2QVpWeGM4Qm5FZ0IxV050cXpRSWZ0Vnl1TGtYcTUzckJ6SWxNQ2xTTG1JSjVETHE1YVNkUFRtb2FUTVQ5dTRPYjdPV3c4eUpWZTBja3pzVGhWWWtTa2tOWVh1T1d3Z29PcFJKZ2V0LTI4SllHcUN0TTd6?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-d14b381665de523cf069",
+      "title": "GTA 6: Dieser Hotdog Money Glitch macht euch reich - so werden aus nur 8 Dollar ein Vermögen",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-30T09:48:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nRXMyc3VkLWNacmhiNzVSTi12TUN6ckR4OUdtLUNfTGRMN2VnTUw0Zlo4SVE2ZjdzMldyUlB3S2JoQ3JTbWhMcU1sbFcxaWhzNjFvLV8wdXBhMjFzdUdNS1YtMWhtRi05UE42YmVwLWVSX3ZuUWdVNFlTNA?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-7a47d1de0deedd1fe939",
+      "title": "GTA 6: Beziehungssystem verschärft? Diese Änderungen soll Rockstar vorgenommen haben",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-30T08:50:00+00:00",
+      "sourceName": "PLAY3.DE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQazBmQlVZOWk0WGU4dFFxMVRZNjVzMFg5bkNmTXdfRGgxOHl6QUlfVXVZU0R3MWhRVzdyWExUZDlaU1VZU3NmdHg2VnVxOTBKcXpzV2pHaDNKSTNRdGNlUlgxYnRKd3prSFF0TUVPRXoxMW51WWxQMmJfaW1RNjVQQVV0Qm80UVVpSlZPeTlPWHpOVmNDZG9PTEZvejRKYnhWWGwtY0E1RGZIeDFGcEhFZjh6eVhkXzd1?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-61bdd3bcd9e8c643136d",
+      "title": "GTA 6: Gerichtsakten zeigen Rockstar-Mails an klagenden Schauspieler, der sich in Boobie Ike wiedererkennen will",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-30T08:45:00+00:00",
+      "sourceName": "PLAY3.DE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORU1VRWdmWmRYeHRiaGszTTF4d1JGakRuWDNmdUtqSkZ6MmVZRXNqdEZDY3FNSWhkZXJ4RFctdG5jVlBxeEhZejU0MVA3aXlXQUlQbGVXQkdySFNBQl9COEFiYzNLbHlmNzNuUElaSzhxQ2wtVEFCTnZoUlBkMWQ3SnRSOUlHMDFkZ0F6Y2w4am5NNjJ1eFRVdXJXVmhKUVdSUFVkTnpCSnRGT1ItaVQ0UUhhYzFmYnpOOHl5MmJ4bU5EY1hKWXhxTFIzVXBXaXF1NVNVQ1gyTl91TVU?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-c0f74b88dcfa505d6a11",
+      "title": "Ich habe mir über 10 GTA 6-End-Varianten angeschaut und liebe sie alle - sogar die richtig düsteren",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-30T07:10:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLXJzVGQ0VGk1RjlLcWJSR0pVQ3FhOTJKWWZ2Z21nQzV0VjFMMmRzZkVENmU5eHFmd1huRUF5Ti1Xb3JVenV0Y3duOHBXaUFPUU1SM2xUdzRDYnY2b3pqQnZWWEZWMlpXRWZzQnJoVjJ6ZXFfNHFBSEsxQ3lwOHVpWHRUQ0dZZVVEVGc?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-c116782a5696d286fabb",
+      "title": "Best of 2026 - Special - Von GTA 6 bis Mewgenics - Diese Games knackten die 90er-Wertung!",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-30T04:00:00+00:00",
+      "sourceName": "Games.ch",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaNW91MEtSOUt6Z1l6dEZySG5VRXZLUzVVSkNicGJFTlZNZXpKd0pCdlZDdUQwV1dfYWZBTllZTUJTeTRXb1puWHY2TDVnM29XalM0UkY5LXROZG12ZV94ZDJoOGZ0M2M?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-37792a9699c24eaa6e85",
+      "title": "GTA VI: Rockstar scheint das Beziehungssystem zwischen Jason und Lucia verschärft zu haben",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-30T00:09:00+00:00",
+      "sourceName": "Instant Gaming News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUWNHakNQRm1PekJUMm4taGNBd3dvRmtSYmtqTUI0N0V3ektJSTNjZF9kSGpsTGo5M2h5YnM4MEpfcTVTTnZjbVlCVlFsd25QRVEteGJURkowUThObmFGcXFoYVNYbURDTTRvYTFqN1M0NG1MQmU4MXlUS2JyblNBSWh5X00yV1JFaGdVbEdFbXFsVmtvUS1WMzZZMEk5MmFrdnZSTEhoSTBUa0E3Ql9qUWpkZ2Vrd29UeDAxQmI0aVNTMUZleUFwX3ItSkoyczdlNzJYUA?oc=5",
+      "category": "feed"
     },
     {
       "id": "rss-650c334f0c99021b8601",
@@ -1457,96 +1547,6 @@
       "publishedAt": "2026-12-23T07:00:00+00:00",
       "sourceName": "PLAY3.DE",
       "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQUlCbUxfd2F0OGZaVU12Yjg3RlNrb29iWkdjeF9JRzJ5VWhBa2huZFBGVmkzWmtHclg4UjZnLUh5X0hKQWhSZENBNTN5cmtJV2JaTi00X1BVcmhDMVl3SDFZMmlKbXYzd1U1SDJ6dVFrYmxiUWNqZHBxQk0wOXpzcE9TVjY0ZWZjU1VqR1NMd2Mxb0cyOTM2RWlxUkhkS2dQU0JHYkJxb2dSc0xZX1B4MTVGNjlsbEEtdzZicnRnd0dFdmVKZGQwbWxaNEdyWGM?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-9a6e385cc050ee846cde",
-      "title": "Tausende GTA 6-Spieler haben versucht, diese bronzene Tür auf der Map zu öffnen und niemand hat es bisher geschafft",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-23T06:02:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01aDRZOVZKRVZmbW9xd053NUpJWGZTMEt5Z3VURWZlWEFvVFdSQURGSm9tWUtnbXl4akQ0NEZHNmtNTkNHYTRWbTZyWk9DeURjSUV3OU9yZHA1ZVp3U2pVcm1QVG1fTzBKUXBSeA?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-5c1623d403d9e3ab0495",
-      "title": "Laut Digital Foundry ist GTA VI das grafisch schönste Spiel des Jahres 2026",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-23T05:59:00+00:00",
-      "sourceName": "Instant Gaming News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNWJ5MTRaSlNZeDBXMEdtUDFxUGxGajBlaXFvOWoydjhLeFhlYTJub2NYMXV6QWF3Tml4TUFmQmZLNkVJQ3NUeFpXTURHdzVRaTBDTllOd00waHZUWVBWWW1xVThFa2pjaFhvaGhTUFdrMW5Jc3didjBNeV9zdlZBMFVFZTh2M1dRYjA1R3BieVctOTVsdTl1X1ZXcEhXbi1oZEZXM2dSTFdsRGdQSnE0ZUtxdHZCTzI2TGphWjhiX0VEUThxaXc3cWdpTGJscE1CdmFNSkVFVmpUbzFvdTdhZU40VmNvV3ZvYWtnRllxSjFMZ0k?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-a8d819974f056387560f",
-      "title": "GTA VI: Das Spiel läuft auf dem Steam Deck und wird sogar auf einem Schwangerschaftstest angezeigt",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-23T05:33:00+00:00",
-      "sourceName": "Instant Gaming News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQjI5QkJMOW9OX0o2aDJ4Yk04b0h2Y1pQYzZFeFo1X3BNdEdza1NuQW1iMENuWm95eFBSZm5tb001UjRDNURUNmxSRjV3TW5wenpkWkZmNDRwaW9tWC1BNW0wM0Z1Y0FzRlhhSS1QZ1I5UWtYNTlpTnYtQ0RIY3p6dVF2QzFBOUY1X3hhR3l4aUl3NzZab0RHaUFHU01LcWUxTThodkE1dE9RTnRMZVBseEo5b0RYN1owYWpmdjh1TUhURHR1OGJSSTZCeU04VE1ncEhRMGZQRVZ2S2dQTmlv?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-d2ae332eb84a58e2abd2",
-      "title": "GTA 6: Kapitel 1-Melancholie – Warum Spieler sich nach dem Early Game zurücksehnen",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-23T05:05:33+00:00",
-      "sourceName": "4P.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRHJCbUV0YXVlcVowQmJPcGZUUkNCamRBaEcyajdWZnEycklESDYtN0VEeUlQSzltc01oOG5NQ1RFRDBXUGhnMDBVcmlrTC1CQndMTlJDZm15UUs4ZWRpX3lIc2VKLTVWUFhmZU5FWm5zWHR1V2dtTjlYLThUdUR0ai13elhfWHRlTGFJcnFCQy14d0R4RkJmMERkMlpZR253eGthU1UzWDUxdDk3aDhkSXhhTDNGbld6Vkx0N2VkdGNaT21X?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-fadb332e3891eab2e952",
-      "title": "Bonusfolge: Die GTA VI Nachbesprechung",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-22T19:49:47+00:00",
-      "sourceName": "Steady",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSmxDZ1dNYmxsMXFiWklMd05XNEQxdlVfMWZXMk5NbTlGcnRIUk4xXzZIZ0NYTDl1cjBIb3VCMENJOVhsaENQVHZIcjlWOVBjS0w2S3ZaOGROX0VucnI3WDBlbGptMXFnX0RDTm9hS0ZaYlVpd1FzTUU5NklUbGtfYzRrNA?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-5964d3ebdc6b888ea2b0",
-      "title": "GTA 6: \"GTA wurde nie erwähnt\" – Mandy-Darstellerin über Rockstars Geheimhaltung -",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-22T19:29:00+00:00",
-      "sourceName": "PLAY3.DE",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa1RDdU9JdkU0RTFyMTd4b3RxcDVNb0lwVV9LMmxLX3p2MV9uTG4wQXRiQ04zWDV4QkZkY0xBT19KZ095WFNMLW1CSm1faEJ6bXNCVF8zdkc1dzBmSU12Wk13M2VOVC1reTlLMXlwdW9icTd4ZFBiQ2htQm9DRFhXOFhxNElVWXZUaE5IU09MazFSSWtvZGpvOFg1Nml1b1Q4RlpnRTJYTHhzSjdUN2Rn?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-131c9866195359ae75b9",
-      "title": "GTA 6: Wird das Spiel für Nintendo Switch oder Switch 2 erhältlich sein?",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-22T17:26:49+00:00",
-      "sourceName": "Sortir à Paris",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRzNGWHBTdV9pbUpFLW14VU1iVFIxa0FrQnl0X3FWbGw0aHExcHlUU3dzQ1hiNlJlWEJ5elVWWVVESTRKRGttUGppT2syWFlKZW11akpsbzlmVEp1RWpacW1jTDItWkJtOU9IYU1PMVRlRU5hUlNqRkZzN0s3V0FYOG1ZdFE5NEIwRXI1WGRQaEZNQmhxRWlnLWZxTlFfRzBLY1M0RlgwSk9UeXlwbURHX3E5RUJzNFNJNDVGTjNVUlNkZzZpcFpOY1ZjVTZhT08y?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-d1c8dd7a3bc5bcf277c5",
-      "title": "GTA 6 führt die UK-Charts an, GTA 5 steigt um 23 Plätze",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-22T17:07:46+00:00",
-      "sourceName": "PlayCentral",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZRVVvM3dScXVsRFpoZ2NSbW5TaVRScnlCOTJOWGw2MWdjVFQ5OFdxRE51R29lT2VmNmNYQlJWRG5FU2czNGdwWWR5NGNOWXBBcVhQaWh2c3l5Z3dfcVZyYU1nYU90YV9GLTU5TFVhUlV4NnFx?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-9d6634f4e33dea66194f",
-      "title": "Famitsu-Awards 2026: GTA 6 holt starken Platz 2 in Japan - Capcom gleich doppelt in der Top 5",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-22T17:02:00+00:00",
-      "sourceName": "PLAY3.DE",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUWJrWTlGOF9FbFhIY1c2WEF6cWNpNnZPUnBPWEJ0Wll4WlFIUDdPU0JOZ1o1ZFNUbExmQXVGN2JIR2dkYUNBTnFrZEpzX3FLZDRtZmFaNXhvVFBzcjFYOFgyS2lGcHdpVi1nREplVnp3SXdXRXZJeTJSVGU2ZmY3SDhIT1g4OERwcXkxMDFTcm91eWZjRzJzaGhTbHpSbkdqbG5kWFpROXE4MnVBc2Vrb3hxNzAyZHRLVFFRUHVoNl8?oc=5",
       "category": "feed"
     }
   ]

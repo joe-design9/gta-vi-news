@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T16:33:15.728038+00:00",
+  "checkedAt": "2026-12-31T22:44:01.932982+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -48,6 +48,26 @@
       "category": "official",
       "imageUrl": "https://www.vice.com/wp-content/uploads/sites/2/2026/08/Rockstar-Releases-New-GTA-6-Screenshots-of-Vice-City-Jason-and-Lucia.jpg?w=1280",
       "imageCaption": "Offizieller Screenshot: Lucia und Jason vor Vice City"
+    },
+    {
+      "id": "rss-386f853fa52d6d0d2362",
+      "title": "GTA 6 Update 1.004 ist im Anmarsch: Rollout, Patchnotes und mehr im Liveticker",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-31T20:26:53+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUWZzenRJRnRzdWMxbFVXZjVwczBFT0xXVU1PU2RvZF9BRjJqTXFpQ29GNXowTThDVWs3WHRrdXdqUXNIY1dTem82VklNeHN5eG5IVzZTajZIRjlYS1lsdjU4WnBfSy1xbENMbl9MM2lJYlhEdllpSUxGOVI0NHo5d2tqMjM?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-91eb2b593a166c48b830",
+      "title": "GTA 6 verewigt die verstorbene Tochter eines Entwicklers für immer in Vice City und der sagt: „Danke Rockstar, dass ihr uns diesen Erinnerungsort gegeben habt“",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-31T17:12:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZi1rVk93eTV2WC01aUpaSndLUUJZRzNzUHdTbHlfZlFyanNLNE1ya2NtLVctSVNJMFhzX3VVWFFPeU9LaHBONV9qTjZuTkJPR2kxUHotYnNDUnVEb1J5d19uZG9mNEVubzdIelNTYUdpeFV2R1dmQmhLNG5MYWV3Sjg2bHZCTTgzSUo1VjNZWkxfMldsUmNVMWg4WjRWSElnTHkxOHdRUjU?oc=5",
+      "category": "feed"
     },
     {
       "id": "rss-a390db06ce3fa9da9147",
@@ -1527,26 +1547,6 @@
       "publishedAt": "2026-12-24T07:04:00+00:00",
       "sourceName": "GamePro",
       "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiT0FOQTljanVlQUlDYllMX0t4blVvUUJSVFVEajZ0TVBoTTdCRkdqS0MzS05ESFRxSk5xLVRKMkFHeGJEbUNVdV9lQzJaSjlKMnJNdHhnb1NQUk1SMUZralF3bUZsdE9yZ1VlekxQTjlKUzY5TUZRWW81Q1o?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-be9b20abc8ab39b1d384",
-      "title": "GTA 6 einhändig schießen: Drei Methoden im Test",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-24T05:57:20+00:00",
-      "sourceName": "destroy all fanboys!",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcHhrakpjc3BBR0xUUExYMjBweHhkWXd5Mm4wcWE0Z0dhVzBrTnczUTh6TURCcktSMXV0bVRmRnBnUDFjdVQzN2lwdkJqUFNfSDJUT2QtUS0wRWxQdFFhRDc3LW52ODEtczJvUUYxbnBkRkdBRk5kNlVUOUxVTU5rRWZR?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-8dfa70658fd328f82263",
-      "title": "Volvy's Adventure: Reslimed fordert GTA 6 heraus",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-24T04:48:19+00:00",
-      "sourceName": "destroy all fanboys!",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NdjAzcXFDX3dTYWUwN2NKYmNmajd6V0V0TF9Gdm5waHpYUWFKVDl0bWswREIzem1CREtHd3cxUVBwUW5CUW1YXzR3LTZmNWdiTjBfaEVxc29QRm83Z1JhMGhEMXRpaVE4OUF1d0ZhbHdZQ04wOFVhU2VkTGZjQQ?oc=5",
       "category": "feed"
     }
   ]

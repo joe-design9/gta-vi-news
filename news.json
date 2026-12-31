@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T00:31:53.449020+00:00",
+  "checkedAt": "2026-12-31T08:03:43.871158+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -48,6 +48,36 @@
       "category": "official",
       "imageUrl": "https://www.vice.com/wp-content/uploads/sites/2/2026/08/Rockstar-Releases-New-GTA-6-Screenshots-of-Vice-City-Jason-and-Lucia.jpg?w=1280",
       "imageCaption": "Offizieller Screenshot: Lucia und Jason vor Vice City"
+    },
+    {
+      "id": "rss-0fcc45c1dbba64816f7f",
+      "title": "GTA 6: Warum ein Milliarden-Budget nicht alles ist – Entwickler adelt Rockstars Detailarbeit -",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-31T07:44:00+00:00",
+      "sourceName": "PLAY3.DE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUGx5R05FMkNxWjc3cjYyUU95dTJLbk1vTjdXRWN6andXUWJlNE00Sjcxa2JteFRWZGhmRUFaNXRsNzY0WGhZNi1oS0dhSWl4NWh5Sk5fQTRySnU2RDdvcER5U3hfSWlwcUZZRi0yM2VBdEtsS2ppV09nd1dHc3U1aVBNSm1EeXhEMTVoTnV2bWVJNzVVYVNaQnpCNmRlbThCU2M3eGFxS1htOHdoMDFtOUFjZU9FNGVZN3RwemxSQQ?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-b13358ea7f9e3706040f",
+      "title": "GTA 6: Drei Sniper und ein UFO - diese geheime Mission beschert euch gleich drei seltene Scharfschützengewehre",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-31T06:32:00+00:00",
+      "sourceName": "GameStar",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeEM4dVNBUW50NXFrbkhOcFdVNVQyQW9GV20xYW1kMTVISEpiVGhNTG5JWHk4blNPeFFjdDNtS2pINmhKNGZRc1lnbjJqNTFaQTFWeUFlc2V0TmRvdFh1VGdNNXZxdnJ0c0l0Y1BZYzcwdUsxSXkwcUt2eXRfVXc5YnRlbERJZnI3bDh1bTA2NE8?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-9fc4923d927c13e5c247",
+      "title": "Jack Black vermisst seine Xbox auf Tour, weil er nicht GTA 6 spielen kann – „Ich nehme Taxis, ich stehle keine Autos“",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-31T06:09:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVTN1d0p2ek5obUZQcjBjd0l1d1lQSjFQa1VmZ21hN1o0N1BGOXB6NTJNWmhoNldqenNwU0ZiZTRpVU53Wm1YTUdxTDZxR3dKMmtYUG9vZGhSelZ0Z3c4SWs0RVp4YTlvWk1DUU9aZGI1TTR4czVTU0pWVGtVWktEaWdkVGt4NnJPaHc?oc=5",
+      "category": "feed"
     },
     {
       "id": "rss-3b6fcce69401532cf536",
@@ -1517,36 +1547,6 @@
       "publishedAt": "2026-12-23T17:44:00+00:00",
       "sourceName": "GamePro",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaEx4TVMwRnRzQ3dmbXZLcm9lckNYc2Ric293Y2gzVW1icmhUYjA5bFYxcG1EWndDdXVYRTRJcHBwT3hYZ2IyTXg1M1JHdnUySWRPNWVKNkg0cGRtelRjM0dwR0RSZXk3MlBpUDlWeVRmV1J1ZEZhZVBBUGk1Yzd4UktlX3N5RW0wS3lkUVR0WXBhYWtDZG1hMXlFZnppV1N1ZzJjQTE3ZXhiZUlWcVB2U2RYNV9hN3JzbVBfWlQyMUZfTWVYMklqNkxJQ0pPM0gxQU54TXk5OXNTR1R4bGVldEpuX2wxQQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-61693104cddefe6ce049",
-      "title": "Alle spielen GTA 6, aber ich zocke stattdessen meine große Action-RPG-Liebe (schon wieder)",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-23T17:00:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR1V3WDFwR1BqVHM0LXRpemxUbmdybXFOdjUyektjampmSXVuVVRyTVJPemNzT3lEcDlYRllhUTZfQWJzMWlKLXJLd3pCMUU5eWp0M1RvSnNfVXY5MlNSNlg4WEtObjNNdDN4YW0weS1sNTQ4b09wN2VPcS1JTk83bVlZUQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-d9383a451da8356ef593",
-      "title": "XBOX-Störung: GTA VI und weitere Spiele-Titel nicht nutzbar",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-23T16:18:57+00:00",
-      "sourceName": "Hardware Journal",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZE1waEo1ZnJETU5DMDFXbGZ0NjBYcU5yVmFCWkJHa1dPTEp3QU9IZVhSSnh6VzFNcGdQOFEzaF9weGNoSU90dW1HZWdKa29QZ2FiT2RabkhWRDNIZGZQOHp2QmJtUlRpM085bnRLbWhXa01DMmRla0M2blJmVTFGb3gwYjV3T0VJNkJ0SEMtSS1xTU1McndfaDVYbXQwN2hndFFhSmlCemwydHdB?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-550b10750c76d1fbfeef",
-      "title": "Beste Grafik 2026: Digital Foundry kürt die schönsten Spiele des Jahres - und setzt GTA 6 auf den Thron",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-23T16:17:00+00:00",
-      "sourceName": "PLAY3.DE",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV2hhVUJiai0wN1F2Y1lNWkZCVTdhOThudlRyYWdxU3ZZVXJuSzNtQkF2NmdaXzdOYjlKSm8wOENReHlscHBZaEJLX2JaMm9RV21Wc3dQREhtMV92QXFERlBzeVVOZHRXQmlUNHA0elkzNTkwYmlISHNOM01pQnkzNTRHd3FkNVlsRVM4dXZLdVhPSlJEcDllN0VmZDBsUzVWOHJyMlZRVThGTnltSjZqUVhINGlWN0ZuaU1QTlJwOENmNW5Sb2Z4RkthT196WG1R?oc=5",
       "category": "feed"
     }
   ]

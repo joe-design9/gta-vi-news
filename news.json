@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T03:52:44.291342+00:00",
+  "checkedAt": "2027-01-01T12:59:17.446217+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -48,6 +48,26 @@
       "category": "official",
       "imageUrl": "https://www.vice.com/wp-content/uploads/sites/2/2026/08/Rockstar-Releases-New-GTA-6-Screenshots-of-Vice-City-Jason-and-Lucia.jpg?w=1280",
       "imageCaption": "Offizieller Screenshot: Lucia und Jason vor Vice City"
+    },
+    {
+      "id": "rss-47c04be87b22e55df774",
+      "title": "Warum GTA 6 mein Spiel des Jahres 2026 ist – obwohl ich Rockstar das nie zugetraut hätte",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2027-01-01T08:00:00+00:00",
+      "sourceName": "Eurogamer.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rTEpPZmlDeUU3cE5ESkExX2dMNDRUN1JYcmpZVVpjRFlfaTNmVFBqZ2dSNV9NNW9uclprSTA1NFBIMFBaV2V4MnBoZUItQVY5bjVKWWZDRzBiVHotdEluNXpR?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-faa98e6fca35b91bed61",
+      "title": "GTA 6 zeigt mir, wie sehr sich mein Spielstil in 20 Jahren verändert hat",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2027-01-01T07:30:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONU5sYXR4dlRqQ1lzczYzWHVYak50czhaWC1aWFpvNVZva2pVUVRVOE1Bb2dkcE4xRENpRWlqZFVLVnlzek1yTVIyc095MGRYTlNJU1kxbU5XaTdNOW4wVFVfVTNYVjI5OUJtM1U0ZlhLXzk1WE1PbWRGUGk2c1V2UzFB?oc=5",
+      "category": "feed"
     },
     {
       "id": "rss-9a7d8be8d7c5ed5f7fbd",
@@ -1527,26 +1547,6 @@
       "publishedAt": "2026-12-24T09:00:00+00:00",
       "sourceName": "PC Games.de",
       "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42cUJzSEQ5TC1uXy1lc3ZRQ0xsMGxGRWtGajB4RU1sUGo1eUVCek5qWVhBb2lOV2xHQkVlTzcxd2xHNWZ0bllPd2VURGxsVDFEdlhMZjFEemtWdzNyV3BHdXFsTUk2eF9jd042TXpJbWV0NURSV05N?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-0e78b1bdbf9d0d02e9c0",
-      "title": "GTA 6: Ich habe nach 50 Stunden gemerkt, dass ich einen Charakter komplett vergessen habe - In Kapitel 1 war er der wichtigste für mich",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-24T08:33:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE81SjZTSklfakFWMUtkVHo2ZmNGM0tzNzRsbzlfMFFWYllWMmw4c1daSVB0dzBzNzlrYzJPeTJzLWMwckstWEg1Um5fZWRaSTd1cWstMklmeGtGcVY5ZkdjZ1VZS3Y4TEhQQkpGRzdDek1kUQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-5c5bb946443254d68925",
-      "title": "GTA 6: \"Keine Ahnung, wie sie das geschafft haben\" - warum die NPCs selbst Profis staunen lassen",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-24T08:11:00+00:00",
-      "sourceName": "PLAY3.DE",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMEVuZUhXZjItQUFTalVUYmMzWDd4TG8ydW5Kd1lieXdKQnduSjlLME9rclVXRFhpM05EY2NnR3JaZVlFWTFuc0NIWVJCMEtySUtsQ3IwdVdCdVNwaEl4NTJQZkYtZXhqMEVGb1pGbHlDeU1WTHk1dnVidTV2ZmtwRU8xZHRUVENGZWxPdEpPZ19OaG43cGlTbm4tR3ZjbU95bVRaVDEzdUVUVTJzUlZRcVJpSjdtQU9TTDNrdlFmSDI?oc=5",
       "category": "feed"
     }
   ]

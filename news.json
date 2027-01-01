@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T22:44:01.932982+00:00",
+  "checkedAt": "2027-01-01T03:52:44.291342+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -48,6 +48,16 @@
       "category": "official",
       "imageUrl": "https://www.vice.com/wp-content/uploads/sites/2/2026/08/Rockstar-Releases-New-GTA-6-Screenshots-of-Vice-City-Jason-and-Lucia.jpg?w=1280",
       "imageCaption": "Offizieller Screenshot: Lucia und Jason vor Vice City"
+    },
+    {
+      "id": "rss-9a7d8be8d7c5ed5f7fbd",
+      "title": "»GTA 6«: Schauspieler verklagt Rockstar Games wegen Ähnlichkeit zu »Boobie Ike«",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2026-12-31T22:45:00+00:00",
+      "sourceName": "Spiegel",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcV8zU3RPalFNUTB2ZWhseWpNOW9VM3gwaG8waDg2VEdabEFVZHIxV0gyWkFPSG5UTkZCcE8zd05xYTJ2Y1ZPaVM5Y1RNMmNBTDVaZk56eWprREJvT3hFOGpUZG5ETXd5ZW10ME9pckxKVmdNcWJiUU1aMFBVMy1lMjhrVnoxa0FOSmo1YWY1UFZ4Tk9ZbGFQVHBldE5DVkFmLXJ1Q1Y1eENOX0ZuSUgwYXRiSl8wYmt2a3d3ZTViZkRzRVU1VUxTdHR2UVV6bENBNWl6dWlBTTlBWWdxbXZhdzVxeHdJeWs?oc=5",
+      "category": "feed"
     },
     {
       "id": "rss-386f853fa52d6d0d2362",
@@ -1537,16 +1547,6 @@
       "publishedAt": "2026-12-24T08:11:00+00:00",
       "sourceName": "PLAY3.DE",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMEVuZUhXZjItQUFTalVUYmMzWDd4TG8ydW5Kd1lieXdKQnduSjlLME9rclVXRFhpM05EY2NnR3JaZVlFWTFuc0NIWVJCMEtySUtsQ3IwdVdCdVNwaEl4NTJQZkYtZXhqMEVGb1pGbHlDeU1WTHk1dnVidTV2ZmtwRU8xZHRUVENGZWxPdEpPZ19OaG43cGlTbm4tR3ZjbU95bVRaVDEzdUVUVTJzUlZRcVJpSjdtQU9TTDNrdlFmSDI?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-5ae4a37708da9187aca9",
-      "title": "\"Meine Pflanze hält ihn vom GTA 6 zocken ab\": Spieler will nur seine PS5 anschmeißen und merkt dann, dass die Pflanze seiner Freundin sich in seine Konsole frisst",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-24T07:04:00+00:00",
-      "sourceName": "GamePro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiT0FOQTljanVlQUlDYllMX0t4blVvUUJSVFVEajZ0TVBoTTdCRkdqS0MzS05ESFRxSk5xLVRKMkFHeGJEbUNVdV9lQzJaSjlKMnJNdHhnb1NQUk1SMUZralF3bUZsdE9yZ1VlekxQTjlKUzY5TUZRWW81Q1o?oc=5",
       "category": "feed"
     }
   ]

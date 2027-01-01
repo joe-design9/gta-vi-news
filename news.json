@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T12:59:17.446217+00:00",
+  "checkedAt": "2027-01-01T20:55:58.640479+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -50,6 +50,36 @@
       "imageCaption": "Offizieller Screenshot: Lucia und Jason vor Vice City"
     },
     {
+      "id": "rss-ea3483ef6ac9efc5594b",
+      "title": "GTA 6: Deutscher Gehirnchirurg erklärt, warum euch stundenlanges Zocken tatsächlich klüger machen kann",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2027-01-01T16:00:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWk1FdU5WRlp3NWlQSDhiT2NvM3hKb3VNUUVVMmw3VFE4VWRQc3ZTLTJxN3RRRnZzS1JleFMzSnZCUF9BS0h5clE3NlZhS3FqSVJxaGVXenhnNk5od1A2aW9kTDZkblVjSlY3QW80d3BwWm1fdGc4cThuMlBCYTFEaVhIaDN5dm5nTW03eXhkZXZZUEFwMnRmdzlhc2RJbnc?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-5f88e334ceeee9abd961",
+      "title": "GTA 6 verkauft sich weiter wie verrückt – neue Zahlen zeigen das Ausmaß",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2027-01-01T15:30:00+00:00",
+      "sourceName": "PC Games.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JeEcySElPSnBsNDRnckx5YTdMTzJkODdoZzFJS3JyNkg4V1huV1J5LThTUTEtRl9NVFdMM1ZtSDdMbTNwaWxvQlg1T1BlRVRWbWhuQk8yd3hkSHRtRnNxMU1fSG1zYlZ6LW9OWmdzZF9Ed196Z0N2Rw?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-620f875af1662e94f2b5",
+      "title": "Rückkehr nach Vice City: GTA 6 lässt mich über Gewalt im Spiel anders denken",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2027-01-01T15:16:00+00:00",
+      "sourceName": "RP Online",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbi1sSnlleDZvQWhRXzQzZFFtdVRzODhhQkxteURtdjhJQzQ3TGpUakQ1UHVwcWlHNmV0UWVuS01TMndpSUYyOTc5UXJKelhfa2lQYVJ0OG5RNW5IUVRkYU8xMFJEek00NXdPaGRjVkpOakRrWEFkd1c1X25GaWhlQ2Y2dmIzSk5IUUtLNzNFT3pvcktmU1I0clg0UTdiQQ?oc=5",
+      "category": "feed"
+    },
+    {
       "id": "rss-47c04be87b22e55df774",
       "title": "Warum GTA 6 mein Spiel des Jahres 2026 ist – obwohl ich Rockstar das nie zugetraut hätte",
       "summary": "",
@@ -67,6 +97,16 @@
       "publishedAt": "2027-01-01T07:30:00+00:00",
       "sourceName": "GamePro",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONU5sYXR4dlRqQ1lzczYzWHVYak50czhaWC1aWFpvNVZva2pVUVRVOE1Bb2dkcE4xRENpRWlqZFVLVnlzek1yTVIyc095MGRYTlNJU1kxbU5XaTdNOW4wVFVfVTNYVjI5OUJtM1U0ZlhLXzk1WE1PbWRGUGk2c1V2UzFB?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-b185d1672b2cae8d18b1",
+      "title": "GTA VI hat sich offenbar über 65 Millionen Mal verkauft",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2027-01-01T00:50:00+00:00",
+      "sourceName": "Instant Gaming News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMWNWUmhGZlhyVTg2Y1EtdHZpN2FQQ1l6RUQ5ZEc3VUJWRkNWMW9YM3hUaVlTWktPbmxrQVFld2lzdnRnaEtYMkUtaDR4SkI4Skh5c0xZRnFFWGFRTFRDbmhTVXk5UFRiTVhGazBKQVcwZGdYeUZKazRIekpMeTJNTllxZTJZZURlNjk2VFVMUGhPaDdFSU5sVzNSWGVIMktOSGxBenI4dw?oc=5",
       "category": "feed"
     },
     {
@@ -1507,46 +1547,6 @@
       "publishedAt": "2026-12-24T13:30:00+00:00",
       "sourceName": "PC Games Hardware",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSWNNUm1wZzY4YXZ4R3VQLTRwaC12OXFqdmVkcTc0dTlDazZmVFRtZzlvM1E1OUZDNWQ3YU5tejlpTzA2Wmotb2tCQWFBQmRiZEp5czBONDZ3cDBqSTJ4blVRV3o4VklNUnpWdThkZG9rZzdLUTVzNTJfcnZKTFJjSFBLOWlOY3FSSC1ENFlvakN2UEs5N1hYYXlfS2hXbFNrelpvUWpYUVdxUQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-fa3e31ab4693318baf77",
-      "title": "GTA 6 – Unsere Karte zeigt 64 Fundorte für versteckte Pakete und Beute",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-24T10:22:54+00:00",
-      "sourceName": "PlayCentral",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKOHprRjZvTExVRHA1SENhOGgwS2l4THVDT1lHM1BUVDk5Y1ZaRzN2cFJUMzhiOFZNUWI1VlhrNHRZS1NXZHN0WlVJZ0JWOHdhZ2gxc0tycV83NnJjT2QzS0ZKRG9LbDBLT0owUA?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-c45f13c0b3bfb85db117",
-      "title": "GTA 6: Alligatoren, Waffen, Vice City - Lucia-Darstellerin im neuen Travis-Scott-Video zu Burn This Shit Down",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-24T09:41:00+00:00",
-      "sourceName": "PLAY3.DE",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMXZsMGs2Sk83eHM0SUlKWWdaUGRndlZ5U1hRLWRkdGlQaUR0MjE2X2FUYUpRTTV4eG9xMEhsM3Q2alhfNndIY3IzaVYyNktuOVAyNlRLeFo0RjNfMGVMTUhlUVJXeFpQMjQxT1RKc0wyWDM3LUU1WDJodVlPMjVkT28wakliT1FrZXpqYXJscHhfel9ydkc1SDRNNGM1ZTJaajRKZUNFNXMyRmdrWE82ZU9OcUphZTU5cXRFdWpKWExDNlU5UVBzLVVOSTEzS1VvRktV?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-b7057fde59d5f12395b8",
-      "title": "GTA 6 hat für Digital Foundry die beste Grafik 2026 – Diese neun Spiele lässt Rockstar hinter sich",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-24T09:40:33+00:00",
-      "sourceName": "PlayCentral",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KWmFMcGNUWE42OFlRMjdLRkV6SFk4dEYya2MwQW44SlpjeWpOb2ZGT2ctSHhBN3ZEaFVETVgtRTJ1bHl5RGNnenZORDFOMXNFYmJvVVl6YndCYTZSNHc3X1NZTGFNTHNjdnRrWjZGSU5NY1U0Yzd2NVVUa04yRE0?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-f0d84ad41d1bc28f58aa",
-      "title": "GTA 6 ist ein großartiges Spiel – aber dieses Feature ist eine Zumutung",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-24T09:00:00+00:00",
-      "sourceName": "PC Games.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42cUJzSEQ5TC1uXy1lc3ZRQ0xsMGxGRWtGajB4RU1sUGo1eUVCek5qWVhBb2lOV2xHQkVlTzcxd2xHNWZ0bllPd2VURGxsVDFEdlhMZjFEemtWdzNyV3BHdXFsTUk2eF9jd042TXpJbWV0NURSV05N?oc=5",
       "category": "feed"
     }
   ]

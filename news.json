@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-02T09:22:56.148289+00:00",
+  "checkedAt": "2027-01-02T16:29:37.665017+00:00",
   "articles": [
     {
       "id": "40020342-3ee5-4992-9f2b-13d2eeeb888d",
@@ -48,6 +48,26 @@
       "category": "official",
       "imageUrl": "https://www.vice.com/wp-content/uploads/sites/2/2026/08/Rockstar-Releases-New-GTA-6-Screenshots-of-Vice-City-Jason-and-Lucia.jpg?w=1280",
       "imageCaption": "Offizieller Screenshot: Lucia und Jason vor Vice City"
+    },
+    {
+      "id": "rss-2347c88dbd0959f036fd",
+      "title": "GTA 6-Spieler entdeckt eine neue Funktion seines Pickups, die im neuen GTA Online zum Albtraum werden könnte",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2027-01-02T14:00:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lNVYtNHVtQS1wM29yN19pNXVnSldQTEpzVUE0VHJ4Z1J5Q0JvdWpzYkJzT0RxYXFpbHVRNHItN0FNRFBEeV90LThDVUZhaXdQTnBNUTFoYTRvQXRmSERJREN5VzFSSnZBR3RBSFJFVG40VVNXUXZVbGlkM04?oc=5",
+      "category": "feed"
+    },
+    {
+      "id": "rss-ec1b7e98d43afce2042c",
+      "title": "GTA 6: Ich hab erst nach über 100 Stunden gelernt, dass die Zeit im Spiel ganz anders vergeht, als ich dachte",
+      "summary": "",
+      "body": "",
+      "publishedAt": "2027-01-02T11:00:00+00:00",
+      "sourceName": "GamePro",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uVTNGUFBtWk01dE5NaFZlcmxKaXhtZ2x2dnI2S01Ub3JNNUFqTk1mRDFuNEFSZ3hxNFJtNU1RS1pFZno5M2pjOEFTNnZiaXRFY1BXWmxkNkszUDBGMWNGcEhXTFd6T28yYnNtV2VRRENqbmdkX0E?oc=5",
+      "category": "feed"
     },
     {
       "id": "rss-2d6d79bbca0d34e09003",
@@ -1527,26 +1547,6 @@
       "publishedAt": "2026-12-25T06:54:50+00:00",
       "sourceName": "destroy all fanboys!",
       "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSGRJVGxFZ0wxdGdEeHdUQV9Ia3E2S2tVdk9hUWMtY2RfMW9zUThtQ0ZwendLTkdzMERmdUU2R2ZFd09wYWRDaTg4RjcydVlud3k0eVVpcXh4cmFUNlhnYnBXU1F4QnZvS3VfdHZpZTRKSXpzTmQ1Um80ZEs2TEhFZ1FuUlQ?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-b98616b6ce395059360d",
-      "title": "GTA 6 auf dem Steam Deck: 45 Fps sind nur die halbe Wahrheit",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-25T06:30:00+00:00",
-      "sourceName": "PC Games Hardware",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaVcwX3o2S280N0hMTWNBY1RoZXladTBSbzE1WF9FWG10TUJTU2gwdzJGbFJ6ZS1wOW4tMjVKVFJmM09XNlpsRWh1UkNsa2RjNGtjN1RIcDNHYWRHYkIxMFJzcTRFMkQ0cDBWZl9RRWFfdVhzRjFTcDN1MkVjTWhuZG1rTVBDcTlzMXRqRlZmY2VFXzE2d1VV?oc=5",
-      "category": "feed"
-    },
-    {
-      "id": "rss-1291b3f89c317c0c49c8",
-      "title": "GTA 6 an Weihnachten: Diesen Ort solltet ihr am 25. Dezember besuchen",
-      "summary": "",
-      "body": "",
-      "publishedAt": "2026-12-25T05:45:00+00:00",
-      "sourceName": "Netzwelt",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc2dKU19rV1F0eS1TYUZWdS1mUklZRkhqTGRpMXY2Nlh4Mm5KV2oyd1dqczdONUF4UzFJNjBPbEF4aXdKaUM4ZWkyZEM0SC1RVl9lQ1JkemZocm9vR0tVNVBHLTZTeXIxSFZKMnBrUEpKR2RVcGhfXzNpNklJNnVtVmF0UUhPcWltYS1hdVBsTk43cEw4V0xndVltTzlEdVU?oc=5",
       "category": "feed"
     }
   ]
